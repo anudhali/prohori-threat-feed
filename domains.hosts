@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-11-28T08:04:21.233597+00:00
+# Generated: 2026-11-28T20:20:36.289413+00:00
 0.0.0.0 10xmac.com
 0.0.0.0 123872.xyz
 0.0.0.0 156.233.235.86.nip.io
@@ -120,6 +120,7 @@
 0.0.0.0 bsadbnqwic.com
 0.0.0.0 buloru.com
 0.0.0.0 bunaisd.screenconnect.com
+0.0.0.0 busybox.net
 0.0.0.0 byte.gerhodd.com
 0.0.0.0 c211-miner-573816966241.s3.amazonaws.com
 0.0.0.0 c32f4dda3dceee6b85ba1f5f2f3308bf.r2.cloudflarestorage.com
@@ -233,6 +234,7 @@
 0.0.0.0 down.stellarcedar.live
 0.0.0.0 download-azhioss.space
 0.0.0.0 download-direct.opik.net
+0.0.0.0 download-featherwallet.org
 0.0.0.0 download.bitbrowser-cn.cyou
 0.0.0.0 download1336.mediafire.com
 0.0.0.0 download1349.mediafire.com
@@ -264,6 +266,7 @@
 0.0.0.0 dpaste.org
 0.0.0.0 drift.gerhodd.com
 0.0.0.0 drift94.gerhodd.com
+0.0.0.0 driftvps.site
 0.0.0.0 drive.google.com
 0.0.0.0 drive.usercontent.google.com
 0.0.0.0 dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
@@ -630,6 +633,7 @@
 0.0.0.0 promotedial.com
 0.0.0.0 pub-00f9bb8acaec41e6ba904da7d4d8e89a.r2.dev
 0.0.0.0 pub-16981d679a944b08a8bdb8d808cba6ee.r2.dev
+0.0.0.0 pub-317896bf048146a9ba060b0b43641808.r2.dev
 0.0.0.0 pub-37f3a615586d47f4996e932bf6df7670.r2.dev
 0.0.0.0 pub-41b75d021b0b48ddad6cbe9eeb14f7be.r2.dev
 0.0.0.0 pub-423927d9b82649c681bc5899c6177996.r2.dev
@@ -722,6 +726,7 @@
 0.0.0.0 schemaleap1.com
 0.0.0.0 scjwc.screenconnect.com
 0.0.0.0 scope68.com
+0.0.0.0 screenconnect.pro
 0.0.0.0 script-six-tawny.vercel.app
 0.0.0.0 seasquadshipping.com
 0.0.0.0 secure-link.club
@@ -891,6 +896,7 @@
 0.0.0.0 vega.gerhodd.com
 0.0.0.0 velmasqwxri.shop
 0.0.0.0 velmontriq.net
+0.0.0.0 veloxgame.su
 0.0.0.0 veod1.hypstock.info
 0.0.0.0 verifyidentrob01.cc
 0.0.0.0 verizon.systyu.top
