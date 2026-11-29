@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-11-28T20:20:36.289413+00:00
+# Generated: 2026-11-29T07:42:25.786954+00:00
 0.0.0.0 10xmac.com
 0.0.0.0 123872.xyz
 0.0.0.0 156.233.235.86.nip.io
@@ -7,7 +7,6 @@
 0.0.0.0 167-148-195-171.sslip.io
 0.0.0.0 1688360.cc
 0.0.0.0 18tllktok.xyz
-0.0.0.0 1minecraft.net
 0.0.0.0 1pcsa.nu
 0.0.0.0 1wvfp73huh.ufs.sh
 0.0.0.0 2.57.122.176.nip.io
@@ -20,7 +19,6 @@
 0.0.0.0 434f06c-geik4j16cf-d1fa-73d9f.acutelyunfailing.cc
 0.0.0.0 45.156.87.102.sslip.io
 0.0.0.0 5459-457c-fdff.tawnyfold.cc
-0.0.0.0 67clientofficial.shop
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
 0.0.0.0 6af3227a926b60443dfa4412.imgix.net
 0.0.0.0 a.g6.wtf
@@ -55,7 +53,6 @@
 0.0.0.0 alpme.com
 0.0.0.0 amcchina.com
 0.0.0.0 antibotchecker.pro
-0.0.0.0 anubis-client-site.vercel.app
 0.0.0.0 anubisclient.net
 0.0.0.0 anvil13.com
 0.0.0.0 apapg.com
@@ -100,9 +97,7 @@
 0.0.0.0 bit60.gerhodd.com
 0.0.0.0 bjyunte.com
 0.0.0.0 bkktech-thai.com
-0.0.0.0 black-breeze-bc02.weedhack.workers.dev
 0.0.0.0 bloodcheat.com
-0.0.0.0 bloom-88.com
 0.0.0.0 bloombertrading.com
 0.0.0.0 blueskycheat.com
 0.0.0.0 bmq1c.hypstock.info
@@ -116,7 +111,6 @@
 0.0.0.0 bot.lithium.zone
 0.0.0.0 box.gerhodd.com
 0.0.0.0 bravamktdigital.com.br
-0.0.0.0 breeze-client.com
 0.0.0.0 bsadbnqwic.com
 0.0.0.0 buloru.com
 0.0.0.0 bunaisd.screenconnect.com
@@ -143,7 +137,6 @@
 0.0.0.0 chaomoinguoi.duckdns.org
 0.0.0.0 chatgptiamega.ru
 0.0.0.0 checkinidadd.com
-0.0.0.0 cheetoclient.org
 0.0.0.0 chilymove.net
 0.0.0.0 circuits-partners-resolved-peas.trycloudflare.com
 0.0.0.0 ckdb.hypstok.info
@@ -157,6 +150,7 @@
 0.0.0.0 clinx.co.za
 0.0.0.0 clod.lippasswer.top
 0.0.0.0 cloud.gerhodd.com
+0.0.0.0 cloudfiles-storage.com
 0.0.0.0 cloudflare.gd
 0.0.0.0 cloudflareconfirm.com
 0.0.0.0 cloudgateapp.net
@@ -210,7 +204,6 @@
 0.0.0.0 dist-cdn.net
 0.0.0.0 distnode.biz
 0.0.0.0 dl.atlas101.us.kg
-0.0.0.0 dl.downloadonly.me
 0.0.0.0 dl.dropboxusercontent.com
 0.0.0.0 dl.gerhodd.com
 0.0.0.0 dl72.gerhodd.com
@@ -227,7 +220,6 @@
 0.0.0.0 donttreadtoken.com
 0.0.0.0 donutclient.de
 0.0.0.0 donutclients.space
-0.0.0.0 donutclients.st
 0.0.0.0 donutsmpclient.net
 0.0.0.0 donutsmphackclient.netlify.app
 0.0.0.0 donutsmplarp.com
@@ -299,6 +291,7 @@
 0.0.0.0 efn.lol
 0.0.0.0 elderly-turquoise-hare.myfilebase.com
 0.0.0.0 elev.mcgrorys.top
+0.0.0.0 elwqelwqele.duckdns.org
 0.0.0.0 empergr.qpon
 0.0.0.0 epsilonau.shop-theeloncode.com
 0.0.0.0 estudio315.com.br
@@ -347,7 +340,6 @@
 0.0.0.0 flycheats.xyz
 0.0.0.0 for-what-u-check-it-bro.lol
 0.0.0.0 fr.mcgrorys.top
-0.0.0.0 franfrbar.com
 0.0.0.0 friendsoftorreabbey.com
 0.0.0.0 fsdownload.s3.eu-west-3.amazonaws.com
 0.0.0.0 ftp.vietnam852.com
@@ -357,16 +349,15 @@
 0.0.0.0 g6.wtf
 0.0.0.0 gamma.gerhodd.com
 0.0.0.0 gapi.amplebatch.in.net
+0.0.0.0 gateway.pinata.cloud
 0.0.0.0 gatlex.com
 0.0.0.0 geek-yellow.cc
-0.0.0.0 genovaorobotic.com
 0.0.0.0 get.activation-tunel.xyz
 0.0.0.0 get.activiated.win
 0.0.0.0 get.gerhodd.com
 0.0.0.0 getfreecash.xyz
 0.0.0.0 getpkg0.tools
 0.0.0.0 getreroll.cc
-0.0.0.0 ghostclient.st
 0.0.0.0 giafroge.biz
 0.0.0.0 github.com
 0.0.0.0 gitlab.com
@@ -433,6 +424,7 @@
 0.0.0.0 incypreaw.pages.dev
 0.0.0.0 infinitevote.com
 0.0.0.0 ioknet.kehma.online
+0.0.0.0 ipfs.filebase.io
 0.0.0.0 iqwblsfvqcopxrijnzwx.supabase.co
 0.0.0.0 irm.st
 0.0.0.0 iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com
@@ -466,7 +458,6 @@
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kral.shaderzone.org
 0.0.0.0 kronemedia.de
-0.0.0.0 krypton-client.lol
 0.0.0.0 kryptonhub.netlify.app
 0.0.0.0 kryptonofficial.org
 0.0.0.0 kryptonv2-v1.lovable.app
@@ -497,7 +488,6 @@
 0.0.0.0 loveher.dpdns.org
 0.0.0.0 lsmdngnakjbgazxv.com
 0.0.0.0 lucas.cptz.wtf
-0.0.0.0 lucky-shadow-703a.modpages.workers.dev
 0.0.0.0 luegner.top
 0.0.0.0 luisrivera.com
 0.0.0.0 luna.gerhodd.com
@@ -509,15 +499,12 @@
 0.0.0.0 maildeveloper.site
 0.0.0.0 maltavps.online
 0.0.0.0 maprivahanna.duckdns.org
-0.0.0.0 marlowclient.net
-0.0.0.0 matrixclient.org
 0.0.0.0 mc-goobaclient.netlify.app
 0.0.0.0 mc.heyiwei.net
 0.0.0.0 mccl.com.vn
 0.0.0.0 meadow-facet.com
 0.0.0.0 mebel-leningradka.ru
 0.0.0.0 meeeinvite.info
-0.0.0.0 meteorrejects.site
 0.0.0.0 mhftee.my.id
 0.0.0.0 mida.cam
 0.0.0.0 miip.live
@@ -561,7 +548,6 @@
 0.0.0.0 node-status-sync.net
 0.0.0.0 node82.gerhodd.com
 0.0.0.0 noithaticon.vn
-0.0.0.0 nova-client.st
 0.0.0.0 nova.gerhodd.com
 0.0.0.0 novasms.com.mx
 0.0.0.0 novrixs.net
@@ -584,13 +570,12 @@
 0.0.0.0 opengraph.vip
 0.0.0.0 openrouter.srv-auth-dlt-msh.in.net
 0.0.0.0 opensolutions.sbs
-0.0.0.0 opsec-mod.com
 0.0.0.0 orbitvps.shop
 0.0.0.0 orexports.com
 0.0.0.0 orion.gerhodd.com
 0.0.0.0 orion83.gerhodd.com
+0.0.0.0 ourbeam.tv
 0.0.0.0 outline-willow.com
-0.0.0.0 overkill-client.com
 0.0.0.0 pakdigital.org
 0.0.0.0 panelc.iwillberich.cfd
 0.0.0.0 pannki.com
@@ -612,7 +597,6 @@
 0.0.0.0 pixel94.gerhodd.com
 0.0.0.0 pixeldrain.com
 0.0.0.0 pkgsetup.cc
-0.0.0.0 plain-queen-ff1a.modpages.workers.dev
 0.0.0.0 play.gerhodd.com
 0.0.0.0 play30.gerhodd.com
 0.0.0.0 plugin-dex.cc
@@ -624,8 +608,6 @@
 0.0.0.0 postu.cloud
 0.0.0.0 pounddose.top
 0.0.0.0 powershell.lat
-0.0.0.0 prestige-client.lovable.app
-0.0.0.0 prestigeclient.net
 0.0.0.0 prestigeclient.xyz
 0.0.0.0 prime.gerhodd.com
 0.0.0.0 primetextechnologies.com
@@ -670,6 +652,7 @@
 0.0.0.0 quickrun31.cc
 0.0.0.0 quill-95.com
 0.0.0.0 qwb.wpoler.help
+0.0.0.0 qwe2.b-cdn.net
 0.0.0.0 qxb.renwr.life
 0.0.0.0 qyp.hyperseqk.icu
 0.0.0.0 ralph-schinagl.com
@@ -690,6 +673,7 @@
 0.0.0.0 ret.cloudrack.in.net
 0.0.0.0 rewardgoldshop.com
 0.0.0.0 rights-abuse-proof-57008194.pages.dev
+0.0.0.0 rmp.computer
 0.0.0.0 ro-shade.lol
 0.0.0.0 robinhood.media
 0.0.0.0 roblox-executr.com
@@ -744,7 +728,6 @@
 0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shift.gerhodd.com
 0.0.0.0 sierra.gerhodd.com
-0.0.0.0 simpludelicios.md
 0.0.0.0 sinirbconsultingllc.screenconnect.com
 0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 site.jiancai008.com
@@ -752,17 +735,12 @@
 0.0.0.0 situation-significance-replace-coral.trycloudflare.com
 0.0.0.0 sivemss.fixlow.shop
 0.0.0.0 skcrss.icu
-0.0.0.0 skyblockaddons.org
-0.0.0.0 skyblocker.st
-0.0.0.0 skyblockrpc.com
-0.0.0.0 skyocean.org
 0.0.0.0 skyvault.fun
 0.0.0.0 soft-place.top
 0.0.0.0 softshare.eeriiootw.com
 0.0.0.0 sok.soclable8jas.top
 0.0.0.0 solar.gerhodd.com
 0.0.0.0 soliq-qaytarish.pro
-0.0.0.0 soniamart.com
 0.0.0.0 sooyun-yun.com.cn
 0.0.0.0 soso.fixiow.icu
 0.0.0.0 sosoa.fixiow.icu
@@ -771,11 +749,9 @@
 0.0.0.0 sosoa3.fixiow.icu
 0.0.0.0 sosogou.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 sourcemirrors.org
-0.0.0.0 spaceware.info
 0.0.0.0 spaceware.to
 0.0.0.0 spark.gerhodd.com
 0.0.0.0 spartensgame.pages.dev
-0.0.0.0 spielefrosch.de
 0.0.0.0 spot.gerhodd.com
 0.0.0.0 ssh-node.hrtb.wreath.website
 0.0.0.0 st.fsyehm.top
@@ -850,6 +826,7 @@
 0.0.0.0 torurr.click
 0.0.0.0 tray.gerhodd.com
 0.0.0.0 tray31.gerhodd.com
+0.0.0.0 trek40.com
 0.0.0.0 tresoctavos.com.mx
 0.0.0.0 tribot.co.uk
 0.0.0.0 trueparadiselaser.mypi.co
@@ -870,11 +847,18 @@
 0.0.0.0 typ.hyperseqk.icu
 0.0.0.0 u.pone.rs
 0.0.0.0 uber-joeleasing.de
+0.0.0.0 uc04ef65e7f4f8f5ac3ffbbed646.dl.dropboxusercontent.com
 0.0.0.0 uc0be4bfd0b65731ccbdc736c791.dl.dropboxusercontent.com
+0.0.0.0 uc24a3d9c0cffaa8602509336616.dl.dropboxusercontent.com
+0.0.0.0 uc300b121025f52e7320fb07b4df.dl.dropboxusercontent.com
+0.0.0.0 uc3a95847871dc6ddb28284ab85d.dl.dropboxusercontent.com
 0.0.0.0 uc5a2b904192ddb8908369c72db3.dl.dropboxusercontent.com
 0.0.0.0 uc7bed4fa02edee3fb4174764466.dl.dropboxusercontent.com
 0.0.0.0 ucbd1ef3d7be5e3d76ee90cfd8bf.dl.dropboxusercontent.com
+0.0.0.0 ucc915d41fa6a00aa046101b8e22.dl.dropboxusercontent.com
 0.0.0.0 ucd58356be4dd7a3e1092ee6f927.dl.dropboxusercontent.com
+0.0.0.0 ucf3cc224885c384072c2ae313c5.dl.dropboxusercontent.com
+0.0.0.0 ucfde701b5e4113cb412bd21295d.dl.dropboxusercontent.com
 0.0.0.0 unlock-tool.cc
 0.0.0.0 unlock-tools.org
 0.0.0.0 unlocktool.click
@@ -907,7 +891,6 @@
 0.0.0.0 virtual-video-session.com
 0.0.0.0 vps-cb440cc7.vps.ovh.us
 0.0.0.0 vstcl.com
-0.0.0.0 wandering-hall-d65e.modpages.workers.dev
 0.0.0.0 watt-n8n.duckdns.org
 0.0.0.0 web-managerautomationsetup.es
 0.0.0.0 websenorllc.com
@@ -936,14 +919,12 @@
 0.0.0.0 www-featherwallet.org
 0.0.0.0 www.bagsrad.com
 0.0.0.0 www.bandizip.dev
-0.0.0.0 www.baritoneclient.net
 0.0.0.0 www.cargo-passion.com
 0.0.0.0 www.complianceportals.com
 0.0.0.0 www.dropbox.com
 0.0.0.0 www.farmutils.com
 0.0.0.0 www.feroxtechnologies.solutions
 0.0.0.0 www.getfreecash.xyz
-0.0.0.0 www.goobaaclient.sbs
 0.0.0.0 www.grg1n.com
 0.0.0.0 www.jubex.eu
 0.0.0.0 www.kop4r.com
@@ -964,7 +945,6 @@
 0.0.0.0 www.unoplaytogether.com
 0.0.0.0 www.vcc-data.bond
 0.0.0.0 www.vertansoft.com
-0.0.0.0 www.vexonmods.shop
 0.0.0.0 www.vfils.shop
 0.0.0.0 www.wqrn59d.com
 0.0.0.0 www.x9q.top
