@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-11-29T07:42:25.786954+00:00
+# Generated: 2026-11-29T20:42:04.686312+00:00
 0.0.0.0 10xmac.com
 0.0.0.0 123872.xyz
 0.0.0.0 156.233.235.86.nip.io
@@ -26,6 +26,7 @@
 0.0.0.0 aawwf.hkg.bcebos.com
 0.0.0.0 abangpoteh.com
 0.0.0.0 abc.highpnk.life
+0.0.0.0 abgabenportal.de
 0.0.0.0 acc.munber.life
 0.0.0.0 acd.munber.life
 0.0.0.0 aceovercomers.screenconnect.com
@@ -361,13 +362,17 @@
 0.0.0.0 giafroge.biz
 0.0.0.0 github.com
 0.0.0.0 gitlab.com
+0.0.0.0 gl-inet.top
 0.0.0.0 glcdn.githack.com
 0.0.0.0 globaloneassist.com
 0.0.0.0 go82.gerhodd.com
+0.0.0.0 gofile.io
 0.0.0.0 gold-marylee-16.tiiny.site
 0.0.0.0 goobaaclient.lovable.app
 0.0.0.0 gooddowning.com
 0.0.0.0 goodlandfp.com
+0.0.0.0 goxlr.live
+0.0.0.0 goxlr.studio
 0.0.0.0 grabify.link
 0.0.0.0 green-breeze-ca3a.fortunespromailsd.workers.dev
 0.0.0.0 gtm.aryzap.com
@@ -391,7 +396,9 @@
 0.0.0.0 hfm-qnyxrf78xc1i0k.cfd
 0.0.0.0 hhautoinvestment.co.tz
 0.0.0.0 hilbetadres.com
+0.0.0.0 hit.themarqueofficial.com
 0.0.0.0 hll912-1484535448.cos.ap-hongkong.myqcloud.com
+0.0.0.0 hollingsworthkelley.com
 0.0.0.0 holodeo.net
 0.0.0.0 horizonlauncher.net
 0.0.0.0 horrornightsmp.com
@@ -438,6 +445,7 @@
 0.0.0.0 jxpxknskuarn.github.io
 0.0.0.0 k.vietnam852.com
 0.0.0.0 kafeprog7.com
+0.0.0.0 kanzleikotz.de
 0.0.0.0 kartesr.com
 0.0.0.0 kcfmfk.ltd
 0.0.0.0 keitarosofts.com
@@ -499,6 +507,7 @@
 0.0.0.0 maildeveloper.site
 0.0.0.0 maltavps.online
 0.0.0.0 maprivahanna.duckdns.org
+0.0.0.0 matlabworks.com
 0.0.0.0 mc-goobaclient.netlify.app
 0.0.0.0 mc.heyiwei.net
 0.0.0.0 mccl.com.vn
@@ -526,6 +535,7 @@
 0.0.0.0 mprivahanan.duckdns.org
 0.0.0.0 msdnn.anondns.net
 0.0.0.0 multimedia-penetration-gba-perry.trycloudflare.com
+0.0.0.0 muniebiz.com
 0.0.0.0 mwpbajfkkrozdtwazwzk.supabase.co
 0.0.0.0 myhpsd2.screenconnect.com
 0.0.0.0 mysoliq.lat
@@ -543,6 +553,7 @@
 0.0.0.0 nexuismods.com
 0.0.0.0 nfshgu.top
 0.0.0.0 nimbus-90.com
+0.0.0.0 nkrnl.cfd
 0.0.0.0 nn.mcgrorys.top
 0.0.0.0 nobleprotect.net
 0.0.0.0 node-status-sync.net
@@ -650,6 +661,7 @@
 0.0.0.0 quartz-pearl.com
 0.0.0.0 questionnaire-buzz-row-trainer.trycloudflare.com
 0.0.0.0 quickrun31.cc
+0.0.0.0 quiet-cell-48b7.richget66666.workers.dev
 0.0.0.0 quill-95.com
 0.0.0.0 qwb.wpoler.help
 0.0.0.0 qwe2.b-cdn.net
@@ -728,7 +740,9 @@
 0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shift.gerhodd.com
 0.0.0.0 sierra.gerhodd.com
+0.0.0.0 simpol.info
 0.0.0.0 sinirbconsultingllc.screenconnect.com
+0.0.0.0 sip-exciting-maximum-assurance.trycloudflare.com
 0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 site.jiancai008.com
 0.0.0.0 site.vietnam852.com
@@ -786,6 +800,7 @@
 0.0.0.0 storage8.hyperfx.info
 0.0.0.0 store-eu-par-6.gofile.io
 0.0.0.0 studiogagnegagne.screenconnect.com
+0.0.0.0 studiogioeli.it
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
 0.0.0.0 sunsundown.com
@@ -833,6 +848,7 @@
 0.0.0.0 trustchecknes.com
 0.0.0.0 tubularservices.com
 0.0.0.0 tunnel-activation.cc
+0.0.0.0 tunnel-latest.cc
 0.0.0.0 tunnel-release.cc
 0.0.0.0 tupsvps.site
 0.0.0.0 tvel.mcgrorys.top
@@ -848,6 +864,7 @@
 0.0.0.0 u.pone.rs
 0.0.0.0 uber-joeleasing.de
 0.0.0.0 uc04ef65e7f4f8f5ac3ffbbed646.dl.dropboxusercontent.com
+0.0.0.0 uc08e9e1856d82fb2244810e9463.dl.dropboxusercontent.com
 0.0.0.0 uc0be4bfd0b65731ccbdc736c791.dl.dropboxusercontent.com
 0.0.0.0 uc24a3d9c0cffaa8602509336616.dl.dropboxusercontent.com
 0.0.0.0 uc300b121025f52e7320fb07b4df.dl.dropboxusercontent.com
@@ -873,6 +890,7 @@
 0.0.0.0 vahanechalan.duckdns.org
 0.0.0.0 valentimadvocacia.com.br
 0.0.0.0 valerovati03.github.io
+0.0.0.0 vampstlr.xyz
 0.0.0.0 vaul8.s3.us-east-2.amazonaws.com
 0.0.0.0 vd1s.hypstok.info
 0.0.0.0 vd2s.hypstok.info
@@ -895,6 +913,8 @@
 0.0.0.0 web-managerautomationsetup.es
 0.0.0.0 websenorllc.com
 0.0.0.0 weedstealer.xyz
+0.0.0.0 wehrbedarf.de
+0.0.0.0 wehrvergabe.de
 0.0.0.0 wemqmewkqewq.work.gd
 0.0.0.0 whispragency.com
 0.0.0.0 white-band-a6fb.to-o-ls-mee.workers.dev
@@ -926,10 +946,13 @@
 0.0.0.0 www.feroxtechnologies.solutions
 0.0.0.0 www.getfreecash.xyz
 0.0.0.0 www.grg1n.com
+0.0.0.0 www.hollingsworthkelley.com
 0.0.0.0 www.jubex.eu
+0.0.0.0 www.kanzleikotz.de
 0.0.0.0 www.kop4r.com
 0.0.0.0 www.maplezenith.live
 0.0.0.0 www.mediafire.com
+0.0.0.0 www.nb1d5v.com
 0.0.0.0 www.nightmare-cheats.su
 0.0.0.0 www.payap.ir
 0.0.0.0 www.puntacanacatamaransparty.com
@@ -946,6 +969,8 @@
 0.0.0.0 www.vcc-data.bond
 0.0.0.0 www.vertansoft.com
 0.0.0.0 www.vfils.shop
+0.0.0.0 www.wehrbedarf.de
+0.0.0.0 www.wehrvergabe.de
 0.0.0.0 www.wqrn59d.com
 0.0.0.0 www.x9q.top
 0.0.0.0 wyp.hyperseqk.icu
