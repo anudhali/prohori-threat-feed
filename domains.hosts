@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-05T20:42:29.251376+00:00
+# Generated: 2026-12-06T07:50:16.855160+00:00
 0.0.0.0 10xmac.com
 0.0.0.0 123872.xyz
 0.0.0.0 1628394.xyz
@@ -12,7 +12,6 @@
 0.0.0.0 2.26.150.99.sslip.io
 0.0.0.0 2.57.122.176.nip.io
 0.0.0.0 217sosaiem.pages.dev
-0.0.0.0 221.37.167.72.host.secureserver.net
 0.0.0.0 222.164.194.35.bc.googleusercontent.com
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 28ac1a-47fe-97aa9fa-081953438-583a20e8.brackendell.cc
@@ -57,7 +56,6 @@
 0.0.0.0 alpha.gerhodd.com
 0.0.0.0 amcchina.com
 0.0.0.0 android-apk.b-cdn.net
-0.0.0.0 antibotchecker.pro
 0.0.0.0 antimalwarediagnostics.st
 0.0.0.0 anubisclient.net
 0.0.0.0 anvil13.com
@@ -91,7 +89,6 @@
 0.0.0.0 beneon3.hypstok.info
 0.0.0.0 beneon4.hypstok.info
 0.0.0.0 beneon5.hypstok.info
-0.0.0.0 bergdorfgoodmanbag.com
 0.0.0.0 beta80.gerhodd.com
 0.0.0.0 beyondpilot.com
 0.0.0.0 bhenchod.rabinda-sarobar.online
@@ -235,7 +232,6 @@
 0.0.0.0 download-featherwallet.org
 0.0.0.0 download.go-xlr.com
 0.0.0.0 download1076.mediafire.com
-0.0.0.0 download1336.mediafire.com
 0.0.0.0 download1349.mediafire.com
 0.0.0.0 download1476.mediafire.com
 0.0.0.0 download1523.mediafire.com
@@ -245,12 +241,10 @@
 0.0.0.0 download1654.mediafire.com
 0.0.0.0 download2260.mediafire.com
 0.0.0.0 download2272.mediafire.com
-0.0.0.0 download2275.mediafire.com
 0.0.0.0 download2277.mediafire.com
 0.0.0.0 download2285.mediafire.com
 0.0.0.0 download2286.mediafire.com
 0.0.0.0 download2288.mediafire.com
-0.0.0.0 download2292.mediafire.com
 0.0.0.0 download2294.mediafire.com
 0.0.0.0 download2296.mediafire.com
 0.0.0.0 download2301.mediafire.com
@@ -272,7 +266,6 @@
 0.0.0.0 drisneycdn.com
 0.0.0.0 drive.google.com
 0.0.0.0 drive.usercontent.google.com
-0.0.0.0 dulivo.vu
 0.0.0.0 dx.duxlip.icu
 0.0.0.0 dx.fixlow.shop
 0.0.0.0 dx.kipifs.icu
@@ -322,7 +315,6 @@
 0.0.0.0 fastsetup.lol
 0.0.0.0 fc.yuo123.cc
 0.0.0.0 fcitantibot.pro
-0.0.0.0 fcmelle.de
 0.0.0.0 fd2.eu
 0.0.0.0 featherswallet.net
 0.0.0.0 featherwallet.com
@@ -365,7 +357,6 @@
 0.0.0.0 fujibildern.online
 0.0.0.0 gamma.gerhodd.com
 0.0.0.0 ganeer.com
-0.0.0.0 gapi.amplebatch.in.net
 0.0.0.0 gateway.pinata.cloud
 0.0.0.0 gatlex.com
 0.0.0.0 geek-yellow.cc
@@ -607,12 +598,10 @@
 0.0.0.0 novrixs.net
 0.0.0.0 novrixs.org
 0.0.0.0 npnl34ww.xyz
-0.0.0.0 nurse-trader.conohawing.com
 0.0.0.0 nzf.pages.dev
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
 0.0.0.0 official-anubis.netlify.app
-0.0.0.0 ohwcadvisor.com
 0.0.0.0 ok3.hypstock.info
 0.0.0.0 okieprint.screenconnect.com
 0.0.0.0 on.fixlow.shop
@@ -620,7 +609,6 @@
 0.0.0.0 onimle.com
 0.0.0.0 oomnk.duckdns.org
 0.0.0.0 opdogsforlife.online
-0.0.0.0 openrouter.srv-auth-dlt-msh.in.net
 0.0.0.0 orbitvps.shop
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oringo-client.com
@@ -633,12 +621,10 @@
 0.0.0.0 outline-willow.com
 0.0.0.0 pakdigital.org
 0.0.0.0 panelc.iwillberich.cfd
-0.0.0.0 pannki.com
 0.0.0.0 parallelchain-labs.com
 0.0.0.0 pcdanfhn.appdlhub.workers.dev
 0.0.0.0 pcsa.nu
 0.0.0.0 pdfonlineinvoi745.icu
-0.0.0.0 pebbleanthem.shop
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 peppermintpylon.net
 0.0.0.0 petshoweraclimacao.com.br
@@ -646,7 +632,6 @@
 0.0.0.0 phantom-cheats.pro
 0.0.0.0 phnvuqxgxu28vuuj.public.blob.vercel-storage.com
 0.0.0.0 phoneqwert.cc
-0.0.0.0 phubotnet.duckdns.org
 0.0.0.0 phyan31ug63ubce.icu
 0.0.0.0 physioga.net
 0.0.0.0 pilot.stichtingbhv.nl
@@ -672,6 +657,7 @@
 0.0.0.0 prime.gerhodd.com
 0.0.0.0 primetextechnologies.com
 0.0.0.0 pro.gerhodd.com
+0.0.0.0 prukr.store
 0.0.0.0 pub-317896bf048146a9ba060b0b43641808.r2.dev
 0.0.0.0 pub-37f3a615586d47f4996e932bf6df7670.r2.dev
 0.0.0.0 pub-423927d9b82649c681bc5899c6177996.r2.dev
@@ -715,7 +701,6 @@
 0.0.0.0 raw.githubusercontent.com
 0.0.0.0 rbxaimbot.com
 0.0.0.0 realcashers.pages.dev
-0.0.0.0 recon-rival.nyc.boxd.sh
 0.0.0.0 red-defeated-bass-280.mypinata.cloud
 0.0.0.0 refund-nts-hometax.wuaze.com
 0.0.0.0 relay.lecoindudiabetique.com
@@ -767,7 +752,6 @@
 0.0.0.0 satyavijayi.com
 0.0.0.0 save.nosehhankjh.top
 0.0.0.0 sceemite.com
-0.0.0.0 schemaleap1.com
 0.0.0.0 scjwc.screenconnect.com
 0.0.0.0 scope68.com
 0.0.0.0 screenconnect.pro
@@ -776,7 +760,6 @@
 0.0.0.0 sear-metall.de
 0.0.0.0 sear-recycling.de
 0.0.0.0 sear-stahl.de
-0.0.0.0 secure-link.club
 0.0.0.0 secure-webrez.com
 0.0.0.0 sendit.sh
 0.0.0.0 seohumanoid.com
@@ -869,7 +852,6 @@
 0.0.0.0 storage7.hyperfx.info
 0.0.0.0 storage8.hyperfx.info
 0.0.0.0 store-eu-par-12.gofile.io
-0.0.0.0 store-eu-par-6.gofile.io
 0.0.0.0 studiogagnegagne.screenconnect.com
 0.0.0.0 studiogioeli.it
 0.0.0.0 sugarfreedcup.co.za
@@ -898,7 +880,6 @@
 0.0.0.0 tgnllqvbzqhl.github.io
 0.0.0.0 thegeneralipsscanner.co
 0.0.0.0 thegifthive.co.za
-0.0.0.0 thelkfklef.com
 0.0.0.0 theonepropertydevelopment.com
 0.0.0.0 therb.fixlow.shop
 0.0.0.0 thewildandfreecafe.screenconnect.com
@@ -988,7 +969,6 @@
 0.0.0.0 virtual-video-session.com
 0.0.0.0 voxuv.com
 0.0.0.0 vps-cb440cc7.vps.ovh.us
-0.0.0.0 vstcl.com
 0.0.0.0 watchwithme.io
 0.0.0.0 watt-n8n.duckdns.org
 0.0.0.0 web-managerautomationsetup.es
@@ -1031,7 +1011,6 @@
 0.0.0.0 www.grg1n.com
 0.0.0.0 www.haiwangapps.com
 0.0.0.0 www.hollingsworthkelley.com
-0.0.0.0 www.jubex.eu
 0.0.0.0 www.kanzleikotz.de
 0.0.0.0 www.kommunal-vergabe.de
 0.0.0.0 www.kop4r.com
@@ -1039,7 +1018,6 @@
 0.0.0.0 www.lvz-system.de
 0.0.0.0 www.mediafire.com
 0.0.0.0 www.nb1d5v.com
-0.0.0.0 www.payap.ir
 0.0.0.0 www.puntacanacatamaransparty.com
 0.0.0.0 www.resight-cheats.com
 0.0.0.0 www.ru4w1dq.com
