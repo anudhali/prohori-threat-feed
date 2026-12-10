@@ -1,7 +1,8 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-10T03:22:25.376436+00:00
+# Generated: 2026-12-10T23:09:40.059359+00:00
 0.0.0.0 10xmac.com
 0.0.0.0 11111111111111111111111111111111.solosquad.cfd
+0.0.0.0 1117kkllj.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 114514shit.top
 0.0.0.0 120fps.pages.dev
 0.0.0.0 123872.xyz
@@ -20,6 +21,7 @@
 0.0.0.0 28ac1a-47fe-97aa9fa-081953438-583a20e8.brackendell.cc
 0.0.0.0 2duo.com.br
 0.0.0.0 2glossy.com
+0.0.0.0 2qqqqq.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
 0.0.0.0 45.156.87.102.sslip.io
 0.0.0.0 4seasonsfloor.screenconnect.com
@@ -28,6 +30,7 @@
 0.0.0.0 70.179.169.192.host.secureserver.net
 0.0.0.0 77-239-124-172.sslip.io
 0.0.0.0 77-239-124-175.sslip.io
+0.0.0.0 79.43.175.22.nip.io
 0.0.0.0 a.mangr.shop
 0.0.0.0 aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 aasss111222222.tos-cn-beijing.volces.com
@@ -168,8 +171,10 @@
 0.0.0.0 ckdh.hypstok.info
 0.0.0.0 clarkstonfamilydental.screenconnect.com
 0.0.0.0 claude-flare-verification.vercel.app
+0.0.0.0 cleardocumentdesk.site
 0.0.0.0 cli.clipdghhs.top
 0.0.0.0 clod.lippasswer.top
+0.0.0.0 cloud-quick.link
 0.0.0.0 cloud.gerhodd.com
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudfiles-storage.com
@@ -197,6 +202,7 @@
 0.0.0.0 das.innoviafinance.com
 0.0.0.0 dashijie2026.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 datatimes.centralus.cloudapp.azure.com
+0.0.0.0 daveperrymiller.screenconnect.com
 0.0.0.0 daxogon.xyz
 0.0.0.0 dd.feelkls.icu
 0.0.0.0 dd.kiptip.icu
@@ -255,7 +261,6 @@
 0.0.0.0 download2345.mediafire.com
 0.0.0.0 download2363.mediafire.com
 0.0.0.0 download942.mediafire.com
-0.0.0.0 downloads.getmonero.org
 0.0.0.0 downloads.goxlr.studio
 0.0.0.0 downloads.unoplayy.com
 0.0.0.0 dozen-touched-but-flyer.trycloudflare.com
@@ -266,6 +271,7 @@
 0.0.0.0 drisneycdn.com
 0.0.0.0 drive.google.com
 0.0.0.0 drive.usercontent.google.com
+0.0.0.0 dual2watch.com
 0.0.0.0 dx.duxlip.icu
 0.0.0.0 dx.fixlow.shop
 0.0.0.0 dx.kipifs.icu
@@ -290,6 +296,7 @@
 0.0.0.0 earthquake-retention-formed-gets.trycloudflare.com
 0.0.0.0 easy-chat-168.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 eccvk2xesr.orgsuccession.com
+0.0.0.0 echovoicechat.com
 0.0.0.0 edge.gerhodd.com
 0.0.0.0 edge.kpe-engine.com
 0.0.0.0 edge2.speedstest.org
@@ -419,6 +426,7 @@
 0.0.0.0 hechman.top
 0.0.0.0 help.windows64.men
 0.0.0.0 hermosa-pizza-lyon.com
+0.0.0.0 heybich.duckdns.org
 0.0.0.0 hf-mirror.com
 0.0.0.0 hfm-qnyxrf78xc1i0k.cfd
 0.0.0.0 hgftuhfugefrkypkpadj.supabase.co
@@ -436,6 +444,7 @@
 0.0.0.0 horrornightsmp.com
 0.0.0.0 hospital-prod-bucket.s3.amazonaws.com
 0.0.0.0 hospital-prod-bucket.s3.ap-southeast-1.amazonaws.com
+0.0.0.0 host.heck.id.vn
 0.0.0.0 hp.duxlip.icu
 0.0.0.0 hp.hyperseqk.icu
 0.0.0.0 hp.kipifs.icu
@@ -546,6 +555,7 @@
 0.0.0.0 luxapi.icu
 0.0.0.0 lvr-system.de
 0.0.0.0 lvz-system.de
+0.0.0.0 maccy.at
 0.0.0.0 maha-parivahan.duckdns.org
 0.0.0.0 maltavps.online
 0.0.0.0 maprivahanna.duckdns.org
@@ -557,6 +567,7 @@
 0.0.0.0 mebel-leningradka.ru
 0.0.0.0 meeeinvite.info
 0.0.0.0 mega.nz
+0.0.0.0 melatibiru.win
 0.0.0.0 mellitness.org
 0.0.0.0 merra.grihemiaziarirubiav.com
 0.0.0.0 microsofttelemetryservices.st
@@ -587,6 +598,7 @@
 0.0.0.0 msdnn.anondns.net
 0.0.0.0 multihub.ink
 0.0.0.0 multimedia-penetration-gba-perry.trycloudflare.com
+0.0.0.0 multiroblox.app
 0.0.0.0 multiroblox.cc
 0.0.0.0 muniebiz.com
 0.0.0.0 mwpbajfkkrozdtwazwzk.supabase.co
@@ -620,6 +632,7 @@
 0.0.0.0 nova.gerhodd.com
 0.0.0.0 novrixs.net
 0.0.0.0 novrixs.org
+0.0.0.0 noxsoftware.cc
 0.0.0.0 nzembassygovt.net
 0.0.0.0 nzf.pages.dev
 0.0.0.0 odinclient.com
@@ -645,6 +658,7 @@
 0.0.0.0 ornm.top
 0.0.0.0 oss.sky678.cc
 0.0.0.0 ourbeam.tv
+0.0.0.0 ourpublic.site
 0.0.0.0 outline-willow.com
 0.0.0.0 pakdigital.org
 0.0.0.0 panelc.iwillberich.cfd
@@ -716,7 +730,9 @@
 0.0.0.0 quantum72.gerhodd.com
 0.0.0.0 quartz-pearl.com
 0.0.0.0 questionnaire-buzz-row-trainer.trycloudflare.com
+0.0.0.0 quickqxx64.oss-cn-chengdu.aliyuncs.com
 0.0.0.0 quickrun31.cc
+0.0.0.0 quiclkq.com
 0.0.0.0 quiet-cell-48b7.richget66666.workers.dev
 0.0.0.0 qwe.santa-clara-1.storage.gcore.dev
 0.0.0.0 qwe2.b-cdn.net
@@ -727,6 +743,7 @@
 0.0.0.0 r.lolololololpopop.com
 0.0.0.0 ralph-schinagl.com
 0.0.0.0 raster15.com
+0.0.0.0 ratsafety.com
 0.0.0.0 raw.githubusercontent.com
 0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxhub.app
@@ -736,6 +753,7 @@
 0.0.0.0 rbxshade.com
 0.0.0.0 rbxtool.me
 0.0.0.0 realcashers.pages.dev
+0.0.0.0 realrim.com
 0.0.0.0 red-defeated-bass-280.mypinata.cloud
 0.0.0.0 reefrapids4241.vercel.app
 0.0.0.0 refund-nts-hometax.wuaze.com
@@ -749,6 +767,7 @@
 0.0.0.0 repo.huaweicloud.com
 0.0.0.0 res.stackra.io
 0.0.0.0 res2.topkitss.icu
+0.0.0.0 reshade.lol
 0.0.0.0 reshow35.com
 0.0.0.0 ret.cloudrack.in.net
 0.0.0.0 rewardgoldshop.com
@@ -763,9 +782,12 @@
 0.0.0.0 robloxscript1.top
 0.0.0.0 robloxshader.b-cdn.net
 0.0.0.0 robloxshaders.b-cdn.net
+0.0.0.0 robloxsupp.eu
 0.0.0.0 roblxploit.com
 0.0.0.0 rockymountainstoneart.screenconnect.com
 0.0.0.0 roclone.com
+0.0.0.0 romulti.app
+0.0.0.0 romulti.me
 0.0.0.0 roshadedownload.icu
 0.0.0.0 roshaders.cc
 0.0.0.0 royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev
@@ -918,6 +940,8 @@
 0.0.0.0 sxdx1.fixlow.shop
 0.0.0.0 sxdx2.fixlow.shop
 0.0.0.0 sync.gerhodd.com
+0.0.0.0 syncpopcorn.com
+0.0.0.0 syscore.sbs
 0.0.0.0 systemnotifier.st
 0.0.0.0 systhub.top
 0.0.0.0 t-trustresnew.com
@@ -1095,6 +1119,7 @@
 0.0.0.0 www.wehrvergabe.de
 0.0.0.0 www.wqrn59d.com
 0.0.0.0 www.x9q.top
+0.0.0.0 www.xedlpjs.cn
 0.0.0.0 wyp.hyperseqk.icu
 0.0.0.0 x0.at
 0.0.0.0 xaerosminimap.com
