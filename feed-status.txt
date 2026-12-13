@@ -1,3 +1,3 @@
 source=URLhaus urls_recent.txt
-generated_utc=2026-12-12T09:47:39.669401+00:00
-host_count=1144
+generated_utc=2026-12-13T04:42:32.394106+00:00
+host_count=1118
