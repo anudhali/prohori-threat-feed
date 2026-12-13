@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-13T04:42:32.394106+00:00
+# Generated: 2026-12-13T21:59:11.754313+00:00
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 10xmac.com
 0.0.0.0 11111111111111111111111111111111.solosquad.cfd
@@ -41,6 +41,7 @@
 0.0.0.0 aceovercomers.screenconnect.com
 0.0.0.0 acten.topickks.icu
 0.0.0.0 activation-full.sbs
+0.0.0.0 activation-gate.sbs
 0.0.0.0 activation-suite.xyz
 0.0.0.0 activation-tunel.xyz
 0.0.0.0 activator-tunnel.cc
@@ -67,9 +68,11 @@
 0.0.0.0 api-runelite.net
 0.0.0.0 api.jsonbin.io
 0.0.0.0 api.jsonstorage.net
+0.0.0.0 apk.penpalapp.me
 0.0.0.0 app.dposs.cc
 0.0.0.0 app.gerhodd.com
 0.0.0.0 app41.gerhodd.com
+0.0.0.0 applestore.host
 0.0.0.0 arakelian-corner.com
 0.0.0.0 arclabio.com
 0.0.0.0 artpdf.scienceontheweb.net
@@ -77,7 +80,9 @@
 0.0.0.0 aspenpeak836.vercel.app
 0.0.0.0 atomicplanets.cc
 0.0.0.0 authguild.net
+0.0.0.0 avalonmc.fun
 0.0.0.0 aws-edge-10273753.io
+0.0.0.0 b1a4ff1255d9.blob.upstash.io
 0.0.0.0 balladquartz.com
 0.0.0.0 banknagariamp.quest
 0.0.0.0 bbb.gooddowning.com
@@ -136,6 +141,7 @@
 0.0.0.0 capturaya.pages.dev
 0.0.0.0 casasmediterraneas.com
 0.0.0.0 cassiteritecashel.info
+0.0.0.0 ccgclient.pages.dev
 0.0.0.0 cda.fixiow.icu
 0.0.0.0 cdc.fixiow.icu
 0.0.0.0 cdhp.mergeps.icu
@@ -150,7 +156,9 @@
 0.0.0.0 cdn.jsdelivr.net
 0.0.0.0 cdn1.fixiow.icu
 0.0.0.0 cdn1.hyperfxs.icu
+0.0.0.0 centeroxx.duckdns.org
 0.0.0.0 cf-webapi.cfd
+0.0.0.0 challan.mparivahan.cfd
 0.0.0.0 changxs.top
 0.0.0.0 cheatscan.club
 0.0.0.0 checkapi.icu
@@ -168,7 +176,6 @@
 0.0.0.0 claude-flare-verification.vercel.app
 0.0.0.0 cleardocumentdesk.site
 0.0.0.0 clod.lippasswer.top
-0.0.0.0 cloud-quick.link
 0.0.0.0 cloud.gerhodd.com
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudfiles-storage.com
@@ -220,6 +227,7 @@
 0.0.0.0 dlk7m2xq.0dp.workers.dev
 0.0.0.0 dnfgz.buzz
 0.0.0.0 doc.pdf-unico.lat
+0.0.0.0 docs.github.com
 0.0.0.0 docsloaded.site
 0.0.0.0 docuf.sfo3.digitaloceanspaces.com
 0.0.0.0 documentary-evidence-69273549.pages.dev
@@ -286,6 +294,7 @@
 0.0.0.0 easy-chat-168.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 eccvk2xesr.orgsuccession.com
 0.0.0.0 echallan.uk
+0.0.0.0 echallanwer.shop
 0.0.0.0 echovoicechat.com
 0.0.0.0 edge.gerhodd.com
 0.0.0.0 edge.kpe-engine.com
@@ -295,6 +304,7 @@
 0.0.0.0 elderly-turquoise-hare.myfilebase.com
 0.0.0.0 elev.mcgrorys.top
 0.0.0.0 elwqelwqele.duckdns.org
+0.0.0.0 enbfxbx5o9aim6.s3.ap-south-1.amazonaws.com
 0.0.0.0 epsilonau.shop-theeloncode.com
 0.0.0.0 ern-register.de
 0.0.0.0 ern-system.de
@@ -318,6 +328,7 @@
 0.0.0.0 fastpkg64.cc
 0.0.0.0 fastsetup.lol
 0.0.0.0 fd2.eu
+0.0.0.0 fdghertherthrthertherthert.shop
 0.0.0.0 featherswallet.net
 0.0.0.0 featherwallet.com
 0.0.0.0 fern46.com
@@ -381,6 +392,7 @@
 0.0.0.0 gitlab.com
 0.0.0.0 gitscore.cc
 0.0.0.0 gl-inet.top
+0.0.0.0 globallinux.org
 0.0.0.0 globaloneassist.com
 0.0.0.0 glonas.am
 0.0.0.0 go82.gerhodd.com
@@ -405,6 +417,7 @@
 0.0.0.0 hadescheats.cc
 0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
+0.0.0.0 hana.by
 0.0.0.0 hand.genddos.st
 0.0.0.0 harmonygrovesd3.screenconnect.com
 0.0.0.0 hasansunnah.xyz
@@ -428,6 +441,7 @@
 0.0.0.0 hop.rzdio.icu
 0.0.0.0 hopiumsosaiem.pages.dev
 0.0.0.0 horizonlauncher.net
+0.0.0.0 hornparakeet.github.io
 0.0.0.0 horrornightsmp.com
 0.0.0.0 hospital-prod-bucket.s3.amazonaws.com
 0.0.0.0 hospital-prod-bucket.s3.ap-southeast-1.amazonaws.com
@@ -455,8 +469,10 @@
 0.0.0.0 immortaldefense.biz
 0.0.0.0 imperia243.com
 0.0.0.0 importexportsgenius.com
+0.0.0.0 in.challan.win
 0.0.0.0 in.echallan.fans
 0.0.0.0 incypreaw.pages.dev
+0.0.0.0 infernalwaspforceps.github.io
 0.0.0.0 infinitevote.com
 0.0.0.0 invite-track.top
 0.0.0.0 ioknet.kehma.online
@@ -515,6 +531,7 @@
 0.0.0.0 lcdxuygt.com
 0.0.0.0 ld-me.sbs
 0.0.0.0 ldbnaldjfajggfa.xxe1211.xyz
+0.0.0.0 leap-bronze.com
 0.0.0.0 legal-proof-document-42326721.pages.dev
 0.0.0.0 lemonbalmstele.net
 0.0.0.0 lianagomes.com.br
@@ -580,6 +597,8 @@
 0.0.0.0 mparivaahana.duckdns.org
 0.0.0.0 mparivahaanchallan02.duckdns.org
 0.0.0.0 mparivahaann08.duckdns.org
+0.0.0.0 mparivahannxtgen.org
+0.0.0.0 mparivahanviewdash.digital
 0.0.0.0 mparivahna.duckdns.org
 0.0.0.0 mparivhanna.duckdns.org
 0.0.0.0 mprivahanan.duckdns.org
@@ -596,6 +615,7 @@
 0.0.0.0 nenter.fixlow.shop
 0.0.0.0 nenters.fixlow.shop
 0.0.0.0 neon.gerhodd.com
+0.0.0.0 nestvoyage8.com
 0.0.0.0 new-file-vthmc.ko7u8b.space
 0.0.0.0 new-file-yuanj.ko7u8b.space
 0.0.0.0 nexguard.pro
@@ -619,6 +639,7 @@
 0.0.0.0 novrixs.net
 0.0.0.0 novrixs.org
 0.0.0.0 noxsoftware.cc
+0.0.0.0 npc2txsxp23zyii.s3.ap-south-1.amazonaws.com
 0.0.0.0 nzembassygovt.net
 0.0.0.0 nzf.pages.dev
 0.0.0.0 odinclient.com
@@ -633,6 +654,7 @@
 0.0.0.0 oobinson.lol
 0.0.0.0 oomnk.duckdns.org
 0.0.0.0 opdogsforlife.online
+0.0.0.0 orbitlinux.org
 0.0.0.0 orbitvps.shop
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oringo-client.com
@@ -702,6 +724,7 @@
 0.0.0.0 pub-a224f807124742f6bd3e49da8fe762a5.r2.dev
 0.0.0.0 pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev
 0.0.0.0 pub-c2333fd98ad04e31be785553c40467a4.r2.dev
+0.0.0.0 pub-d619ce1f64de492eb1dbbcef3356b789.r2.dev
 0.0.0.0 pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev
 0.0.0.0 pub-f6745cf8efe14679acfbe49bedff70af.r2.dev
 0.0.0.0 pyp.hyperseqk.icu
@@ -729,11 +752,14 @@
 0.0.0.0 rbxhub.app
 0.0.0.0 rbxmulti.live
 0.0.0.0 rbxmulti.pro
+0.0.0.0 rbxmulti.pw
 0.0.0.0 rbxnexus.me
 0.0.0.0 rbxshade.com
 0.0.0.0 rbxtool.me
 0.0.0.0 realcashers.pages.dev
+0.0.0.0 realcutor.com
 0.0.0.0 realrim.com
+0.0.0.0 rectanglevanmanor84.github.io
 0.0.0.0 red-defeated-bass-280.mypinata.cloud
 0.0.0.0 reefrapids4241.vercel.app
 0.0.0.0 refund-nts-hometax.wuaze.com
@@ -768,6 +794,7 @@
 0.0.0.0 roshadedownload.icu
 0.0.0.0 roshaders.cc
 0.0.0.0 royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev
+0.0.0.0 rr1krqu3s10ip3vn.s3.ap-south-1.amazonaws.com
 0.0.0.0 run.gerhodd.com
 0.0.0.0 runelite.ch
 0.0.0.0 runeliteplus.net
@@ -805,6 +832,7 @@
 0.0.0.0 sendit.sh
 0.0.0.0 seraitsgame.pages.dev
 0.0.0.0 sert-info.icu
+0.0.0.0 serverlinux24.org
 0.0.0.0 servoxs.com
 0.0.0.0 setorderta.rest
 0.0.0.0 setup31.gerhodd.com
@@ -841,6 +869,7 @@
 0.0.0.0 skyhanni.me
 0.0.0.0 skyhanni.st
 0.0.0.0 skyocean.lol
+0.0.0.0 slatebetweenguide.github.io
 0.0.0.0 soft-place.top
 0.0.0.0 solar.gerhodd.com
 0.0.0.0 solidapi.icu
@@ -918,6 +947,7 @@
 0.0.0.0 systemnotifier.st
 0.0.0.0 systhub.top
 0.0.0.0 taunahi.st
+0.0.0.0 taxauditie.com
 0.0.0.0 tb.mm298.top
 0.0.0.0 teambounder.com
 0.0.0.0 teamfreightdk.com
@@ -928,6 +958,7 @@
 0.0.0.0 tgnllqvbzqhl.github.io
 0.0.0.0 thegeneralipsscanner.co
 0.0.0.0 thegifthive.co.za
+0.0.0.0 themiamicarwash.com
 0.0.0.0 theonepropertydevelopment.com
 0.0.0.0 therb.fixlow.shop
 0.0.0.0 thewildandfreecafe.screenconnect.com
@@ -945,8 +976,11 @@
 0.0.0.0 toolkit-donwload-app.rest
 0.0.0.0 tools.bombay.st
 0.0.0.0 tools.lumma.cy
+0.0.0.0 toosilky.com
+0.0.0.0 tophelmetcams.com
 0.0.0.0 topkitss.icu
 0.0.0.0 trail-99.com
+0.0.0.0 transformbridge.pro
 0.0.0.0 tray.gerhodd.com
 0.0.0.0 tray31.gerhodd.com
 0.0.0.0 treasurer-dietary-designed-conversation.trycloudflare.com
@@ -986,6 +1020,7 @@
 0.0.0.0 ucd58356be4dd7a3e1092ee6f927.dl.dropboxusercontent.com
 0.0.0.0 ucf3cc224885c384072c2ae313c5.dl.dropboxusercontent.com
 0.0.0.0 ucfde701b5e4113cb412bd21295d.dl.dropboxusercontent.com
+0.0.0.0 ukrainian-queens.com
 0.0.0.0 unlock-tool.cc
 0.0.0.0 unlock-tools.org
 0.0.0.0 unlocktool.click
@@ -1006,6 +1041,7 @@
 0.0.0.0 vd1s.hypstok.info
 0.0.0.0 vd2s.hypstok.info
 0.0.0.0 vd3s.hypstok.info
+0.0.0.0 vdyuco.cc
 0.0.0.0 vega.gerhodd.com
 0.0.0.0 velmontriq.net
 0.0.0.0 veloxgame.su
@@ -1073,6 +1109,8 @@
 0.0.0.0 www.kanzleikotz.de
 0.0.0.0 www.kommunal-vergabe.de
 0.0.0.0 www.kop4r.com
+0.0.0.0 www.krungsriv1.com
+0.0.0.0 www.lightcord.net
 0.0.0.0 www.lightcord.one
 0.0.0.0 www.lvr-system.de
 0.0.0.0 www.lvz-system.de
@@ -1098,9 +1136,11 @@
 0.0.0.0 www.x9q.top
 0.0.0.0 www.xedlpjs.cn
 0.0.0.0 wyp.hyperseqk.icu
+0.0.0.0 x2brnw13qpjo4c.s3.ap-south-1.amazonaws.com
 0.0.0.0 xaerosminimap.com
 0.0.0.0 xeno-executor.com
 0.0.0.0 xenodownload.lol
+0.0.0.0 xfer.micasoft.co
 0.0.0.0 xy2-1469461062.cos.ap-jakarta.myqcloud.com
 0.0.0.0 xyzs-software-hub.pages.dev
 0.0.0.0 yekyahora.com
