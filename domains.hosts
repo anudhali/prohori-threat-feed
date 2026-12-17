@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-17T06:09:48.067340+00:00
+# Generated: 2026-12-17T13:28:54.050874+00:00
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 0water.tattoo
 0.0.0.0 10xmac.com
@@ -10,6 +10,7 @@
 0.0.0.0 123872.xyz
 0.0.0.0 1628394.xyz
 0.0.0.0 1688360.cc
+0.0.0.0 1810000000.xyz
 0.0.0.0 18tllktok.xyz
 0.0.0.0 195.178.110.200.sslip.io
 0.0.0.0 1pcsa.nu
@@ -88,6 +89,7 @@
 0.0.0.0 aspenpeak836.vercel.app
 0.0.0.0 aspserv.top
 0.0.0.0 assets.flyno.xyz
+0.0.0.0 assets.plesk.com
 0.0.0.0 authguild.net
 0.0.0.0 avalonmc.fun
 0.0.0.0 aws-edge-10273753.io
@@ -121,6 +123,7 @@
 0.0.0.0 bit60.gerhodd.com
 0.0.0.0 bkktech-thai.com
 0.0.0.0 blinuxshell.ir
+0.0.0.0 blood-soft.com
 0.0.0.0 bloombertrading.com
 0.0.0.0 blue07.tattoo
 0.0.0.0 bmq1c.hypstock.info
@@ -204,19 +207,23 @@
 0.0.0.0 copyright-proof-97282967.pages.dev
 0.0.0.0 corzclient.cc
 0.0.0.0 cosmicsky.cc
+0.0.0.0 crmocv.ru
 0.0.0.0 csjdasioeqwgpt.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 cutecraft.shop
 0.0.0.0 cuyarts.com.pe
 0.0.0.0 cyber.gerhodd.com
+0.0.0.0 cynthia-haynes.com
 0.0.0.0 d2logistics.screenconnect.com
 0.0.0.0 da7wg.realtimefuturedev.buzz
 0.0.0.0 das.innoviafinance.com
+0.0.0.0 dash.dsn.ovh
 0.0.0.0 dash.mpf-ssd.space
 0.0.0.0 dashijie2026.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 datatimes.centralus.cloudapp.azure.com
 0.0.0.0 daveperrymiller.screenconnect.com
 0.0.0.0 daxogon.xyz
+0.0.0.0 dcxd.lol
 0.0.0.0 dd.feelkls.icu
 0.0.0.0 dd.kiptip.icu
 0.0.0.0 deep77.tattoo
@@ -268,6 +275,7 @@
 0.0.0.0 download2286.mediafire.com
 0.0.0.0 download2294.mediafire.com
 0.0.0.0 download2301.mediafire.com
+0.0.0.0 download2328.mediafire.com
 0.0.0.0 download2338.mediafire.com
 0.0.0.0 download2339.mediafire.com
 0.0.0.0 download2345.mediafire.com
@@ -323,6 +331,7 @@
 0.0.0.0 ei3z1n2ca2kc.s3.ap-south-1.amazonaws.com
 0.0.0.0 elderly-turquoise-hare.myfilebase.com
 0.0.0.0 elwqelwqele.duckdns.org
+0.0.0.0 elzarbx.pro
 0.0.0.0 enbfxbx5o9aim6.s3.ap-south-1.amazonaws.com
 0.0.0.0 ern-register.de
 0.0.0.0 ern-system.de
@@ -355,6 +364,7 @@
 0.0.0.0 file-installer.cc
 0.0.0.0 file-loader.sbs
 0.0.0.0 file.celciuscreditor.com
+0.0.0.0 filebin.net
 0.0.0.0 files.catbox.moe
 0.0.0.0 files.cdh8u.xyz
 0.0.0.0 files.kaiten.ru
@@ -369,6 +379,7 @@
 0.0.0.0 fitbodnz.com
 0.0.0.0 fixedsosaiem.pages.dev
 0.0.0.0 fjweqfgwef.top
+0.0.0.0 flake.live
 0.0.0.0 floating-ark.com
 0.0.0.0 florinn.dev
 0.0.0.0 flowlokset.com
@@ -406,6 +417,7 @@
 0.0.0.0 ghfast.top
 0.0.0.0 ghproxy.net
 0.0.0.0 gist.githubusercontent.com
+0.0.0.0 gistgithub.live
 0.0.0.0 gitapp.best
 0.0.0.0 gitapp.click
 0.0.0.0 gitapp.shop
@@ -443,6 +455,7 @@
 0.0.0.0 harmonygrovesd3.screenconnect.com
 0.0.0.0 hasansunnah.xyz
 0.0.0.0 havenleaf3.com
+0.0.0.0 headbots.team
 0.0.0.0 hechman.top
 0.0.0.0 help.windows64.men
 0.0.0.0 hermosa-pizza-lyon.com
@@ -528,6 +541,7 @@
 0.0.0.0 kittycraftplugins.net
 0.0.0.0 kizavum.shop
 0.0.0.0 kkam.download
+0.0.0.0 kkzzgdc0uc1o.s3.ap-south-1.amazonaws.com
 0.0.0.0 kmeslo.com
 0.0.0.0 kmfmuvccspkiqucbiszb.supabase.co
 0.0.0.0 kommunal-vergabe.de
@@ -567,6 +581,7 @@
 0.0.0.0 linkspace.su
 0.0.0.0 litter.catbox.moe
 0.0.0.0 live.sysinternals.com
+0.0.0.0 loadnode.cc
 0.0.0.0 loayardes.cc
 0.0.0.0 lol.businesstour.net
 0.0.0.0 longshotrecomp.com
@@ -618,7 +633,10 @@
 0.0.0.0 mparivaahana.duckdns.org
 0.0.0.0 mparivahaanchallan02.duckdns.org
 0.0.0.0 mparivahaann08.duckdns.org
+0.0.0.0 mparivahan-challanlink.org
+0.0.0.0 mparivahan-cngov.pages.dev
 0.0.0.0 mparivahan-nxtgen10.org
+0.0.0.0 mparivahan.click
 0.0.0.0 mparivahan.nextgenn.link
 0.0.0.0 mparivahan.nextgenn.site
 0.0.0.0 mparivahanchallan.org
@@ -636,21 +654,27 @@
 0.0.0.0 multirbx.foo
 0.0.0.0 multiroblox.app
 0.0.0.0 multiroblox.cc
+0.0.0.0 multiroblox.co
+0.0.0.0 multiroblx.com
 0.0.0.0 muniebiz.com
 0.0.0.0 mwpbajfkkrozdtwazwzk.supabase.co
 0.0.0.0 mysoliq.lat
 0.0.0.0 n3ws.net
+0.0.0.0 nameless-haze-32f6.karenhryannie.workers.dev
 0.0.0.0 naomiwellness.screenconnect.com
 0.0.0.0 nbdkdajf234.xyz
 0.0.0.0 neon.gerhodd.com
+0.0.0.0 nersdeoyioyrpr.com
 0.0.0.0 nestvoyage8.com
 0.0.0.0 nextgebmparivahan-m8.net
 0.0.0.0 nextgenmparivahan.online
 0.0.0.0 nextgenmparivahan.qpon
+0.0.0.0 nextgenmparivahanechallangoveindia.pages.dev
 0.0.0.0 nextgenmpariwahan.pages.dev
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nexuismods.com
 0.0.0.0 nfc-files.pages.dev
+0.0.0.0 nfduewjg.one
 0.0.0.0 nhfchurch.screenconnect.com
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nimbusanchor2.com
@@ -666,16 +690,19 @@
 0.0.0.0 notarat.anouarbekhouche5.workers.dev
 0.0.0.0 nova-client.com
 0.0.0.0 nova.gerhodd.com
+0.0.0.0 novrixs.info
 0.0.0.0 novrixs.org
 0.0.0.0 noxsoftware.cc
 0.0.0.0 npc2txsxp23zyii.s3.ap-south-1.amazonaws.com
 0.0.0.0 ntfy.sh
 0.0.0.0 nzembassygovt.net
 0.0.0.0 nzf.pages.dev
+0.0.0.0 o2pfhd1towdxn.s3.ap-south-1.amazonaws.com
 0.0.0.0 oauth.netbridge.puerdi.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
 0.0.0.0 oeirn.top
+0.0.0.0 oeurn.cc
 0.0.0.0 ok3.hypstock.info
 0.0.0.0 omnet.cfd
 0.0.0.0 omnet.sbs
@@ -754,12 +781,14 @@
 0.0.0.0 pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev
 0.0.0.0 pub-f6745cf8efe14679acfbe49bedff70af.r2.dev
 0.0.0.0 pyp.hyperseqk.icu
+0.0.0.0 q4pjjlelmxwi.s3.ap-south-1.amazonaws.com
 0.0.0.0 qadamcash.top
 0.0.0.0 qelvhash.com
 0.0.0.0 qqq.gooddowning.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 quantum.gerhodd.com
 0.0.0.0 quantum72.gerhodd.com
+0.0.0.0 quexhv.rest
 0.0.0.0 quickqxx64.oss-cn-chengdu.aliyuncs.com
 0.0.0.0 quickrun31.cc
 0.0.0.0 quiclkq.com
@@ -809,6 +838,7 @@
 0.0.0.0 rmp.computer
 0.0.0.0 ro-shade.lol
 0.0.0.0 ro-shade.top
+0.0.0.0 roblocl.pro
 0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-executr.com
 0.0.0.0 robloxscript.top
@@ -880,6 +910,7 @@
 0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shift.gerhodd.com
 0.0.0.0 shiny-morning-e2c1.firma2.workers.dev
+0.0.0.0 shorturl-team.space
 0.0.0.0 sierra.gerhodd.com
 0.0.0.0 simplecopseholding.com
 0.0.0.0 simpol.info
@@ -889,6 +920,7 @@
 0.0.0.0 site.jiancai008.com
 0.0.0.0 site.vietnam852.com
 0.0.0.0 skroc.pl
+0.0.0.0 skx47.link
 0.0.0.0 skyblock-addons.com
 0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblock-extras.org
@@ -993,6 +1025,7 @@
 0.0.0.0 tmjet.org
 0.0.0.0 tmpfiles.org
 0.0.0.0 todenk.com.cn
+0.0.0.0 togacodeby-alone.pages.dev
 0.0.0.0 token-tactics.tech
 0.0.0.0 tokenrelay.pro
 0.0.0.0 toolix.me
@@ -1043,6 +1076,7 @@
 0.0.0.0 ucf3cc224885c384072c2ae313c5.dl.dropboxusercontent.com
 0.0.0.0 ucfde701b5e4113cb412bd21295d.dl.dropboxusercontent.com
 0.0.0.0 ukrainian-queens.com
+0.0.0.0 unishade.cc
 0.0.0.0 unlock-tool.cc
 0.0.0.0 unlock-tools.org
 0.0.0.0 unlocktool.click
@@ -1054,6 +1088,7 @@
 0.0.0.0 updatelinux.org
 0.0.0.0 updates.170-75-167-18.nip.io
 0.0.0.0 updpkg.net
+0.0.0.0 userhubaccount.com
 0.0.0.0 uu.bais66993.com
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 vahanechalan.duckdns.org
@@ -1076,6 +1111,7 @@
 0.0.0.0 videoavarii17-sbs.pages.dev
 0.0.0.0 videoavarii17.sbs
 0.0.0.0 vinacomelectric.top
+0.0.0.0 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
 0.0.0.0 vorza.top
 0.0.0.0 voxuv.com
 0.0.0.0 vpn-online-free-click.pages.dev
@@ -1104,6 +1140,7 @@
 0.0.0.0 wiow2.hypstock.info
 0.0.0.0 wiow3.hypstock.info
 0.0.0.0 wllliams.icu
+0.0.0.0 wm3rti-cloud.github.io
 0.0.0.0 wowowcow.dns.army
 0.0.0.0 wrightwaysocial.screenconnect.com
 0.0.0.0 wuntred.com
@@ -1160,11 +1197,13 @@
 0.0.0.0 xeno-executor.com
 0.0.0.0 xenodownload.lol
 0.0.0.0 xfer.micasoft.co
+0.0.0.0 xjtvvn28k7bb7jsx.s3.ap-south-1.amazonaws.com
 0.0.0.0 xy2-1469461062.cos.ap-jakarta.myqcloud.com
 0.0.0.0 xyzs-software-hub.pages.dev
 0.0.0.0 yekyahora.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 yiwvywwuxkaz.github.io
+0.0.0.0 youtb5st.top
 0.0.0.0 yuyi.new.tg
 0.0.0.0 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 yy-1511015798.cos.ap-guangzhou.myqcloud.com
