@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-17T13:28:54.050874+00:00
+# Generated: 2026-12-17T22:15:57.875797+00:00
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 0water.tattoo
 0.0.0.0 10xmac.com
@@ -13,6 +13,7 @@
 0.0.0.0 1810000000.xyz
 0.0.0.0 18tllktok.xyz
 0.0.0.0 195.178.110.200.sslip.io
+0.0.0.0 1d1fb0bb21b94fc0b017a4dada231e17.signseal.store
 0.0.0.0 1pcsa.nu
 0.0.0.0 1trues.com
 0.0.0.0 2.26.150.99.sslip.io
@@ -86,6 +87,7 @@
 0.0.0.0 arakelian-corner.com
 0.0.0.0 arclabio.com
 0.0.0.0 artpdf.scienceontheweb.net
+0.0.0.0 asmcvx0vb99ldo.s3.ap-south-1.amazonaws.com
 0.0.0.0 aspenpeak836.vercel.app
 0.0.0.0 aspserv.top
 0.0.0.0 assets.flyno.xyz
@@ -125,6 +127,7 @@
 0.0.0.0 blinuxshell.ir
 0.0.0.0 blood-soft.com
 0.0.0.0 bloombertrading.com
+0.0.0.0 bloxtool.lat
 0.0.0.0 blue07.tattoo
 0.0.0.0 bmq1c.hypstock.info
 0.0.0.0 bmq2c.hypstock.info
@@ -168,6 +171,7 @@
 0.0.0.0 cdn.jsdelivr.net
 0.0.0.0 cdn1.fixiow.icu
 0.0.0.0 cdn1.hyperfxs.icu
+0.0.0.0 cdnfiles.download
 0.0.0.0 cdnyandex.com
 0.0.0.0 centeroxx.duckdns.org
 0.0.0.0 cf-webapi.cfd
@@ -428,6 +432,7 @@
 0.0.0.0 globallinux.org
 0.0.0.0 globaloneassist.com
 0.0.0.0 glonas.am
+0.0.0.0 gmeret.animearbholdings.bond
 0.0.0.0 go82.gerhodd.com
 0.0.0.0 gofile.io
 0.0.0.0 gofile.is
@@ -440,6 +445,7 @@
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gskill.cfd
 0.0.0.0 gta6pcedition.com
+0.0.0.0 gtdsgjewouewshdgywbzbdsje.s3.us-east-2.amazonaws.com
 0.0.0.0 gtm.aryzap.com
 0.0.0.0 guanwang1688.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz
@@ -553,6 +559,8 @@
 0.0.0.0 kuaifase-me.cn
 0.0.0.0 kurocat.net
 0.0.0.0 kvartavpn.online
+0.0.0.0 kweij8982aoz1.s3.ap-south-1.amazonaws.com
+0.0.0.0 kxq13awi3hqo8l3r.s3.ap-south-1.amazonaws.com
 0.0.0.0 l.gb9.me
 0.0.0.0 lab.gerhodd.com
 0.0.0.0 lai.windows22.help
@@ -594,6 +602,7 @@
 0.0.0.0 luxapi.icu
 0.0.0.0 lvr-system.de
 0.0.0.0 lvz-system.de
+0.0.0.0 m-parivahan-8vn.pages.dev
 0.0.0.0 m-parivahangov.pages.dev
 0.0.0.0 m.gizabet908.com
 0.0.0.0 maccy.at
@@ -655,6 +664,7 @@
 0.0.0.0 multiroblox.app
 0.0.0.0 multiroblox.cc
 0.0.0.0 multiroblox.co
+0.0.0.0 multiroblox.my
 0.0.0.0 multiroblx.com
 0.0.0.0 muniebiz.com
 0.0.0.0 mwpbajfkkrozdtwazwzk.supabase.co
@@ -809,8 +819,10 @@
 0.0.0.0 rbxmulti.live
 0.0.0.0 rbxmulti.pro
 0.0.0.0 rbxmulti.pw
+0.0.0.0 rbxmulti.xyz
 0.0.0.0 rbxnexus.me
 0.0.0.0 rbxnexus.pro
+0.0.0.0 rbxo.net
 0.0.0.0 rbxshade.com
 0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.to
@@ -919,6 +931,7 @@
 0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 site.jiancai008.com
 0.0.0.0 site.vietnam852.com
+0.0.0.0 skidrise.dns.army
 0.0.0.0 skroc.pl
 0.0.0.0 skx47.link
 0.0.0.0 skyblock-addons.com
@@ -934,6 +947,7 @@
 0.0.0.0 skyhanni.st
 0.0.0.0 skyocean.lol
 0.0.0.0 slatebetweenguide.github.io
+0.0.0.0 smaudiolib.pages.dev
 0.0.0.0 soft-place.top
 0.0.0.0 solar.gerhodd.com
 0.0.0.0 solidapi.icu
@@ -984,6 +998,7 @@
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
 0.0.0.0 sun.ekkere.icu
+0.0.0.0 sunderleague.com
 0.0.0.0 sunsundown.com
 0.0.0.0 supchat.cc
 0.0.0.0 suyson.com
@@ -992,6 +1007,7 @@
 0.0.0.0 sxdx2.fixlow.shop
 0.0.0.0 sync.gerhodd.com
 0.0.0.0 syncpopcorn.com
+0.0.0.0 syncvaultit.com
 0.0.0.0 syscore.sbs
 0.0.0.0 syslab.sbs
 0.0.0.0 systemnotifier.st
@@ -1084,6 +1100,7 @@
 0.0.0.0 unoparty.online
 0.0.0.0 unostroagesdeel.cc
 0.0.0.0 unoworldplay.com
+0.0.0.0 up-djb.pages.dev
 0.0.0.0 update-services.top
 0.0.0.0 updatelinux.org
 0.0.0.0 updates.170-75-167-18.nip.io
