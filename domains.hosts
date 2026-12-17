@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-16T21:14:56.589452+00:00
+# Generated: 2026-12-17T06:09:48.067340+00:00
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 0water.tattoo
 0.0.0.0 10xmac.com
@@ -85,11 +85,9 @@
 0.0.0.0 arakelian-corner.com
 0.0.0.0 arclabio.com
 0.0.0.0 artpdf.scienceontheweb.net
-0.0.0.0 asniqdkw.com
 0.0.0.0 aspenpeak836.vercel.app
 0.0.0.0 aspserv.top
 0.0.0.0 assets.flyno.xyz
-0.0.0.0 atomicplanets.cc
 0.0.0.0 authguild.net
 0.0.0.0 avalonmc.fun
 0.0.0.0 aws-edge-10273753.io
@@ -136,7 +134,6 @@
 0.0.0.0 box.gerhodd.com
 0.0.0.0 breezeclient.org
 0.0.0.0 bright.moonlightcodex.us
-0.0.0.0 bsadbnqwic.com
 0.0.0.0 bucket-edaj.btwwmv6p.xyz
 0.0.0.0 busybox.net
 0.0.0.0 byte.gerhodd.com
@@ -466,7 +463,6 @@
 0.0.0.0 home-client-stetament.online
 0.0.0.0 hop.rzdio.icu
 0.0.0.0 hopiumsosaiem.pages.dev
-0.0.0.0 horizonlauncher.net
 0.0.0.0 hornparakeet.github.io
 0.0.0.0 horrornightsmp.com
 0.0.0.0 hospital-prod-bucket.s3.amazonaws.com
@@ -480,6 +476,7 @@
 0.0.0.0 hpp.duxlip.icu
 0.0.0.0 hrgewrws.cc
 0.0.0.0 hub.gerhodd.com
+0.0.0.0 huggingface.co
 0.0.0.0 huzz-client.com
 0.0.0.0 hyp.hyperseqk.icu
 0.0.0.0 hyperfinex.to
@@ -505,7 +502,6 @@
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ios88.my
 0.0.0.0 ipfs.filebase.io
-0.0.0.0 iqwblsfvqcopxrijnzwx.supabase.co
 0.0.0.0 irm.st
 0.0.0.0 iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com
 0.0.0.0 j7tracker.gb.net
@@ -604,7 +600,6 @@
 0.0.0.0 mellitness.org
 0.0.0.0 merra.grihemiaziarirubiav.com
 0.0.0.0 microsofttelemetryservices.st
-0.0.0.0 miip.live
 0.0.0.0 min-responsibilities-characterization-grateful.trycloudflare.com
 0.0.0.0 minecraft-dokinetix.pages.dev
 0.0.0.0 minecraft-vip.top
@@ -647,7 +642,6 @@
 0.0.0.0 n3ws.net
 0.0.0.0 naomiwellness.screenconnect.com
 0.0.0.0 nbdkdajf234.xyz
-0.0.0.0 nenters.fixlow.shop
 0.0.0.0 neon.gerhodd.com
 0.0.0.0 nestvoyage8.com
 0.0.0.0 nextgebmparivahan-m8.net
@@ -712,12 +706,10 @@
 0.0.0.0 peppermintpylon.net
 0.0.0.0 pesolan.top
 0.0.0.0 petshoweraclimacao.com.br
-0.0.0.0 peyser.online
 0.0.0.0 phantom-cheats.pro
 0.0.0.0 phnvuqxgxu28vuuj.public.blob.vercel-storage.com
 0.0.0.0 phoneqwert.cc
 0.0.0.0 phyan31ug63ubce.icu
-0.0.0.0 pilot.stichtingbhv.nl
 0.0.0.0 pins-talks-towns-yes.trycloudflare.com
 0.0.0.0 pixel.gerhodd.com
 0.0.0.0 pixel94.gerhodd.com
@@ -945,13 +937,11 @@
 0.0.0.0 stcc.topickks.icu
 0.0.0.0 steelseries.zendesk.com
 0.0.0.0 stella.grihemiaziarirubiav.com
-0.0.0.0 stg3h.hyperfx.info
 0.0.0.0 stibnitebarrow.info
 0.0.0.0 stitch15.com
 0.0.0.0 stkc4.hyperfxs.icu
 0.0.0.0 stkk3.hyperfxs.icu
 0.0.0.0 stkl6f.hyperfxs.icu
-0.0.0.0 stkp1.hyperfxs.icu
 0.0.0.0 stkp2.hyperfxs.icu
 0.0.0.0 stnon1.hypstok.info
 0.0.0.0 storage.googleapis.com
@@ -964,7 +954,6 @@
 0.0.0.0 sun.ekkere.icu
 0.0.0.0 sunsundown.com
 0.0.0.0 supchat.cc
-0.0.0.0 survivomatic.com
 0.0.0.0 suyson.com
 0.0.0.0 swapshome.com
 0.0.0.0 sxdx1.fixlow.shop
@@ -1033,7 +1022,6 @@
 0.0.0.0 tunnel-release.lol
 0.0.0.0 tunnel-release.sbs
 0.0.0.0 tupsvps.site
-0.0.0.0 twenlesx.fixlow.shop
 0.0.0.0 twentytwen.fixlow.shop
 0.0.0.0 txp.fixlow.shop
 0.0.0.0 txt.fixlow.shop
@@ -1078,7 +1066,6 @@
 0.0.0.0 vd3s.hypstok.info
 0.0.0.0 vdyuco.cc
 0.0.0.0 vega.gerhodd.com
-0.0.0.0 velmontriq.net
 0.0.0.0 veloxgame.su
 0.0.0.0 veod1.hypstock.info
 0.0.0.0 vergabe-bund.de
