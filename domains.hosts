@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-18T05:38:13.637108+00:00
+# Generated: 2026-12-18T13:02:07.412044+00:00
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 0water.tattoo
 0.0.0.0 10xmac.com
@@ -23,10 +23,13 @@
 0.0.0.0 2glossy.com
 0.0.0.0 2norn6o7s288t.s3.ap-south-1.amazonaws.com
 0.0.0.0 2qqqqq.oss-cn-hongkong.aliyuncs.com
+0.0.0.0 3bhqm9jw1wkgdf.s3.ap-south-1.amazonaws.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
+0.0.0.0 3ni58y31u7dbod.s3.ap-south-1.amazonaws.com
 0.0.0.0 45.156.87.102.sslip.io
 0.0.0.0 48qi31o7wrj9i.s3.ap-south-1.amazonaws.com
 0.0.0.0 4seasonsfloor.screenconnect.com
+0.0.0.0 6p3zgdti8ushle.s3.ap-south-1.amazonaws.com
 0.0.0.0 6xio05cswqz4dl.s3.ap-south-1.amazonaws.com
 0.0.0.0 70.179.169.192.host.secureserver.net
 0.0.0.0 77-239-124-172.sslip.io
@@ -37,6 +40,7 @@
 0.0.0.0 81trip.cloud
 0.0.0.0 86luzljunqtxp7vp.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 8gqr5e7vyc3v4vm.s3.ap-south-1.amazonaws.com
+0.0.0.0 9rsizwmzywbmv.s3.ap-south-1.amazonaws.com
 0.0.0.0 a.asdwq8.top
 0.0.0.0 a.mangr.shop
 0.0.0.0 aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com
@@ -141,6 +145,7 @@
 0.0.0.0 c.tvbox2.org
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.reg3ork.bond
+0.0.0.0 c2.taunahi.sbs
 0.0.0.0 c211-miner-573816966241.s3.amazonaws.com
 0.0.0.0 cacheapi.icu
 0.0.0.0 camelliabroch.net
@@ -199,6 +204,7 @@
 0.0.0.0 coolcams.duckdns.org
 0.0.0.0 coord77.tattoo
 0.0.0.0 copperlark.cyou
+0.0.0.0 copy-game.top
 0.0.0.0 copyright-proof-97282967.pages.dev
 0.0.0.0 corzclient.cc
 0.0.0.0 cosmicsky.cc
@@ -314,6 +320,7 @@
 0.0.0.0 echallanweo.cam
 0.0.0.0 echallanwer.shop
 0.0.0.0 echovoicechat.com
+0.0.0.0 ed3088996191.aws-mkncsdthhj.download
 0.0.0.0 edge.gerhodd.com
 0.0.0.0 edge.kpe-engine.com
 0.0.0.0 edge2.speedstest.org
@@ -486,6 +493,7 @@
 0.0.0.0 hystericproject.xyz
 0.0.0.0 hzwbl.com
 0.0.0.0 i.niom99.top
+0.0.0.0 i5tttqdihxnb.s3.ap-south-1.amazonaws.com
 0.0.0.0 ibs-portable.com
 0.0.0.0 igat.sn
 0.0.0.0 ii-sen.ir
@@ -569,6 +577,7 @@
 0.0.0.0 linkspace.su
 0.0.0.0 litter.catbox.moe
 0.0.0.0 live.sysinternals.com
+0.0.0.0 lkbg61hdsk4xl1zw.s3.ap-south-1.amazonaws.com
 0.0.0.0 loadnode.cc
 0.0.0.0 loayardes.cc
 0.0.0.0 lol.businesstour.net
@@ -603,6 +612,7 @@
 0.0.0.0 melatibiru.win
 0.0.0.0 mellitness.org
 0.0.0.0 merra.grihemiaziarirubiav.com
+0.0.0.0 mhfri3nwiw3b1ka.s3.ap-south-1.amazonaws.com
 0.0.0.0 microsofttelemetryservices.st
 0.0.0.0 min-responsibilities-characterization-grateful.trycloudflare.com
 0.0.0.0 minecraft-dokinetix.pages.dev
@@ -629,6 +639,7 @@
 0.0.0.0 mparivahan.nextgenn.site
 0.0.0.0 mparivahanchallan.org
 0.0.0.0 mparivahanchallan0001.duckdns.org
+0.0.0.0 mparivahangovt.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen.org
 0.0.0.0 mparivahanviewdash.digital
@@ -637,6 +648,8 @@
 0.0.0.0 mprivahanan.duckdns.org
 0.0.0.0 msdnn.anondns.net
 0.0.0.0 msidelivsys.com
+0.0.0.0 multiblox.cc
+0.0.0.0 multiblox.fun
 0.0.0.0 multihub.ink
 0.0.0.0 multimedia-penetration-gba-perry.trycloudflare.com
 0.0.0.0 multirbx.foo
@@ -713,6 +726,7 @@
 0.0.0.0 ourpublic.site
 0.0.0.0 outline-willow.com
 0.0.0.0 p5uspupjlh3l51.s3.ap-south-1.amazonaws.com
+0.0.0.0 panel.flemcomics.com
 0.0.0.0 panelc.iwillberich.cfd
 0.0.0.0 paradoxclient.xyz
 0.0.0.0 pcsa.nu
@@ -791,6 +805,8 @@
 0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxhub.app
 0.0.0.0 rbxmulti.at
+0.0.0.0 rbxmulti.club
+0.0.0.0 rbxmulti.co
 0.0.0.0 rbxmulti.live
 0.0.0.0 rbxmulti.pro
 0.0.0.0 rbxmulti.pw
@@ -799,6 +815,7 @@
 0.0.0.0 rbxnexus.pro
 0.0.0.0 rbxo.net
 0.0.0.0 rbxshade.com
+0.0.0.0 rbxtensions.com
 0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.to
 0.0.0.0 rd7sroovbhpj.epicraidplay.com
@@ -866,6 +883,7 @@
 0.0.0.0 satyavijayi.com
 0.0.0.0 sblock.top
 0.0.0.0 sc.syiml.com
+0.0.0.0 scamshield247.sfo3.cdn.digitaloceanspaces.com
 0.0.0.0 sceemite.com
 0.0.0.0 scope68.com
 0.0.0.0 screenconnect.pro
@@ -979,11 +997,13 @@
 0.0.0.0 syscore.sbs
 0.0.0.0 syslab.sbs
 0.0.0.0 systemnotifier.st
+0.0.0.0 taunahi.sbs
 0.0.0.0 taunahi.st
 0.0.0.0 taxauditie.com
 0.0.0.0 tb.mm298.top
 0.0.0.0 teambounder.com
 0.0.0.0 teamfreightdk.com
+0.0.0.0 techsequire.com
 0.0.0.0 tecpasco.com
 0.0.0.0 telegramnotify.streamminer95.workers.dev
 0.0.0.0 termbin.com
@@ -1012,6 +1032,7 @@
 0.0.0.0 togacodeby-alone.pages.dev
 0.0.0.0 token-tactics.tech
 0.0.0.0 tokenrelay.pro
+0.0.0.0 tom.mywisetutor.com
 0.0.0.0 toolix.me
 0.0.0.0 toolkit-donwload-app.rest
 0.0.0.0 tools.bombay.st
@@ -1038,6 +1059,7 @@
 0.0.0.0 tunnel-release.cc
 0.0.0.0 tunnel-release.lol
 0.0.0.0 tunnel-release.sbs
+0.0.0.0 tunnelfiles.sbs
 0.0.0.0 tupsvps.site
 0.0.0.0 typ.hyperseqk.icu
 0.0.0.0 uc04ef65e7f4f8f5ac3ffbbed646.dl.dropboxusercontent.com
@@ -1101,6 +1123,7 @@
 0.0.0.0 watchwithme.io
 0.0.0.0 wearsilent.com
 0.0.0.0 web-managerautomationsetup.es
+0.0.0.0 webenvysolutions.com
 0.0.0.0 webhook.site
 0.0.0.0 webrezpro.me
 0.0.0.0 weedstealer.xyz
@@ -1189,7 +1212,9 @@
 0.0.0.0 zagpz.icu
 0.0.0.0 zelario-env.vercel.app
 0.0.0.0 zenithsgroupadvisor.com
+0.0.0.0 zensoft.transfernow.net
 0.0.0.0 zidongdazi.pages.dev
 0.0.0.0 zone21.gerhodd.com
 0.0.0.0 zsdrt67ki834567.mypressonline.com
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zygjnk8g2k37.s3.ap-south-1.amazonaws.com
