@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-18T22:12:39.069133+00:00
+# Generated: 2026-12-19T05:28:37.596708+00:00
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 0utpusetup.tos-cn-shanghai.volces.com
 0.0.0.0 0water.tattoo
@@ -26,7 +26,6 @@
 0.0.0.0 2qqqqq.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 38jj9nkog6cue.s3.ap-south-1.amazonaws.com
 0.0.0.0 3bhqm9jw1wkgdf.s3.ap-south-1.amazonaws.com
-0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
 0.0.0.0 3ni58y31u7dbod.s3.ap-south-1.amazonaws.com
 0.0.0.0 45.156.87.102.sslip.io
 0.0.0.0 48qi31o7wrj9i.s3.ap-south-1.amazonaws.com
@@ -137,7 +136,6 @@
 0.0.0.0 bnbflip.xyz
 0.0.0.0 bobcard.icu
 0.0.0.0 bold-surf-424f.abdullahscofield34.workers.dev
-0.0.0.0 bonboncraft.com
 0.0.0.0 boost56.gerhodd.com
 0.0.0.0 bosfiles.net
 0.0.0.0 box.gerhodd.com
@@ -166,11 +164,7 @@
 0.0.0.0 cda.fixiow.icu
 0.0.0.0 cdc.fixiow.icu
 0.0.0.0 cdhp.mergeps.icu
-0.0.0.0 cdn-1s.hypstock.info
-0.0.0.0 cdn-2s.hypstock.info
-0.0.0.0 cdn-4f.hypstock.info
 0.0.0.0 cdn-cca1b8e4.autoant.net
-0.0.0.0 cdn.876553.xyz
 0.0.0.0 cdn.coredelivr.com
 0.0.0.0 cdn.discordapp.com
 0.0.0.0 cdn.jsdelivr.net
@@ -213,7 +207,6 @@
 0.0.0.0 copy-game.top
 0.0.0.0 copyright-proof-97282967.pages.dev
 0.0.0.0 corzclient.cc
-0.0.0.0 cosmicsky.cc
 0.0.0.0 crmocv.ru
 0.0.0.0 csjdasioeqwgpt.com
 0.0.0.0 curiumreborn.phantomstealer.st
@@ -221,7 +214,6 @@
 0.0.0.0 cyber.gerhodd.com
 0.0.0.0 cynthia-haynes.com
 0.0.0.0 d2logistics.screenconnect.com
-0.0.0.0 da7wg.realtimefuturedev.buzz
 0.0.0.0 das.innoviafinance.com
 0.0.0.0 dash.dsn.ovh
 0.0.0.0 dash.mpf-ssd.space
@@ -239,13 +231,11 @@
 0.0.0.0 dexf5.fixlow.shop
 0.0.0.0 dgenergycorp.screenconnect.com
 0.0.0.0 dhl-paketstatus.de
-0.0.0.0 digidonna.ru
 0.0.0.0 discord.com
 0.0.0.0 dist-cdn.net
 0.0.0.0 divinex.to
 0.0.0.0 dl.atlas101.us.kg
 0.0.0.0 dl.bloodfoga.xyz
-0.0.0.0 dl.dropboxusercontent.com
 0.0.0.0 dl.gerhodd.com
 0.0.0.0 dl.recallia.io
 0.0.0.0 dl.rmail.icu
@@ -256,7 +246,6 @@
 0.0.0.0 dnfgz.buzz
 0.0.0.0 doc.pdf-unico.lat
 0.0.0.0 docs.github.com
-0.0.0.0 docsloaded.site
 0.0.0.0 docuf.sfo3.digitaloceanspaces.com
 0.0.0.0 documentary-evidence-69273549.pages.dev
 0.0.0.0 documentazione.siap.cloud
@@ -310,10 +299,6 @@
 0.0.0.0 dxx22xa.fixlow.shop
 0.0.0.0 dxx33xa.fixlow.shop
 0.0.0.0 dxx44xa.fixlow.shop
-0.0.0.0 dxx5.fixlow.shop
-0.0.0.0 dxx5g.fixlow.shop
-0.0.0.0 dxx5o.fixlow.shop
-0.0.0.0 dxx5q.fixlow.shop
 0.0.0.0 dxxpc.lowbrg.help
 0.0.0.0 dyhuiying.com
 0.0.0.0 eastcoastmassuerext.cc
@@ -372,13 +357,11 @@
 0.0.0.0 files.cdh8u.xyz
 0.0.0.0 files.kaiten.ru
 0.0.0.0 files.mellow-anchor.ws
-0.0.0.0 files.polisia.cam
 0.0.0.0 finances-horizon-distance-architects.trycloudflare.com
 0.0.0.0 firebasestorage.googleapis.com
 0.0.0.0 firmamentclient.com
 0.0.0.0 firo.to
 0.0.0.0 fishydial.paibakskamir.com
-0.0.0.0 fitbodnz.com
 0.0.0.0 fixedsosaiem.pages.dev
 0.0.0.0 fjweqfgwef.top
 0.0.0.0 flake.live
@@ -444,7 +427,6 @@
 0.0.0.0 gskill.cfd
 0.0.0.0 gta6pcedition.com
 0.0.0.0 gtdsgjewouewshdgywbzbdsje.s3.us-east-2.amazonaws.com
-0.0.0.0 gtm.aryzap.com
 0.0.0.0 guanwang1688.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz
 0.0.0.0 gwtunnel.sbs
@@ -481,8 +463,6 @@
 0.0.0.0 hopiumsosaiem.pages.dev
 0.0.0.0 hornparakeet.github.io
 0.0.0.0 horrornightsmp.com
-0.0.0.0 hospital-prod-bucket.s3.amazonaws.com
-0.0.0.0 hospital-prod-bucket.s3.ap-southeast-1.amazonaws.com
 0.0.0.0 host.heck.id.vn
 0.0.0.0 hp.duxlip.icu
 0.0.0.0 hp.hyperseqk.icu
@@ -510,7 +490,6 @@
 0.0.0.0 importexportsgenius.com
 0.0.0.0 in.challan.win
 0.0.0.0 in.echallan.fans
-0.0.0.0 incypreaw.pages.dev
 0.0.0.0 infernalwaspforceps.github.io
 0.0.0.0 infernodigitals.net
 0.0.0.0 infinitevote.com
@@ -542,7 +521,6 @@
 0.0.0.0 kit.gerhodd.com
 0.0.0.0 kittycraftplugins.net
 0.0.0.0 kizavum.shop
-0.0.0.0 kkam.download
 0.0.0.0 kkzzgdc0uc1o.s3.ap-south-1.amazonaws.com
 0.0.0.0 kmeslo.com
 0.0.0.0 kmfmuvccspkiqucbiszb.supabase.co
@@ -567,7 +545,6 @@
 0.0.0.0 lcdark.site
 0.0.0.0 lcdxuygt.com
 0.0.0.0 ld-me.sbs
-0.0.0.0 ldbnaldjfajggfa.xxe1211.xyz
 0.0.0.0 leap-bronze.com
 0.0.0.0 legal-proof-document-42326721.pages.dev
 0.0.0.0 leiflund.com
@@ -609,7 +586,6 @@
 0.0.0.0 maste.mangsud.org
 0.0.0.0 matlabworks.com
 0.0.0.0 mc.heyiwei.net
-0.0.0.0 mccl.com.vn
 0.0.0.0 meadow-facet.com
 0.0.0.0 meadow-onyx.com
 0.0.0.0 measuring-highlight-weeks-close.trycloudflare.com
@@ -630,7 +606,6 @@
 0.0.0.0 mirror.phantomstealer.st
 0.0.0.0 mistermastermasta.online
 0.0.0.0 mitosta62ds.com
-0.0.0.0 mm2027.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 mmpariivhan-m.duckdns.org
 0.0.0.0 mod-tool-ahk.pages.dev
 0.0.0.0 mohajeri.com
@@ -715,7 +690,6 @@
 0.0.0.0 oeirn.top
 0.0.0.0 oeurn.cc
 0.0.0.0 officialverification.help
-0.0.0.0 ok3.hypstock.info
 0.0.0.0 omnet.cfd
 0.0.0.0 omnet.sbs
 0.0.0.0 omnirbx.cc
@@ -764,7 +738,6 @@
 0.0.0.0 portal.stopcapelligrigi.com
 0.0.0.0 post-49.com
 0.0.0.0 postu.cloud
-0.0.0.0 pounddose.top
 0.0.0.0 press98.com
 0.0.0.0 previewdocreview.cc
 0.0.0.0 price-yea-doctors-oxygen.trycloudflare.com
@@ -788,7 +761,6 @@
 0.0.0.0 pub-9f713b44098e49fc88246a955a24dd58.r2.dev
 0.0.0.0 pub-a121c9aa9e054ea6a31b31d07c673025.r2.dev
 0.0.0.0 pub-a224f807124742f6bd3e49da8fe762a5.r2.dev
-0.0.0.0 pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev
 0.0.0.0 pub-d619ce1f64de492eb1dbbcef3356b789.r2.dev
 0.0.0.0 pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev
 0.0.0.0 pub-f6745cf8efe14679acfbe49bedff70af.r2.dev
@@ -881,8 +853,6 @@
 0.0.0.0 runewild.org
 0.0.0.0 s3.wasabisys.com
 0.0.0.0 s53.eu
-0.0.0.0 s6k.hypstock.info
-0.0.0.0 s7g.hypstock.info
 0.0.0.0 sadding.pages.dev
 0.0.0.0 sail71.com
 0.0.0.0 sajrtjcd.xyz
@@ -909,7 +879,6 @@
 0.0.0.0 securefileproof.date
 0.0.0.0 seleniteatrium.org
 0.0.0.0 sendit.sh
-0.0.0.0 seraitsgame.pages.dev
 0.0.0.0 sert-info.icu
 0.0.0.0 serverlinux24.org
 0.0.0.0 servoxs.com
@@ -969,7 +938,6 @@
 0.0.0.0 soundworkshearing.screenconnect.com
 0.0.0.0 spaceware.to
 0.0.0.0 spark.gerhodd.com
-0.0.0.0 spartensgame.pages.dev
 0.0.0.0 specapi.icu
 0.0.0.0 spook.cat
 0.0.0.0 spot.gerhodd.com
@@ -997,7 +965,6 @@
 0.0.0.0 strmman.club
 0.0.0.0 studiogioeli.it
 0.0.0.0 sugarfreedcup.co.za
-0.0.0.0 sugarfreedcupcake.co.za
 0.0.0.0 sun.ekkere.icu
 0.0.0.0 sunderleague.com
 0.0.0.0 sunsundown.com
@@ -1040,7 +1007,6 @@
 0.0.0.0 tip90.co
 0.0.0.0 tk-1500200614.cos.ap-guangzhou.myqcloud.com
 0.0.0.0 tlschssl22read.cc
-0.0.0.0 tmcksa.com
 0.0.0.0 tmjet.org
 0.0.0.0 tmpfiles.org
 0.0.0.0 todenk.com.cn
@@ -1054,7 +1020,6 @@
 0.0.0.0 tools.lumma.cy
 0.0.0.0 toosilky.com
 0.0.0.0 tophelmetcams.com
-0.0.0.0 topkitss.icu
 0.0.0.0 trail-99.com
 0.0.0.0 transformbridge.pro
 0.0.0.0 tray.gerhodd.com
@@ -1109,7 +1074,6 @@
 0.0.0.0 uu.bais66993.com
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 vahanechalan.duckdns.org
-0.0.0.0 valentimadvocacia.com.br
 0.0.0.0 valerovati03.github.io
 0.0.0.0 valorantix.xyz
 0.0.0.0 vampstlr.xyz
@@ -1128,7 +1092,6 @@
 0.0.0.0 vibenova11.com
 0.0.0.0 videoavarii17-sbs.pages.dev
 0.0.0.0 videoavarii17.sbs
-0.0.0.0 vinacomelectric.top
 0.0.0.0 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
 0.0.0.0 vorza.top
 0.0.0.0 voxuv.com
@@ -1142,7 +1105,6 @@
 0.0.0.0 webenvysolutions.com
 0.0.0.0 webhook.site
 0.0.0.0 webrezpro.me
-0.0.0.0 weedstealer.xyz
 0.0.0.0 wehrbedarf.de
 0.0.0.0 wehrvergabe.de
 0.0.0.0 wgetz.com
@@ -1154,7 +1116,6 @@
 0.0.0.0 win.gerhodd.com
 0.0.0.0 win49.gerhodd.com
 0.0.0.0 windows-installer.pro
-0.0.0.0 wintweakers.com
 0.0.0.0 wiow2.hypstock.info
 0.0.0.0 wiow3.hypstock.info
 0.0.0.0 wllliams.icu
@@ -1177,7 +1138,6 @@
 0.0.0.0 www.elixirfoundry.xyz
 0.0.0.0 www.ern-register.de
 0.0.0.0 www.ern-system.de
-0.0.0.0 www.farmutils.com
 0.0.0.0 www.feroxtechnologies.solutions
 0.0.0.0 www.getfreecash.xyz
 0.0.0.0 www.gglchrome.com.cn
@@ -1198,7 +1158,6 @@
 0.0.0.0 www.ru4w1dq.com
 0.0.0.0 www.sear-recycling.de
 0.0.0.0 www.sear-stahl.de
-0.0.0.0 www.tensealservices.com
 0.0.0.0 www.trmi25t.com
 0.0.0.0 www.unlinedsound.com
 0.0.0.0 www.unoplaytogether.com
@@ -1233,5 +1192,4 @@
 0.0.0.0 zidongdazi.pages.dev
 0.0.0.0 zone21.gerhodd.com
 0.0.0.0 zsdrt67ki834567.mypressonline.com
-0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
 0.0.0.0 zygjnk8g2k37.s3.ap-south-1.amazonaws.com
