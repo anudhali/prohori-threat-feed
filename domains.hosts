@@ -1,6 +1,7 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-21T15:48:55.804496+00:00
+# Generated: 2026-12-22T00:50:09.278128+00:00
 0.0.0.0 0089.mywbe3.com
+0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
 0.0.0.0 0utpusetup.tos-cn-shanghai.volces.com
 0.0.0.0 0water.tattoo
@@ -12,13 +13,13 @@
 0.0.0.0 123872.xyz
 0.0.0.0 1628394.xyz
 0.0.0.0 1810000000.xyz
-0.0.0.0 18tllktok.xyz
 0.0.0.0 195.178.110.200.sslip.io
 0.0.0.0 198-macros.com
 0.0.0.0 1d1fb0bb21b94fc0b017a4dada231e17.signseal.store
 0.0.0.0 1k454r76mqi5x3.s3.ap-south-1.amazonaws.com
 0.0.0.0 1nwia2vdwcc8t.s3.ap-south-1.amazonaws.com
 0.0.0.0 1trues.com
+0.0.0.0 1ulelio5ljbc95.s3.ap-south-1.amazonaws.com
 0.0.0.0 2.26.150.99.sslip.io
 0.0.0.0 217sosaiem.pages.dev
 0.0.0.0 222.164.194.35.bc.googleusercontent.com
@@ -36,6 +37,7 @@
 0.0.0.0 3t4y5jhtgr333.shop
 0.0.0.0 3tegd8sdrrzqa0.s3.ap-southeast-1.amazonaws.com
 0.0.0.0 45.156.87.102.sslip.io
+0.0.0.0 45.61.178.110.sslip.io
 0.0.0.0 48qi31o7wrj9i.s3.ap-south-1.amazonaws.com
 0.0.0.0 48t6yytvz9q8.s3.ap-south-1.amazonaws.com
 0.0.0.0 4eclient.com
@@ -58,17 +60,19 @@
 0.0.0.0 7ttb4.bemobtracks.com
 0.0.0.0 81trip.cloud
 0.0.0.0 86luzljunqtxp7vp.s3.ap-northeast-1.amazonaws.com
+0.0.0.0 888.kkkkwb.com
 0.0.0.0 8gqr5e7vyc3v4vm.s3.ap-south-1.amazonaws.com
 0.0.0.0 9axck8h16ons9o6b.s3.ap-south-1.amazonaws.com
+0.0.0.0 9gtkxvu5j0vv6lxy.s3.ap-south-1.amazonaws.com
 0.0.0.0 9h2uawhvxkk0pc.s3.ap-south-1.amazonaws.com
 0.0.0.0 9rsizwmzywbmv.s3.ap-south-1.amazonaws.com
+0.0.0.0 9s8gngj5fbxzou.s3.ap-south-1.amazonaws.com
 0.0.0.0 a.asdwq8.top
 0.0.0.0 a.lvhuiming.com
 0.0.0.0 a.mangr.shop
 0.0.0.0 a637ctvve4la.s3.ap-south-1.amazonaws.com
 0.0.0.0 aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 aasdfvgdafb.duckdns.org
-0.0.0.0 aasss111222222.tos-cn-beijing.volces.com
 0.0.0.0 abgabenportal.de
 0.0.0.0 acelandscapingllc.screenconnect.com
 0.0.0.0 aceovercomers.screenconnect.com
@@ -183,6 +187,7 @@
 0.0.0.0 c2.reg3ork.bond
 0.0.0.0 c2.taunahi.sbs
 0.0.0.0 c211-miner-573816966241.s3.amazonaws.com
+0.0.0.0 c2c.adxchange.pro
 0.0.0.0 c5sj1233u56y3.s3.ap-south-1.amazonaws.com
 0.0.0.0 cacheapi.icu
 0.0.0.0 camelliabroch.net
@@ -194,7 +199,6 @@
 0.0.0.0 casasmediterraneas.com
 0.0.0.0 cassiteritecashel.info
 0.0.0.0 ccgclient.pages.dev
-0.0.0.0 cda.fixiow.icu
 0.0.0.0 cdc.fixiow.icu
 0.0.0.0 cdhp.mergeps.icu
 0.0.0.0 cdn-cca1b8e4.autoant.net
@@ -202,7 +206,6 @@
 0.0.0.0 cdn.discordapp.com
 0.0.0.0 cdn.jsdelivr.net
 0.0.0.0 cdn.xz-jmf.cfd
-0.0.0.0 cdn1.fixiow.icu
 0.0.0.0 cdnfiles.download
 0.0.0.0 cdnyandex.com
 0.0.0.0 cdxs.wxzujj4k.cyou
@@ -236,6 +239,7 @@
 0.0.0.0 cloudgateapp.net
 0.0.0.0 clousesacehardware.screenconnect.com
 0.0.0.0 cmcfd.cfd
+0.0.0.0 cnc.medusa-security.cc
 0.0.0.0 cocoflix.org.in
 0.0.0.0 code.gerhodd.com
 0.0.0.0 codeberg.org
@@ -278,8 +282,8 @@
 0.0.0.0 discord.com
 0.0.0.0 dist-cdn.net
 0.0.0.0 divinex.to
-0.0.0.0 dl.atlas101.us.kg
 0.0.0.0 dl.bloodfoga.xyz
+0.0.0.0 dl.dropboxusercontent.com
 0.0.0.0 dl.gerhodd.com
 0.0.0.0 dl.recallia.io
 0.0.0.0 dl.rmail.icu
@@ -309,12 +313,10 @@
 0.0.0.0 download1475.mediafire.com
 0.0.0.0 download1476.mediafire.com
 0.0.0.0 download1514.mediafire.com
-0.0.0.0 download1523.mediafire.com
 0.0.0.0 download1527.mediafire.com
 0.0.0.0 download1580.mediafire.com
 0.0.0.0 download2272.mediafire.com
 0.0.0.0 download2285.mediafire.com
-0.0.0.0 download2286.mediafire.com
 0.0.0.0 download2301.mediafire.com
 0.0.0.0 download2328.mediafire.com
 0.0.0.0 download2339.mediafire.com
@@ -355,7 +357,7 @@
 0.0.0.0 edge.gerhodd.com
 0.0.0.0 edge.kpe-engine.com
 0.0.0.0 edge2.speedstest.org
-0.0.0.0 efhiwogvjd.com
+0.0.0.0 edxyeua8pju9wqu2.s3.ap-south-1.amazonaws.com
 0.0.0.0 ehegisnightmare.icu
 0.0.0.0 ei3z1n2ca2kc.s3.ap-south-1.amazonaws.com
 0.0.0.0 elderly-turquoise-hare.myfilebase.com
@@ -366,6 +368,7 @@
 0.0.0.0 entropyclient.net
 0.0.0.0 ern-register.de
 0.0.0.0 ern-system.de
+0.0.0.0 es1oop5eirm15.s3.ap-south-1.amazonaws.com
 0.0.0.0 ethereum-electrum.com
 0.0.0.0 ew-lipsflowers.rest
 0.0.0.0 exec.gerhodd.com
@@ -416,6 +419,7 @@
 0.0.0.0 flyatlas.aero
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 frabjous-truffle-3505f4.netlify.app
+0.0.0.0 franbond.org
 0.0.0.0 free-software.cc
 0.0.0.0 freeandcracked.app
 0.0.0.0 freecitos.lol
@@ -560,7 +564,6 @@
 0.0.0.0 jonathanelsteinlaw.com
 0.0.0.0 jp-maimai.com
 0.0.0.0 jp.lsp121.eu.org
-0.0.0.0 judism.com
 0.0.0.0 jxhmlfxzkswtxu1o.s3.ap-south-1.amazonaws.com
 0.0.0.0 jxpxknskuarn.github.io
 0.0.0.0 k.vietnam852.com
@@ -587,6 +590,7 @@
 0.0.0.0 kweij8982aoz1.s3.ap-south-1.amazonaws.com
 0.0.0.0 kxq13awi3hqo8l3r.s3.ap-south-1.amazonaws.com
 0.0.0.0 l.gb9.me
+0.0.0.0 l08f38eagpdhfp.s3.ap-south-1.amazonaws.com
 0.0.0.0 la.windows111.help
 0.0.0.0 lab.gerhodd.com
 0.0.0.0 lai.windowss.help
@@ -656,7 +660,6 @@
 0.0.0.0 microsofttelemetryservices.st
 0.0.0.0 min-responsibilities-characterization-grateful.trycloudflare.com
 0.0.0.0 minecraft-dokinetix.pages.dev
-0.0.0.0 minecraft-vip.top
 0.0.0.0 mirror-horo.vbav42k.cyou
 0.0.0.0 mirror.ghproxy.com
 0.0.0.0 mirror.phantomstealer.st
@@ -692,6 +695,7 @@
 0.0.0.0 msan5m2h60o3jv9.s3.ap-south-1.amazonaws.com
 0.0.0.0 msdnn.anondns.net
 0.0.0.0 msidelivsys.com
+0.0.0.0 muaw.downfa.cn
 0.0.0.0 multi-roblox.cc
 0.0.0.0 multiblox.cc
 0.0.0.0 multiblox.fun
@@ -791,6 +795,7 @@
 0.0.0.0 panelc.iwillberich.cfd
 0.0.0.0 paradoxclient.xyz
 0.0.0.0 paste.rs
+0.0.0.0 payload.medusa-security.cc
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 peppermintpylon.net
 0.0.0.0 pesolan.top
@@ -842,7 +847,6 @@
 0.0.0.0 pub-f6745cf8efe14679acfbe49bedff70af.r2.dev
 0.0.0.0 pyp.hyperseqk.icu
 0.0.0.0 q4pjjlelmxwi.s3.ap-south-1.amazonaws.com
-0.0.0.0 qadamcash.top
 0.0.0.0 qelvhash.com
 0.0.0.0 qqq.gooddowning.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
@@ -894,7 +898,6 @@
 0.0.0.0 reefrapids4241.vercel.app
 0.0.0.0 refund-nts-hometax.wuaze.com
 0.0.0.0 relay.rolmasrong.online
-0.0.0.0 release-activation.cc
 0.0.0.0 release-activation.sbs
 0.0.0.0 release-assets.githubusercontent.com
 0.0.0.0 remote.apcsolutions.tech
@@ -910,7 +913,6 @@
 0.0.0.0 ro-shade.top
 0.0.0.0 roblocl.pro
 0.0.0.0 roblox-executor.net
-0.0.0.0 roblox-executr.com
 0.0.0.0 robloxshader.b-cdn.net
 0.0.0.0 robloxshaders.b-cdn.net
 0.0.0.0 robloxsupp.eu
@@ -939,7 +941,6 @@
 0.0.0.0 runeliteplus.net
 0.0.0.0 runewild.org
 0.0.0.0 s3.wasabisys.com
-0.0.0.0 s53.eu
 0.0.0.0 sadding.pages.dev
 0.0.0.0 sail71.com
 0.0.0.0 sajrtjcd.xyz
@@ -991,7 +992,6 @@
 0.0.0.0 simpol.info
 0.0.0.0 sinirbconsultingllc.screenconnect.com
 0.0.0.0 sip-exciting-maximum-assurance.trycloudflare.com
-0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 skidrise.dns.army
 0.0.0.0 skroc.pl
 0.0.0.0 skx47.link
@@ -1027,6 +1027,7 @@
 0.0.0.0 sosoa1.fixiow.icu
 0.0.0.0 sosoa2.fixiow.icu
 0.0.0.0 sosoa3.fixiow.icu
+0.0.0.0 sosqslsxr2zi.s3.ap-south-1.amazonaws.com
 0.0.0.0 soundworkshearing.screenconnect.com
 0.0.0.0 spaceware.to
 0.0.0.0 spark.gerhodd.com
@@ -1044,7 +1045,6 @@
 0.0.0.0 start79.gerhodd.com
 0.0.0.0 static.filecr.com
 0.0.0.0 static.tnkjmec.com
-0.0.0.0 stb.hypstok.info
 0.0.0.0 stca.topickks.icu
 0.0.0.0 stcb.topickks.icu
 0.0.0.0 stcc.topickks.icu
@@ -1053,7 +1053,6 @@
 0.0.0.0 stellaspicy.com
 0.0.0.0 stibnitebarrow.info
 0.0.0.0 stitch15.com
-0.0.0.0 stnon1.hypstok.info
 0.0.0.0 storage.googleapis.com
 0.0.0.0 store-eu-par-12.gofile.io
 0.0.0.0 straydogsinmyass.duckdns.org
@@ -1132,7 +1131,6 @@
 0.0.0.0 trueparadiselaser.mypi.co
 0.0.0.0 trx9527.eu.cc
 0.0.0.0 tubularservices.com
-0.0.0.0 tunnel-activation.cc
 0.0.0.0 tunnel-enable.sbs
 0.0.0.0 tunnel-gateway.cfd
 0.0.0.0 tunnel-gateway.sbs
@@ -1195,8 +1193,6 @@
 0.0.0.0 vergabeportal-bund.de
 0.0.0.0 vgfgfttfyug76567877655.cfd
 0.0.0.0 vibenova11.com
-0.0.0.0 videoavarii17-sbs.pages.dev
-0.0.0.0 videoavarii17.sbs
 0.0.0.0 vndienluc.com
 0.0.0.0 vodkalauncher.com
 0.0.0.0 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
@@ -1221,7 +1217,6 @@
 0.0.0.0 wehrvergabe.de
 0.0.0.0 wgetz.com
 0.0.0.0 whispragency.com
-0.0.0.0 white-vpn.top
 0.0.0.0 wielixclient.com
 0.0.0.0 wielixclient.net
 0.0.0.0 win-download.org
@@ -1278,7 +1273,6 @@
 0.0.0.0 www.viabogados.com
 0.0.0.0 www.wehrbedarf.de
 0.0.0.0 www.wehrvergabe.de
-0.0.0.0 www.wqrn59d.com
 0.0.0.0 www.x9q.top
 0.0.0.0 www.xedlpjs.cn
 0.0.0.0 wyp.hyperseqk.icu
