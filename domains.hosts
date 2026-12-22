@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-22T14:23:16.960364+00:00
+# Generated: 2026-12-22T23:20:17.749680+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -22,6 +22,7 @@
 0.0.0.0 1trues.com
 0.0.0.0 1ulelio5ljbc95.s3.ap-south-1.amazonaws.com
 0.0.0.0 2.26.150.99.sslip.io
+0.0.0.0 2026gouji02.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 217sosaiem.pages.dev
 0.0.0.0 222.164.194.35.bc.googleusercontent.com
 0.0.0.0 22lp1.784bcct.life
@@ -47,6 +48,7 @@
 0.0.0.0 5k88z26lrtlj74.s3.ap-south-1.amazonaws.com
 0.0.0.0 69-165-75-105.sslip.io
 0.0.0.0 6jiiuhqspyrz.s3.me-central-1.amazonaws.com
+0.0.0.0 6nia1f1vxu81y.s3.ap-south-1.amazonaws.com
 0.0.0.0 6p3zgdti8ushle.s3.ap-south-1.amazonaws.com
 0.0.0.0 6xi488gt19dx9m.s3.ap-south-1.amazonaws.com
 0.0.0.0 6xio05cswqz4dl.s3.ap-south-1.amazonaws.com
@@ -66,6 +68,7 @@
 0.0.0.0 9axck8h16ons9o6b.s3.ap-south-1.amazonaws.com
 0.0.0.0 9gtkxvu5j0vv6lxy.s3.ap-south-1.amazonaws.com
 0.0.0.0 9h2uawhvxkk0pc.s3.ap-south-1.amazonaws.com
+0.0.0.0 9l4lnoc72ted6.s3.ap-south-1.amazonaws.com
 0.0.0.0 9rsizwmzywbmv.s3.ap-south-1.amazonaws.com
 0.0.0.0 9s8gngj5fbxzou.s3.ap-south-1.amazonaws.com
 0.0.0.0 a.asdwq8.top
@@ -106,6 +109,9 @@
 0.0.0.0 amazon-promo.one
 0.0.0.0 amcchina.com
 0.0.0.0 android-apk.b-cdn.net
+0.0.0.0 animearbventures.bond
+0.0.0.0 animemediaventures.bond
+0.0.0.0 animetrafficconsult.bond
 0.0.0.0 anthropic-claude-codex-review-mastra-copilot-gemini-refactor.surge.sh
 0.0.0.0 antimalwarediagnostics.st
 0.0.0.0 anubis-client.net
@@ -166,6 +172,7 @@
 0.0.0.0 bettercraftmods.com
 0.0.0.0 betterdisplay.dev
 0.0.0.0 beyondpilot.com
+0.0.0.0 bga7ur4ha.silverlakewatch.net
 0.0.0.0 bhvlcy7t3ayyfpu.s3.ap-south-1.amazonaws.com
 0.0.0.0 binsn.icu
 0.0.0.0 bit.gerhodd.com
@@ -224,6 +231,7 @@
 0.0.0.0 cdxs.wxzujj4k.cyou
 0.0.0.0 centeroxx.duckdns.org
 0.0.0.0 cf-webapi.cfd
+0.0.0.0 cf.factoryshop.space
 0.0.0.0 challan.mparivahan.cfd
 0.0.0.0 changxs.top
 0.0.0.0 cheatscan.club
@@ -560,8 +568,10 @@
 0.0.0.0 hzwbl.com
 0.0.0.0 i.niom99.top
 0.0.0.0 i5tttqdihxnb.s3.ap-south-1.amazonaws.com
+0.0.0.0 i7nwn57d5ldt.s3.ap-south-1.amazonaws.com
 0.0.0.0 ibs-portable.com
 0.0.0.0 ii-sen.ir
+0.0.0.0 ikqeg35j68sy5lfa.s3.ap-south-1.amazonaws.com
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 ilovesosaiem.pages.dev
 0.0.0.0 img-codes-cloude.info
@@ -592,6 +602,7 @@
 0.0.0.0 jonathanelsteinlaw.com
 0.0.0.0 jp-maimai.com
 0.0.0.0 jp.lsp121.eu.org
+0.0.0.0 jpn71lzfnod9.s3.ap-south-1.amazonaws.com
 0.0.0.0 jxhmlfxzkswtxu1o.s3.ap-south-1.amazonaws.com
 0.0.0.0 jxpxknskuarn.github.io
 0.0.0.0 k.vietnam852.com
@@ -670,6 +681,7 @@
 0.0.0.0 maccy.at
 0.0.0.0 maha-parivahan.duckdns.org
 0.0.0.0 maltavps.online
+0.0.0.0 mangatrafficgroup.bond
 0.0.0.0 maprivahanna.duckdns.org
 0.0.0.0 marlowclient.com
 0.0.0.0 marlowclient.net
@@ -792,6 +804,7 @@
 0.0.0.0 nzembassygovt.net
 0.0.0.0 nzf.pages.dev
 0.0.0.0 o2pfhd1towdxn.s3.ap-south-1.amazonaws.com
+0.0.0.0 oanale.com
 0.0.0.0 oauth.netbridge.puerdi.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
@@ -820,13 +833,18 @@
 0.0.0.0 ornm.top
 0.0.0.0 oss-asdhiuhnsdwudsad.com
 0.0.0.0 oss.sky678.cc
+0.0.0.0 otakumediaadvisory.bond
+0.0.0.0 otakumediacorp.bond
+0.0.0.0 otakutrafficcorp.bond
 0.0.0.0 ourbeam.tv
 0.0.0.0 ourpublic.site
 0.0.0.0 outline-willow.com
+0.0.0.0 ov5u73n2aqehlcb6.s3.ap-south-1.amazonaws.com
 0.0.0.0 p5uspupjlh3l51.s3.ap-south-1.amazonaws.com
 0.0.0.0 pai.sadasd.men
 0.0.0.0 panel.flemcomics.com
 0.0.0.0 panelc.iwillberich.cfd
+0.0.0.0 panelfurshe.furshe.cloud
 0.0.0.0 paradoxclient.xyz
 0.0.0.0 pariwahan-echallan.pages.dev
 0.0.0.0 paste.rs
@@ -887,6 +905,7 @@
 0.0.0.0 pza702sv5j421rr6.s3.ap-south-1.amazonaws.com
 0.0.0.0 q4pjjlelmxwi.s3.ap-south-1.amazonaws.com
 0.0.0.0 qelvhash.com
+0.0.0.0 qishuiapp.com
 0.0.0.0 qqq.gooddowning.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 quantum.gerhodd.com
@@ -1030,12 +1049,14 @@
 0.0.0.0 shandysip.com
 0.0.0.0 shanxisaide.com
 0.0.0.0 shbetq.com
+0.0.0.0 shcmd.cfd
 0.0.0.0 shelfmodes.com
 0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shidiqi8.top
 0.0.0.0 shift.gerhodd.com
 0.0.0.0 shiny-morning-e2c1.firma2.workers.dev
 0.0.0.0 shorturl-team.space
+0.0.0.0 shut-discretion-findlaw-construct.trycloudflare.com
 0.0.0.0 sierra.gerhodd.com
 0.0.0.0 simplecopseholding.com
 0.0.0.0 simpol.info
@@ -1088,6 +1109,7 @@
 0.0.0.0 spot.gerhodd.com
 0.0.0.0 sprucewillow17.com
 0.0.0.0 srv-7c1e2a.duckdns.org
+0.0.0.0 ssh.lithium.zone
 0.0.0.0 ssh.priv-network.cc
 0.0.0.0 ssiserv.top
 0.0.0.0 stack.activation-tunel.xyz
@@ -1142,6 +1164,7 @@
 0.0.0.0 test.testcoming.xyz
 0.0.0.0 test4-api.titannet.io
 0.0.0.0 tfip87.at
+0.0.0.0 tfz3os9fi7lrt.s3.ap-south-1.amazonaws.com
 0.0.0.0 tgnllqvbzqhl.github.io
 0.0.0.0 tgvcsw65243.eu.cc
 0.0.0.0 thegeneralipsscanner.co
@@ -1191,9 +1214,11 @@
 0.0.0.0 tunnel-gateway.cfd
 0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
+0.0.0.0 tunnel-pw.sbs
 0.0.0.0 tunnel-release.cc
 0.0.0.0 tunnel-release.lol
 0.0.0.0 tunnel-release.sbs
+0.0.0.0 tunnel-silent.sbs
 0.0.0.0 tunnelfiles.sbs
 0.0.0.0 tupsvps.site
 0.0.0.0 twbas0kf4dbuys.s3.ap-south-1.amazonaws.com
@@ -1215,6 +1240,7 @@
 0.0.0.0 ucfde701b5e4113cb412bd21295d.dl.dropboxusercontent.com
 0.0.0.0 ue31722etg9n0f0p.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 ukrainian-queens.com
+0.0.0.0 ulnq63f53qhornof.s3.ap-south-1.amazonaws.com
 0.0.0.0 unishade.cc
 0.0.0.0 unlock-tool.cc
 0.0.0.0 unlock-tools.org
@@ -1263,6 +1289,7 @@
 0.0.0.0 vpn-vektor.online
 0.0.0.0 vscode-service119.lol
 0.0.0.0 vtuz9en6rlqa.s3.ap-south-1.amazonaws.com
+0.0.0.0 w4party.com
 0.0.0.0 w5q.eu
 0.0.0.0 wallet-reward.net
 0.0.0.0 watchwithme.io
