@@ -1,5 +1,6 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-22T00:50:09.278128+00:00
+# Generated: 2026-12-22T14:23:16.960364+00:00
+0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
 0.0.0.0 0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com
@@ -72,6 +73,7 @@
 0.0.0.0 a.mangr.shop
 0.0.0.0 a637ctvve4la.s3.ap-south-1.amazonaws.com
 0.0.0.0 aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com
+0.0.0.0 aaronsmod.xyz
 0.0.0.0 aasdfvgdafb.duckdns.org
 0.0.0.0 abgabenportal.de
 0.0.0.0 acelandscapingllc.screenconnect.com
@@ -92,6 +94,7 @@
 0.0.0.0 adsvertcheckcl.com
 0.0.0.0 aethercall-apk-download.link
 0.0.0.0 ahranvalves.com
+0.0.0.0 ai-video-gen-kit.surge.sh
 0.0.0.0 aiinvaders.art
 0.0.0.0 airbit.online
 0.0.0.0 aisizhushouaisl.oss-cn-hongkong.aliyuncs.com
@@ -103,7 +106,9 @@
 0.0.0.0 amazon-promo.one
 0.0.0.0 amcchina.com
 0.0.0.0 android-apk.b-cdn.net
+0.0.0.0 anthropic-claude-codex-review-mastra-copilot-gemini-refactor.surge.sh
 0.0.0.0 antimalwarediagnostics.st
+0.0.0.0 anubis-client.net
 0.0.0.0 apexfilehosting.xyz
 0.0.0.0 api-runelite.net
 0.0.0.0 api.jsonbin.io
@@ -114,6 +119,7 @@
 0.0.0.0 apka1.mewin.cc
 0.0.0.0 app.dposs.cc
 0.0.0.0 app.gerhodd.com
+0.0.0.0 app.snipastekn.cn
 0.0.0.0 app41.gerhodd.com
 0.0.0.0 applestore.host
 0.0.0.0 apptool63.cc
@@ -121,6 +127,7 @@
 0.0.0.0 arakelian-corner.com
 0.0.0.0 arclabio.com
 0.0.0.0 argon-client.com
+0.0.0.0 arianapart.screenconnect.com
 0.0.0.0 artpdf.scienceontheweb.net
 0.0.0.0 as7z2xdctymx.s3.ap-south-1.amazonaws.com
 0.0.0.0 asmcvx0vb99ldo.s3.ap-south-1.amazonaws.com
@@ -129,15 +136,18 @@
 0.0.0.0 assd3.xyz
 0.0.0.0 assets.flyno.xyz
 0.0.0.0 assets.plesk.com
+0.0.0.0 atomicpanel.duckdns.org
 0.0.0.0 avalonmc.fun
 0.0.0.0 aws-edge-10273753.io
 0.0.0.0 awtlpcok5pfh.s3.ap-south-1.amazonaws.com
 0.0.0.0 ayub.cptz.wtf
+0.0.0.0 azure-kubernetes-docker-cloudflare-workers-railway-ci-cd-linux.surge.sh
 0.0.0.0 b1a4ff1255d9.blob.upstash.io
 0.0.0.0 balladquartz.com
 0.0.0.0 banknagariamp.quest
 0.0.0.0 bazaarflipper.com
 0.0.0.0 bbb.gooddowning.com
+0.0.0.0 bbb.kkkkwb.com
 0.0.0.0 bbos.1337.cx
 0.0.0.0 bby0nnfzqzy1.s3.eu-central-1.amazonaws.com
 0.0.0.0 bc3tfhwa92fhdz1g.s3.ap-south-1.amazonaws.com
@@ -152,6 +162,7 @@
 0.0.0.0 berends.shop
 0.0.0.0 berichte8260-carvertical.com
 0.0.0.0 beta80.gerhodd.com
+0.0.0.0 better-oauth-security-audit-clerk-resend-email-turborepo-slack.surge.sh
 0.0.0.0 bettercraftmods.com
 0.0.0.0 betterdisplay.dev
 0.0.0.0 beyondpilot.com
@@ -182,6 +193,7 @@
 0.0.0.0 busybox.net
 0.0.0.0 byte.gerhodd.com
 0.0.0.0 c.tvbox2.org
+0.0.0.0 c126t4lxjuevjhqd.s3.eu-south-2.amazonaws.com
 0.0.0.0 c2.0tx.bar
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.reg3ork.bond
@@ -205,6 +217,7 @@
 0.0.0.0 cdn.coredelivr.com
 0.0.0.0 cdn.discordapp.com
 0.0.0.0 cdn.jsdelivr.net
+0.0.0.0 cdn.myrealgames.com
 0.0.0.0 cdn.xz-jmf.cfd
 0.0.0.0 cdnfiles.download
 0.0.0.0 cdnyandex.com
@@ -216,6 +229,7 @@
 0.0.0.0 cheatscan.club
 0.0.0.0 checkapi.icu
 0.0.0.0 checkinidadd.com
+0.0.0.0 checkmate.xmods.vg
 0.0.0.0 cheetoclient.com
 0.0.0.0 cherry7.tattoo
 0.0.0.0 chhp.ekkere.icu
@@ -227,6 +241,7 @@
 0.0.0.0 ckdf.hypstok.info
 0.0.0.0 ckdg.hypstok.info
 0.0.0.0 ckdh.hypstok.info
+0.0.0.0 claude-agent-kit.surge.sh
 0.0.0.0 claude-flare-verification.vercel.app
 0.0.0.0 cleardocumentdesk.site
 0.0.0.0 cloud-client.org
@@ -235,10 +250,12 @@
 0.0.0.0 cloudconnect.ink
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudfiles-storage.com
+0.0.0.0 cloudflare-edge-kit.surge.sh
 0.0.0.0 cloudflare-verify.cloud
 0.0.0.0 cloudgateapp.net
 0.0.0.0 clousesacehardware.screenconnect.com
 0.0.0.0 cmcfd.cfd
+0.0.0.0 cmd.reinstallyourosplease.st
 0.0.0.0 cnc.medusa-security.cc
 0.0.0.0 cocoflix.org.in
 0.0.0.0 code.gerhodd.com
@@ -257,6 +274,7 @@
 0.0.0.0 crytwk.top
 0.0.0.0 csjdasioeqwgpt.com
 0.0.0.0 curiumreborn.phantomstealer.st
+0.0.0.0 cursor-rules-hub.surge.sh
 0.0.0.0 cutecraft.shop
 0.0.0.0 cyber.gerhodd.com
 0.0.0.0 cynthia-haynes.com
@@ -315,6 +333,7 @@
 0.0.0.0 download1514.mediafire.com
 0.0.0.0 download1527.mediafire.com
 0.0.0.0 download1580.mediafire.com
+0.0.0.0 download1589.mediafire.com
 0.0.0.0 download2272.mediafire.com
 0.0.0.0 download2285.mediafire.com
 0.0.0.0 download2301.mediafire.com
@@ -330,6 +349,7 @@
 0.0.0.0 drisneycdn.com
 0.0.0.0 drive.google.com
 0.0.0.0 drive.usercontent.google.com
+0.0.0.0 drizzle-sql-pro.surge.sh
 0.0.0.0 drop.example
 0.0.0.0 drop47.tattoo
 0.0.0.0 dual2watch.com
@@ -374,6 +394,7 @@
 0.0.0.0 exec.gerhodd.com
 0.0.0.0 exec36.gerhodd.com
 0.0.0.0 exec62.gerhodd.com
+0.0.0.0 expo-flutter-ios-android-swift-dart-animation-figma-macos-gsap.surge.sh
 0.0.0.0 exportrelay.net
 0.0.0.0 extera-plugins-updater.club
 0.0.0.0 eyp.hyperseqk.icu
@@ -385,6 +406,7 @@
 0.0.0.0 farmhelpersb.com
 0.0.0.0 fast.gerhodd.com
 0.0.0.0 fast69.gerhodd.com
+0.0.0.0 fastapi-pydantic-kit.surge.sh
 0.0.0.0 fastcdn.icu
 0.0.0.0 fastpkg64.cc
 0.0.0.0 fd2.eu
@@ -401,7 +423,9 @@
 0.0.0.0 files.cdh8u.xyz
 0.0.0.0 files.kaiten.ru
 0.0.0.0 files.mellow-anchor.ws
+0.0.0.0 files.zeroday.st
 0.0.0.0 finances-horizon-distance-architects.trycloudflare.com
+0.0.0.0 find-skills-creator-subagents-browser-ai-sdk-mcp-builder-crawl.surge.sh
 0.0.0.0 firebasestorage.googleapis.com
 0.0.0.0 firmamentclient.com
 0.0.0.0 firo.to
@@ -424,6 +448,7 @@
 0.0.0.0 freeandcracked.app
 0.0.0.0 freecitos.lol
 0.0.0.0 friendsoftorreabbey.com
+0.0.0.0 frontend-ui-mobile-app-design-systematic-debugging-webhooks-nx.surge.sh
 0.0.0.0 ftp.vietnam852.com
 0.0.0.0 fuck-your-mother.cc
 0.0.0.0 fuckingshitsosaiem.pages.dev
@@ -459,6 +484,7 @@
 0.0.0.0 gitapp.best
 0.0.0.0 gitapp.click
 0.0.0.0 gitapp.shop
+0.0.0.0 github-actions-commit-architecture-documentation-dotnet-readme.surge.sh
 0.0.0.0 github.com
 0.0.0.0 gitlab.com
 0.0.0.0 gitscore.cc
@@ -546,6 +572,7 @@
 0.0.0.0 infernalwaspforceps.github.io
 0.0.0.0 infernodigitals.net
 0.0.0.0 infinitevote.com
+0.0.0.0 infrwin.ink
 0.0.0.0 install.protected.net
 0.0.0.0 invite-track.top
 0.0.0.0 ios.qnios.cn
@@ -556,6 +583,7 @@
 0.0.0.0 jasperclient.org
 0.0.0.0 jeff-davis1.screenconnect.com
 0.0.0.0 jenavps.site
+0.0.0.0 jietu212.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 jihze92jltjpd7lo.s3.ap-south-1.amazonaws.com
 0.0.0.0 jimmjatrial.screenconnect.com
 0.0.0.0 jinxclothing.com
@@ -594,6 +622,8 @@
 0.0.0.0 la.windows111.help
 0.0.0.0 lab.gerhodd.com
 0.0.0.0 lai.windowss.help
+0.0.0.0 landing-page-copywriting-marketing-analytics-solana-astro-nuxt.surge.sh
+0.0.0.0 langchain-rag-kit.surge.sh
 0.0.0.0 larpcity-download.com
 0.0.0.0 late-cloud-6440.uploadfiles20027.workers.dev
 0.0.0.0 launch.gerhodd.com
@@ -647,6 +677,7 @@
 0.0.0.0 matlabworks.com
 0.0.0.0 mc.heyiwei.net
 0.0.0.0 mcdowellrice-secure.deed.page
+0.0.0.0 mcp-server-pro.surge.sh
 0.0.0.0 meadow-onyx.com
 0.0.0.0 measuring-highlight-weeks-close.trycloudflare.com
 0.0.0.0 mebel-leningradka.ru
@@ -668,6 +699,7 @@
 0.0.0.0 mmamodels.com
 0.0.0.0 mmpariivhan-m.duckdns.org
 0.0.0.0 mod-tool-ahk.pages.dev
+0.0.0.0 modernwarpmenu.net
 0.0.0.0 mohajeri.com
 0.0.0.0 moveeros.com
 0.0.0.0 mpariseva-govt.duckdns.org
@@ -721,6 +753,7 @@
 0.0.0.0 neon.gerhodd.com
 0.0.0.0 nersdeoyioyrpr.com
 0.0.0.0 nestvoyage8.com
+0.0.0.0 net.zongkun.cc
 0.0.0.0 nextgebmparivahan-m8.net
 0.0.0.0 nextgenmparivahan.online
 0.0.0.0 nextgenmparivahan.qpon
@@ -737,6 +770,7 @@
 0.0.0.0 nkm9of0zfzkc.s3.ap-south-1.amazonaws.com
 0.0.0.0 nkrnl.cfd
 0.0.0.0 nm-lipsflowers.rest
+0.0.0.0 noamm-addons.com
 0.0.0.0 noamskyblock.com
 0.0.0.0 node-status-sync.net
 0.0.0.0 node.elloryai.com
@@ -794,6 +828,7 @@
 0.0.0.0 panel.flemcomics.com
 0.0.0.0 panelc.iwillberich.cfd
 0.0.0.0 paradoxclient.xyz
+0.0.0.0 pariwahan-echallan.pages.dev
 0.0.0.0 paste.rs
 0.0.0.0 payload.medusa-security.cc
 0.0.0.0 pentest-pages.six-two.dev
@@ -809,6 +844,8 @@
 0.0.0.0 pkgsetup.cc
 0.0.0.0 play.gerhodd.com
 0.0.0.0 play30.gerhodd.com
+0.0.0.0 playmoonhaven.com
+0.0.0.0 playwright-e2e-pro.surge.sh
 0.0.0.0 pleasecloud.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 plugin-tool.pro
 0.0.0.0 polarclient.net
@@ -846,6 +883,8 @@
 0.0.0.0 pub-eedcaed43b4c45dabdb2f4ec6919b215.r2.dev
 0.0.0.0 pub-f6745cf8efe14679acfbe49bedff70af.r2.dev
 0.0.0.0 pyp.hyperseqk.icu
+0.0.0.0 python-postgres-prisma-client-neon-firebase-mongodb-convex-bun.surge.sh
+0.0.0.0 pza702sv5j421rr6.s3.ap-south-1.amazonaws.com
 0.0.0.0 q4pjjlelmxwi.s3.ap-south-1.amazonaws.com
 0.0.0.0 qelvhash.com
 0.0.0.0 qqq.gooddowning.com
@@ -869,6 +908,7 @@
 0.0.0.0 ratsafety.com
 0.0.0.0 raveparty.tv
 0.0.0.0 raw.githubusercontent.com
+0.0.0.0 rbxaim.cc
 0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxcrosshair.pro
 0.0.0.0 rbxhub.app
@@ -882,6 +922,7 @@
 0.0.0.0 rbxmulti.xyz
 0.0.0.0 rbxnexus.me
 0.0.0.0 rbxnexus.pro
+0.0.0.0 rbxnexus.to
 0.0.0.0 rbxo.net
 0.0.0.0 rbxshade.com
 0.0.0.0 rbxtensions.com
@@ -889,6 +930,7 @@
 0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.to
 0.0.0.0 rd7sroovbhpj.epicraidplay.com
+0.0.0.0 react-native-three-fiber-best-practices-nextjs-tailwind-canvas.surge.sh
 0.0.0.0 realcashers.pages.dev
 0.0.0.0 realcutor.com
 0.0.0.0 realrim.com
@@ -901,6 +943,7 @@
 0.0.0.0 release-activation.sbs
 0.0.0.0 release-assets.githubusercontent.com
 0.0.0.0 remote.apcsolutions.tech
+0.0.0.0 remotion-motion-pro.surge.sh
 0.0.0.0 render-96.com
 0.0.0.0 res.stackra.io
 0.0.0.0 reshade.lol
@@ -916,6 +959,7 @@
 0.0.0.0 robloxshader.b-cdn.net
 0.0.0.0 robloxshaders.b-cdn.net
 0.0.0.0 robloxsupp.eu
+0.0.0.0 robloxtools.online
 0.0.0.0 roblxhub.pro
 0.0.0.0 roblxploit.com
 0.0.0.0 robrun.cloud
@@ -940,6 +984,7 @@
 0.0.0.0 runelite.ch
 0.0.0.0 runeliteplus.net
 0.0.0.0 runewild.org
+0.0.0.0 rust-axum-kit.surge.sh
 0.0.0.0 s3.wasabisys.com
 0.0.0.0 sadding.pages.dev
 0.0.0.0 sail71.com
@@ -952,6 +997,7 @@
 0.0.0.0 sasa6.fixiow.icu
 0.0.0.0 satinmaple4.com
 0.0.0.0 satyavijayi.com
+0.0.0.0 save-roshade.lol
 0.0.0.0 sblock.top
 0.0.0.0 sc.syiml.com
 0.0.0.0 scamshield247.sfo3.cdn.digitaloceanspaces.com
@@ -965,9 +1011,11 @@
 0.0.0.0 sear-stahl.de
 0.0.0.0 secure-webrez.com
 0.0.0.0 securefileproof.date
+0.0.0.0 security-owasp-kit.surge.sh
 0.0.0.0 seed1.xyzandthehomebois.com
 0.0.0.0 seleniteatrium.org
 0.0.0.0 sendit.sh
+0.0.0.0 seo-audit-pro.surge.sh
 0.0.0.0 sert-info.icu
 0.0.0.0 serverlinux24.org
 0.0.0.0 servoxs.com
@@ -976,6 +1024,7 @@
 0.0.0.0 setuptool.cc
 0.0.0.0 sg2-maimai.com
 0.0.0.0 sh-mylike.com
+0.0.0.0 shadcn-tokens-ui.surge.sh
 0.0.0.0 shaderzne.b-cdn.net
 0.0.0.0 shaderzone.org
 0.0.0.0 shandysip.com
@@ -1016,8 +1065,10 @@
 0.0.0.0 slatebetweenguide.github.io
 0.0.0.0 smaudiolib.pages.dev
 0.0.0.0 sms-gateway-apk.pages.dev
+0.0.0.0 software-hub.pw
 0.0.0.0 solar.gerhodd.com
 0.0.0.0 solidapi.icu
+0.0.0.0 solidity-foundry-kit.surge.sh
 0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 sooyun-yun.com.cn
 0.0.0.0 sosaiem21516.pages.dev
@@ -1056,11 +1107,13 @@
 0.0.0.0 storage.googleapis.com
 0.0.0.0 store-eu-par-12.gofile.io
 0.0.0.0 straydogsinmyass.duckdns.org
+0.0.0.0 stripe-webhook-pro.surge.sh
 0.0.0.0 strmman.club
 0.0.0.0 studiogioeli.it
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sun.ekkere.icu
 0.0.0.0 sunderleague.com
+0.0.0.0 supabase-rls-kit.surge.sh
 0.0.0.0 supchat.cc
 0.0.0.0 suyson.com
 0.0.0.0 swapshome.com
@@ -1081,6 +1134,7 @@
 0.0.0.0 teamfreightdk.com
 0.0.0.0 techlabbangladesh.com
 0.0.0.0 techsequire.com
+0.0.0.0 telegram-bot-pro.surge.sh
 0.0.0.0 telegramnotify.streamminer95.workers.dev
 0.0.0.0 termbin.com
 0.0.0.0 test-setting.online
@@ -1093,8 +1147,10 @@
 0.0.0.0 thegeneralipsscanner.co
 0.0.0.0 thegifthive.co.za
 0.0.0.0 themiamicarwash.com
+0.0.0.0 thenewslib.com
 0.0.0.0 theonepropertydevelopment.com
 0.0.0.0 threedrows.net
+0.0.0.0 threejs-webgl-pro.surge.sh
 0.0.0.0 tide65.tattoo
 0.0.0.0 tihzr8ij9z0dcfoz.s3.ap-south-1.amazonaws.com
 0.0.0.0 tip83.at
@@ -1187,12 +1243,15 @@
 0.0.0.0 vdyuco.cc
 0.0.0.0 vega.gerhodd.com
 0.0.0.0 veloxgame.su
+0.0.0.0 vercel-react-kit.surge.sh
 0.0.0.0 vergabe-bund.de
 0.0.0.0 vergabe-stelle.de
 0.0.0.0 vergabe-zentral.de
 0.0.0.0 vergabeportal-bund.de
 0.0.0.0 vgfgfttfyug76567877655.cfd
 0.0.0.0 vibenova11.com
+0.0.0.0 video-image-generation-audio-pdf-docx-xlsx-pptx-markdown-docs.surge.sh
+0.0.0.0 villagernewsmod.net
 0.0.0.0 vndienluc.com
 0.0.0.0 vodkalauncher.com
 0.0.0.0 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
@@ -1222,6 +1281,7 @@
 0.0.0.0 win-download.org
 0.0.0.0 win.gerhodd.com
 0.0.0.0 win49.gerhodd.com
+0.0.0.0 windows-desktop-backend-fastify-javascript-openapi-testing-tdd.surge.sh
 0.0.0.0 windows-installer.pro
 0.0.0.0 wllliams.icu
 0.0.0.0 wm3rti-cloud.github.io
@@ -1283,6 +1343,8 @@
 0.0.0.0 xiazairj.oss-cn-qingdao.aliyuncs.com
 0.0.0.0 xjtvvn28k7bb7jsx.s3.ap-south-1.amazonaws.com
 0.0.0.0 xl.vdffff.men
+0.0.0.0 xmods.co
+0.0.0.0 xmods.vg
 0.0.0.0 xoghlgkw09rx.s3.ap-south-1.amazonaws.com
 0.0.0.0 xy2-1469461062.cos.ap-jakarta.myqcloud.com
 0.0.0.0 xyzs-software-hub.pages.dev
