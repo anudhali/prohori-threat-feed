@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-23T06:17:47.950670+00:00
+# Generated: 2026-12-23T14:04:25.842137+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -17,6 +17,7 @@
 0.0.0.0 195.178.110.200.sslip.io
 0.0.0.0 198-macros.com
 0.0.0.0 1d1fb0bb21b94fc0b017a4dada231e17.signseal.store
+0.0.0.0 1gjihyi48s3g8.s3.ap-south-1.amazonaws.com
 0.0.0.0 1k454r76mqi5x3.s3.ap-south-1.amazonaws.com
 0.0.0.0 1nwia2vdwcc8t.s3.ap-south-1.amazonaws.com
 0.0.0.0 1trues.com
@@ -38,14 +39,20 @@
 0.0.0.0 3ni58y31u7dbod.s3.ap-south-1.amazonaws.com
 0.0.0.0 3t4y5jhtgr333.shop
 0.0.0.0 3tegd8sdrrzqa0.s3.ap-southeast-1.amazonaws.com
+0.0.0.0 3tmi0o3zg9bq.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 45.156.87.102.sslip.io
 0.0.0.0 45.61.178.110.sslip.io
 0.0.0.0 48qi31o7wrj9i.s3.ap-south-1.amazonaws.com
 0.0.0.0 48t6yytvz9q8.s3.ap-south-1.amazonaws.com
 0.0.0.0 4eclient.com
+0.0.0.0 4fkkzbs40g3v32z.s3.ap-south-1.amazonaws.com
+0.0.0.0 4ib99n6fastdxa.s3.ap-south-1.amazonaws.com
+0.0.0.0 4nt68vnmdk5zszn5.s3.ap-south-1.amazonaws.com
 0.0.0.0 4seasonsfloor.screenconnect.com
 0.0.0.0 56l6vcgq49wzk3k.s3.ap-south-1.amazonaws.com
+0.0.0.0 5ecq0a3kczhnf.s3.ap-south-1.amazonaws.com
 0.0.0.0 5k88z26lrtlj74.s3.ap-south-1.amazonaws.com
+0.0.0.0 5yjt8ldnmno1cqpm.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 69-165-75-105.sslip.io
 0.0.0.0 6jiiuhqspyrz.s3.me-central-1.amazonaws.com
 0.0.0.0 6nia1f1vxu81y.s3.ap-south-1.amazonaws.com
@@ -65,6 +72,8 @@
 0.0.0.0 86luzljunqtxp7vp.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 888.kkkkwb.com
 0.0.0.0 8gqr5e7vyc3v4vm.s3.ap-south-1.amazonaws.com
+0.0.0.0 95g36sh60e57.s3.ap-south-1.amazonaws.com
+0.0.0.0 99ugnt5p8btj.s3.ap-south-1.amazonaws.com
 0.0.0.0 9axck8h16ons9o6b.s3.ap-south-1.amazonaws.com
 0.0.0.0 9gtkxvu5j0vv6lxy.s3.ap-south-1.amazonaws.com
 0.0.0.0 9h2uawhvxkk0pc.s3.ap-south-1.amazonaws.com
@@ -95,6 +104,7 @@
 0.0.0.0 adscheckvetoke.com
 0.0.0.0 adsmanagertgo.click
 0.0.0.0 adsvertcheckcl.com
+0.0.0.0 aegis.best
 0.0.0.0 aethercall-apk-download.link
 0.0.0.0 ahranvalves.com
 0.0.0.0 ai-video-gen-kit.surge.sh
@@ -120,7 +130,10 @@
 0.0.0.0 api.jsonbin.io
 0.0.0.0 api.jsonstorage.net
 0.0.0.0 api.sbsb1125.fit
+0.0.0.0 api.zc3dw.xyz
 0.0.0.0 apk-80cc809e5b07-eda0ddd16c774a2b.tudouzh21.workers.dev
+0.0.0.0 apk.agidin.com
+0.0.0.0 apk.nexgomarket.com.br
 0.0.0.0 apk.penpalapp.me
 0.0.0.0 apka1.mewin.cc
 0.0.0.0 app.dposs.cc
@@ -149,6 +162,7 @@
 0.0.0.0 ayub.cptz.wtf
 0.0.0.0 azure-kubernetes-docker-cloudflare-workers-railway-ci-cd-linux.surge.sh
 0.0.0.0 b1a4ff1255d9.blob.upstash.io
+0.0.0.0 b5dnj34ghj4q.s3.ap-south-1.amazonaws.com
 0.0.0.0 balladquartz.com
 0.0.0.0 banknagariamp.quest
 0.0.0.0 bazaarflipper.com
@@ -195,6 +209,7 @@
 0.0.0.0 breezeclient.com
 0.0.0.0 breezeclient.org
 0.0.0.0 bright.moonlightcodex.us
+0.0.0.0 bronze58.com
 0.0.0.0 bucket-edaj.btwwmv6p.xyz
 0.0.0.0 busybox.net
 0.0.0.0 byte.gerhodd.com
@@ -230,6 +245,7 @@
 0.0.0.0 centeroxx.duckdns.org
 0.0.0.0 cf-webapi.cfd
 0.0.0.0 cf.factoryshop.space
+0.0.0.0 challan-pariwahan.pages.dev
 0.0.0.0 challan.mparivahan.cfd
 0.0.0.0 changxs.top
 0.0.0.0 cheatscan.club
@@ -271,12 +287,14 @@
 0.0.0.0 copperlark.cyou
 0.0.0.0 copy-game.top
 0.0.0.0 copyright-proof-97282967.pages.dev
+0.0.0.0 correct-persuader-heap.ngrok-free.dev
 0.0.0.0 corz-client.net
 0.0.0.0 corzclient.cc
 0.0.0.0 crmocv.ru
 0.0.0.0 crystalclient.org
 0.0.0.0 crystalpvpclient.com
 0.0.0.0 crytwk.top
+0.0.0.0 cs2-gift.com
 0.0.0.0 csjdasioeqwgpt.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 cursor-rules-hub.surge.sh
@@ -324,6 +342,7 @@
 0.0.0.0 documentazione.siap.cloud
 0.0.0.0 dofpod.com
 0.0.0.0 dogedrop.fun
+0.0.0.0 dokumenten-zustellung.com
 0.0.0.0 donutclients.st
 0.0.0.0 donutdupe.org
 0.0.0.0 doualas.club
@@ -412,7 +431,9 @@
 0.0.0.0 fdghertherthrthertherthert.shop
 0.0.0.0 fern46.com
 0.0.0.0 feroxtechnologies.solutions
+0.0.0.0 ferzidmentol.com
 0.0.0.0 ffs-downloads.pages.dev
+0.0.0.0 fgbvtrewsd09879809.eu.cc
 0.0.0.0 fghtfghjfdjfdj.com
 0.0.0.0 file-installer.cc
 0.0.0.0 file-loader.sbs
@@ -487,6 +508,7 @@
 0.0.0.0 gitlab.com
 0.0.0.0 gitscore.cc
 0.0.0.0 gl-inet.top
+0.0.0.0 glazedclient.info
 0.0.0.0 globallinux.org
 0.0.0.0 globaloneassist.com
 0.0.0.0 glonas.am
@@ -509,15 +531,18 @@
 0.0.0.0 gtdsgjewouewshdgywbzbdsje.s3.us-east-2.amazonaws.com
 0.0.0.0 guanwang1688.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz
+0.0.0.0 gutschein-heute.com
 0.0.0.0 gwtunnel.sbs
 0.0.0.0 gxd.bgplay.cn
 0.0.0.0 gyp.hyperseqk.icu
+0.0.0.0 h2sceic15gmb5y64.s3.ap-south-1.amazonaws.com
 0.0.0.0 hadescheats.cc
 0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 hana.by
 0.0.0.0 hand.genddos.st
 0.0.0.0 harmonygrovesd3.screenconnect.com
+0.0.0.0 hdtu1invik7lu.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 hdwzzw53u0c6kg7v.s3.ap-south-1.amazonaws.com
 0.0.0.0 headbots.team
 0.0.0.0 hellabooters.serveminecraft.net
@@ -547,6 +572,7 @@
 0.0.0.0 hp.mergeps.icu
 0.0.0.0 hpp.duxlip.icu
 0.0.0.0 hrgewrws.cc
+0.0.0.0 htdebps3mj75li59.s3.ap-south-1.amazonaws.com
 0.0.0.0 hub.gerhodd.com
 0.0.0.0 huggingface.co
 0.0.0.0 hun-gv.cyou
@@ -556,6 +582,7 @@
 0.0.0.0 hypixelrewardclaim.com
 0.0.0.0 hystericproject.xyz
 0.0.0.0 i.niom99.top
+0.0.0.0 i5myblot9fro6kg.s3.ap-south-1.amazonaws.com
 0.0.0.0 i5tttqdihxnb.s3.ap-south-1.amazonaws.com
 0.0.0.0 i7nwn57d5ldt.s3.ap-south-1.amazonaws.com
 0.0.0.0 ibs-portable.com
@@ -568,6 +595,7 @@
 0.0.0.0 in.challan.win
 0.0.0.0 in.echallan.fans
 0.0.0.0 infernalwaspforceps.github.io
+0.0.0.0 infernodigital.net
 0.0.0.0 infernodigitals.net
 0.0.0.0 infrwin.ink
 0.0.0.0 install.protected.net
@@ -575,6 +603,7 @@
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ios88.my
 0.0.0.0 ipfs.filebase.io
+0.0.0.0 ipoteka.top
 0.0.0.0 iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com
 0.0.0.0 j7tracker.gb.net
 0.0.0.0 jasperclient.org
@@ -590,8 +619,11 @@
 0.0.0.0 jp-maimai.com
 0.0.0.0 jp.lsp121.eu.org
 0.0.0.0 jpn71lzfnod9.s3.ap-south-1.amazonaws.com
+0.0.0.0 jssh7esg6f1y.s3.ap-south-1.amazonaws.com
 0.0.0.0 jxhmlfxzkswtxu1o.s3.ap-south-1.amazonaws.com
 0.0.0.0 k.vietnam852.com
+0.0.0.0 k0b3mnpm7lpls4m8.s3.ap-south-1.amazonaws.com
+0.0.0.0 kamaikendraapk.com.in
 0.0.0.0 kanzleikotz.de
 0.0.0.0 kernelops.pro
 0.0.0.0 key-release.sbs
@@ -609,6 +641,7 @@
 0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 krolkon.xyz
+0.0.0.0 kryptonclient-cracked.com
 0.0.0.0 kurocat.net
 0.0.0.0 kvartavpn.online
 0.0.0.0 kweij8982aoz1.s3.ap-south-1.amazonaws.com
@@ -617,6 +650,7 @@
 0.0.0.0 l08f38eagpdhfp.s3.ap-south-1.amazonaws.com
 0.0.0.0 la.windows111.help
 0.0.0.0 lab.gerhodd.com
+0.0.0.0 lah37iglmp09sovg.s3.ap-south-1.amazonaws.com
 0.0.0.0 lai.windowss.help
 0.0.0.0 landing-page-copywriting-marketing-analytics-solana-astro-nuxt.surge.sh
 0.0.0.0 langchain-rag-kit.surge.sh
@@ -645,6 +679,7 @@
 0.0.0.0 litter.catbox.moe
 0.0.0.0 live.sysinternals.com
 0.0.0.0 lkbg61hdsk4xl1zw.s3.ap-south-1.amazonaws.com
+0.0.0.0 lmj3tc24hfsp0egh.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 loadnode.cc
 0.0.0.0 loayardes.cc
 0.0.0.0 lol.businesstour.net
@@ -688,6 +723,7 @@
 0.0.0.0 microsofttelemetryservices.st
 0.0.0.0 min-responsibilities-characterization-grateful.trycloudflare.com
 0.0.0.0 minecraft-dokinetix.pages.dev
+0.0.0.0 mininewqjej.duckdns.org
 0.0.0.0 mirror-horo.vbav42k.cyou
 0.0.0.0 mirror.ghproxy.com
 0.0.0.0 mirror.phantomstealer.st
@@ -698,6 +734,7 @@
 0.0.0.0 mod-tool-ahk.pages.dev
 0.0.0.0 modernwarpmenu.net
 0.0.0.0 mohajeri.com
+0.0.0.0 morth-mparivahannextgen.pages.dev
 0.0.0.0 moveeros.com
 0.0.0.0 mpariseva-govt.duckdns.org
 0.0.0.0 mparivaahana.duckdns.org
@@ -705,6 +742,8 @@
 0.0.0.0 mparivahaann08.duckdns.org
 0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-cngov.pages.dev
+0.0.0.0 mparivahan-nextgen.org
+0.0.0.0 mparivahan-nxtgen.org
 0.0.0.0 mparivahan-nxtgen10.org
 0.0.0.0 mparivahan.click
 0.0.0.0 mparivahan.nextgenn.link
@@ -724,6 +763,7 @@
 0.0.0.0 msan5m2h60o3jv9.s3.ap-south-1.amazonaws.com
 0.0.0.0 msdnn.anondns.net
 0.0.0.0 msidelivsys.com
+0.0.0.0 mtebjyeqy6ukv.s3.ap-south-1.amazonaws.com
 0.0.0.0 muaw.downfa.cn
 0.0.0.0 multi-roblox.cc
 0.0.0.0 multiblox.cc
@@ -754,12 +794,14 @@
 0.0.0.0 nextgebmparivahan-m8.net
 0.0.0.0 nextgenmparivahan.online
 0.0.0.0 nextgenmparivahan.qpon
+0.0.0.0 nextgenmparivahan26.duckdns.org
 0.0.0.0 nextgenmparivahanechallangoveindia.pages.dev
 0.0.0.0 nextgenmpariwahan.pages.dev
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nexuismods.com
 0.0.0.0 nfc-files.pages.dev
 0.0.0.0 nfduewjg.one
+0.0.0.0 nh2mqgz59mvuqhi.s3.ap-south-1.amazonaws.com
 0.0.0.0 nhfchurch.screenconnect.com
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nimbusanchor2.com
@@ -798,9 +840,11 @@
 0.0.0.0 oeirn.top
 0.0.0.0 oeurn.cc
 0.0.0.0 officialverification.help
+0.0.0.0 olyqhjdlxx9ia9iq.s3.ap-south-1.amazonaws.com
 0.0.0.0 omnet.cfd
 0.0.0.0 omnet.sbs
 0.0.0.0 omnirbx.cc
+0.0.0.0 on8okjjom56cgjzj.s3.ap-south-1.amazonaws.com
 0.0.0.0 onimle.com
 0.0.0.0 ons.canimora.com
 0.0.0.0 oobinson.lol
@@ -816,7 +860,6 @@
 0.0.0.0 orion.gerhodd.com
 0.0.0.0 orion83.gerhodd.com
 0.0.0.0 ornm.top
-0.0.0.0 oss-asdhiuhnsdwudsad.com
 0.0.0.0 oss.sky678.cc
 0.0.0.0 otakumediaadvisory.bond
 0.0.0.0 otakumediacorp.bond
@@ -879,6 +922,7 @@
 0.0.0.0 pub-9f713b44098e49fc88246a955a24dd58.r2.dev
 0.0.0.0 pub-a121c9aa9e054ea6a31b31d07c673025.r2.dev
 0.0.0.0 pub-a224f807124742f6bd3e49da8fe762a5.r2.dev
+0.0.0.0 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev
 0.0.0.0 pub-d619ce1f64de492eb1dbbcef3356b789.r2.dev
 0.0.0.0 pub-eedcaed43b4c45dabdb2f4ec6919b215.r2.dev
 0.0.0.0 pyp.hyperseqk.icu
@@ -929,6 +973,7 @@
 0.0.0.0 rbxtool.lat
 0.0.0.0 rbxtool.me
 0.0.0.0 rbxtools.to
+0.0.0.0 rbxtwin.com
 0.0.0.0 rd7sroovbhpj.epicraidplay.com
 0.0.0.0 react-native-three-fiber-best-practices-nextjs-tailwind-canvas.surge.sh
 0.0.0.0 realcashers.pages.dev
@@ -1059,6 +1104,7 @@
 0.0.0.0 skyhanni.dev
 0.0.0.0 skyhanni.me
 0.0.0.0 skyhanni.st
+0.0.0.0 skyhanniskyblock.com
 0.0.0.0 skyocean.lol
 0.0.0.0 skyoceanmod.com
 0.0.0.0 slatebetweenguide.github.io
@@ -1091,6 +1137,7 @@
 0.0.0.0 ssiserv.top
 0.0.0.0 stack.activation-tunel.xyz
 0.0.0.0 stack.gerhodd.com
+0.0.0.0 stackmasteraliza.github.io
 0.0.0.0 start.gerhodd.com
 0.0.0.0 start79.gerhodd.com
 0.0.0.0 static.filecr.com
@@ -1102,6 +1149,7 @@
 0.0.0.0 stitch15.com
 0.0.0.0 storage.googleapis.com
 0.0.0.0 store-eu-par-12.gofile.io
+0.0.0.0 store.agidin.com
 0.0.0.0 straydogsinmyass.duckdns.org
 0.0.0.0 stripe-webhook-pro.surge.sh
 0.0.0.0 strmman.club
@@ -1258,6 +1306,7 @@
 0.0.0.0 vpn-vektor.online
 0.0.0.0 vscode-service119.lol
 0.0.0.0 vtuz9en6rlqa.s3.ap-south-1.amazonaws.com
+0.0.0.0 w2s0ltjzgmlz.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 w4party.com
 0.0.0.0 w5q.eu
 0.0.0.0 wallet-reward.net
@@ -1330,6 +1379,9 @@
 0.0.0.0 www.xedlpjs.cn
 0.0.0.0 wyp.hyperseqk.icu
 0.0.0.0 x2brnw13qpjo4c.s3.ap-south-1.amazonaws.com
+0.0.0.0 xayekpy2mf5mfxw.s3.ap-south-1.amazonaws.com
+0.0.0.0 xbxfbmb7i9r9n.s3.ap-northeast-1.amazonaws.com
+0.0.0.0 xdd3colr3edt46ul.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 xeno-executor.com
 0.0.0.0 xenodownload.lol
 0.0.0.0 xfer.micasoft.co
@@ -1341,6 +1393,7 @@
 0.0.0.0 xoghlgkw09rx.s3.ap-south-1.amazonaws.com
 0.0.0.0 xy2-1469461062.cos.ap-jakarta.myqcloud.com
 0.0.0.0 xyzs-software-hub.pages.dev
+0.0.0.0 y7brhr9s8y1p3jvz.s3.ap-south-1.amazonaws.com
 0.0.0.0 yekyahora.com
 0.0.0.0 yelahaye.surf
 0.0.0.0 youtb5st.top
@@ -1354,6 +1407,7 @@
 0.0.0.0 zenithsgroupadvisor.com
 0.0.0.0 zensoft.transfernow.net
 0.0.0.0 zidongdazi.pages.dev
+0.0.0.0 zjjtrnam22spaw.s3.ap-south-1.amazonaws.com
 0.0.0.0 zone21.gerhodd.com
 0.0.0.0 zsdrt67ki834567.mypressonline.com
 0.0.0.0 zygjnk8g2k37.s3.ap-south-1.amazonaws.com
