@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-23T14:04:25.842137+00:00
+# Generated: 2026-12-23T23:16:00.515479+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -23,13 +23,13 @@
 0.0.0.0 1trues.com
 0.0.0.0 1ulelio5ljbc95.s3.ap-south-1.amazonaws.com
 0.0.0.0 2.26.150.99.sslip.io
-0.0.0.0 2026gouji02.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 217sosaiem.pages.dev
 0.0.0.0 222.164.194.35.bc.googleusercontent.com
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 22qq-client.com
 0.0.0.0 22qqclient.com
 0.0.0.0 264108.xyz
+0.0.0.0 27ypa6k7ddg0.s3.ap-south-1.amazonaws.com
 0.0.0.0 2glossy.com
 0.0.0.0 2m3q3xmx33l3s.s3.ap-south-1.amazonaws.com
 0.0.0.0 2norn6o7s288t.s3.ap-south-1.amazonaws.com
@@ -238,6 +238,7 @@
 0.0.0.0 cdn.discordapp.com
 0.0.0.0 cdn.jsdelivr.net
 0.0.0.0 cdn.myrealgames.com
+0.0.0.0 cdn.templates-pro.com
 0.0.0.0 cdn.xz-jmf.cfd
 0.0.0.0 cdnfiles.download
 0.0.0.0 cdnyandex.com
@@ -275,6 +276,7 @@
 0.0.0.0 cloudflare-verify.cloud
 0.0.0.0 cloudgateapp.net
 0.0.0.0 clousesacehardware.screenconnect.com
+0.0.0.0 cm49.cc.cd
 0.0.0.0 cmcfd.cfd
 0.0.0.0 cmd.reinstallyourosplease.st
 0.0.0.0 cnc.medusa-security.cc
@@ -317,6 +319,7 @@
 0.0.0.0 delta.gerhodd.com
 0.0.0.0 developer.4sc3gh05t.workers.dev
 0.0.0.0 devicespaceguide.com
+0.0.0.0 devtool.ruball.cl
 0.0.0.0 dgenergycorp.screenconnect.com
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 discord.com
@@ -408,6 +411,7 @@
 0.0.0.0 ern-system.de
 0.0.0.0 es1oop5eirm15.s3.ap-south-1.amazonaws.com
 0.0.0.0 ethereum-electrum.com
+0.0.0.0 ev6bpo4ntaqhxtwt.s3.ap-south-1.amazonaws.com
 0.0.0.0 ew-lipsflowers.rest
 0.0.0.0 exec.gerhodd.com
 0.0.0.0 exec36.gerhodd.com
@@ -480,6 +484,7 @@
 0.0.0.0 fy9lqcq4cj8cek.s3.ap-south-1.amazonaws.com
 0.0.0.0 fzsapvpslhme8j.s3.ap-south-1.amazonaws.com
 0.0.0.0 g13g41wdtqaor0.s3.me-central-1.amazonaws.com
+0.0.0.0 g4s5784ghn7m.s3.ap-south-1.amazonaws.com
 0.0.0.0 g5newadh2fu6jtsb.s3.ap-south-1.amazonaws.com
 0.0.0.0 g6fej22mfwcumraf.s3.ap-south-1.amazonaws.com
 0.0.0.0 gamma.gerhodd.com
@@ -536,6 +541,7 @@
 0.0.0.0 gxd.bgplay.cn
 0.0.0.0 gyp.hyperseqk.icu
 0.0.0.0 h2sceic15gmb5y64.s3.ap-south-1.amazonaws.com
+0.0.0.0 h4jfqeuvx9i3vez.s3.ap-south-1.amazonaws.com
 0.0.0.0 hadescheats.cc
 0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
@@ -599,6 +605,8 @@
 0.0.0.0 infernodigitals.net
 0.0.0.0 infrwin.ink
 0.0.0.0 install.protected.net
+0.0.0.0 installs78.tools
+0.0.0.0 instapaybd.top
 0.0.0.0 invite-track.top
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ios88.my
@@ -696,6 +704,7 @@
 0.0.0.0 lvz-system.de
 0.0.0.0 m-parivahan-8vn.pages.dev
 0.0.0.0 m-parivahangov.pages.dev
+0.0.0.0 m-parivahannxtgen.org
 0.0.0.0 m.gizabet908.com
 0.0.0.0 m3x10qu3tzf7.s3.ap-south-1.amazonaws.com
 0.0.0.0 maccy.at
@@ -721,6 +730,7 @@
 0.0.0.0 merra.grihemiaziarirubiav.com
 0.0.0.0 mhfri3nwiw3b1ka.s3.ap-south-1.amazonaws.com
 0.0.0.0 microsofttelemetryservices.st
+0.0.0.0 microsoftupdateonline.com
 0.0.0.0 min-responsibilities-characterization-grateful.trycloudflare.com
 0.0.0.0 minecraft-dokinetix.pages.dev
 0.0.0.0 mininewqjej.duckdns.org
@@ -732,6 +742,7 @@
 0.0.0.0 mmamodels.com
 0.0.0.0 mmpariivhan-m.duckdns.org
 0.0.0.0 mod-tool-ahk.pages.dev
+0.0.0.0 modalinference.com
 0.0.0.0 modernwarpmenu.net
 0.0.0.0 mohajeri.com
 0.0.0.0 morth-mparivahannextgen.pages.dev
@@ -755,6 +766,7 @@
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
 0.0.0.0 mparivahannxtgen.org
+0.0.0.0 mparivahansevgovin-4qb.pages.dev
 0.0.0.0 mparivahanviewdash.digital
 0.0.0.0 mparivahna.duckdns.org
 0.0.0.0 mparivhanna.duckdns.org
@@ -803,6 +815,7 @@
 0.0.0.0 nfduewjg.one
 0.0.0.0 nh2mqgz59mvuqhi.s3.ap-south-1.amazonaws.com
 0.0.0.0 nhfchurch.screenconnect.com
+0.0.0.0 nic.mparivahan.infoapp.live
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nimbusanchor2.com
 0.0.0.0 nisse-sec.pages.dev
@@ -878,6 +891,7 @@
 0.0.0.0 payload.medusa-security.cc
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 peppermintpylon.net
+0.0.0.0 perumiclaro.app
 0.0.0.0 pesolan.top
 0.0.0.0 phnvuqxgxu28vuuj.public.blob.vercel-storage.com
 0.0.0.0 phyan31ug63ubce.icu
@@ -1074,6 +1088,7 @@
 0.0.0.0 shbetq.com
 0.0.0.0 shcmd.cfd
 0.0.0.0 shelfmodes.com
+0.0.0.0 shemale.duckdns.org
 0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shidiqi8.top
 0.0.0.0 shift.gerhodd.com
@@ -1162,6 +1177,7 @@
 0.0.0.0 suyson.com
 0.0.0.0 swapshome.com
 0.0.0.0 sync.gerhodd.com
+0.0.0.0 sync.microsoftupdateonline.com
 0.0.0.0 syncpopcorn.com
 0.0.0.0 syncvaultit.com
 0.0.0.0 syscore.sbs
@@ -1215,6 +1231,7 @@
 0.0.0.0 toolkit-donwload-app.rest
 0.0.0.0 tools.bombay.st
 0.0.0.0 tools.lumma.cy
+0.0.0.0 toolset17.tools
 0.0.0.0 toosilky.com
 0.0.0.0 tophelmetcams.com
 0.0.0.0 tqepdr4bmsy0l3ui.s3.ap-south-1.amazonaws.com
@@ -1295,6 +1312,8 @@
 0.0.0.0 vibenova11.com
 0.0.0.0 video-image-generation-audio-pdf-docx-xlsx-pptx-markdown-docs.surge.sh
 0.0.0.0 villagernewsmod.net
+0.0.0.0 vkli3f4adgblfx.s3.ap-south-1.amazonaws.com
+0.0.0.0 vmm1y4ffr3pp8.s3.ap-south-1.amazonaws.com
 0.0.0.0 vndienluc.com
 0.0.0.0 vodkalauncher.com
 0.0.0.0 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
