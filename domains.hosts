@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-24T06:26:16.859465+00:00
+# Generated: 2026-12-24T18:58:32.397266+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -131,6 +131,7 @@
 0.0.0.0 api.sbsb1125.fit
 0.0.0.0 api.zc3dw.xyz
 0.0.0.0 apk-80cc809e5b07-eda0ddd16c774a2b.tudouzh21.workers.dev
+0.0.0.0 apk.maarifnucore.biz.id
 0.0.0.0 apk.penpalapp.me
 0.0.0.0 apka1.mewin.cc
 0.0.0.0 app.dposs.cc
@@ -146,6 +147,7 @@
 0.0.0.0 arianapart.screenconnect.com
 0.0.0.0 artpdf.scienceontheweb.net
 0.0.0.0 as7z2xdctymx.s3.ap-south-1.amazonaws.com
+0.0.0.0 asd123456-1511914515.cos.ap-shanghai.myqcloud.com
 0.0.0.0 asmcvx0vb99ldo.s3.ap-south-1.amazonaws.com
 0.0.0.0 aspenpeak836.vercel.app
 0.0.0.0 aspserv.top
@@ -155,6 +157,7 @@
 0.0.0.0 atomicpanel.duckdns.org
 0.0.0.0 avalonmc.fun
 0.0.0.0 awtlpcok5pfh.s3.ap-south-1.amazonaws.com
+0.0.0.0 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws
 0.0.0.0 ayub.cptz.wtf
 0.0.0.0 azure-kubernetes-docker-cloudflare-workers-railway-ci-cd-linux.surge.sh
 0.0.0.0 b1a4ff1255d9.blob.upstash.io
@@ -292,6 +295,7 @@
 0.0.0.0 das.innoviafinance.com
 0.0.0.0 dash.dsn.ovh
 0.0.0.0 dash.mpf-ssd.space
+0.0.0.0 dav.aventura-valet-parking.com
 0.0.0.0 daveperrymiller.screenconnect.com
 0.0.0.0 dcxd.lol
 0.0.0.0 dd.feelkls.icu
@@ -417,6 +421,7 @@
 0.0.0.0 fern46.com
 0.0.0.0 feroxtechnologies.solutions
 0.0.0.0 ferzidmentol.com
+0.0.0.0 ffokikll.cliudbet.com
 0.0.0.0 ffs-downloads.pages.dev
 0.0.0.0 fgbvtrewsd09879809.eu.cc
 0.0.0.0 fghtfghjfdjfdj.com
@@ -533,6 +538,7 @@
 0.0.0.0 hdwzzw53u0c6kg7v.s3.ap-south-1.amazonaws.com
 0.0.0.0 headbots.team
 0.0.0.0 hellabooters.serveminecraft.net
+0.0.0.0 hellogptzh.com
 0.0.0.0 help.windows64.men
 0.0.0.0 hermosa-pizza-lyon.com
 0.0.0.0 heybich.duckdns.org
@@ -552,6 +558,7 @@
 0.0.0.0 hornparakeet.github.io
 0.0.0.0 horrornightsmp.com
 0.0.0.0 host.heck.id.vn
+0.0.0.0 hosting106717.a2f1e.netcup.net
 0.0.0.0 hp.duxlip.icu
 0.0.0.0 hp.kipifs.icu
 0.0.0.0 hp.kiptip.icu
@@ -582,10 +589,12 @@
 0.0.0.0 infernodigital.net
 0.0.0.0 infernodigitals.net
 0.0.0.0 infrwin.ink
+0.0.0.0 inkember2.com
 0.0.0.0 install.protected.net
 0.0.0.0 installs78.tools
 0.0.0.0 instapaybd.top
 0.0.0.0 invite-track.top
+0.0.0.0 invmove.com
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ios88.my
 0.0.0.0 ipfs.filebase.io
@@ -765,11 +774,14 @@
 0.0.0.0 multiroblx.com
 0.0.0.0 multiroblx.xyz
 0.0.0.0 muniebiz.com
+0.0.0.0 my.robifirex.com
 0.0.0.0 mychallan-check.pages.dev
 0.0.0.0 mystcore-client.com
 0.0.0.0 n3ws.net
 0.0.0.0 nameless-haze-32f6.karenhryannie.workers.dev
 0.0.0.0 naomiwellness.screenconnect.com
+0.0.0.0 ncscapp.com
+0.0.0.0 ncscveilig.com
 0.0.0.0 nd5trgc2rdcy.s3.ap-south-1.amazonaws.com
 0.0.0.0 nebulaclient.co
 0.0.0.0 neon.gerhodd.com
@@ -795,6 +807,7 @@
 0.0.0.0 nkrnl.cfd
 0.0.0.0 nm-lipsflowers.rest
 0.0.0.0 noamm-addons.com
+0.0.0.0 noammaddons.org
 0.0.0.0 noamskyblock.com
 0.0.0.0 node-status-sync.net
 0.0.0.0 node.elloryai.com
@@ -824,6 +837,7 @@
 0.0.0.0 odinmod.net
 0.0.0.0 oeirn.top
 0.0.0.0 oeurn.cc
+0.0.0.0 offerup-verif.offerverif.help
 0.0.0.0 officialverification.help
 0.0.0.0 olyqhjdlxx9ia9iq.s3.ap-south-1.amazonaws.com
 0.0.0.0 omnet.cfd
@@ -881,6 +895,7 @@
 0.0.0.0 plugin-tool.pro
 0.0.0.0 polarclient.net
 0.0.0.0 polarclient.sbs
+0.0.0.0 polinexclient.sbs
 0.0.0.0 pomf2.lain.la
 0.0.0.0 ponyvps.online
 0.0.0.0 portal.stopcapelligrigi.com
@@ -893,7 +908,7 @@
 0.0.0.0 princegascompany.screenconnect.com
 0.0.0.0 pro.gerhodd.com
 0.0.0.0 probnx.com
-0.0.0.0 programloader.click
+0.0.0.0 profilemanager.site
 0.0.0.0 protocolinspect.pro
 0.0.0.0 proxyreflecttools.com
 0.0.0.0 prukr.store
@@ -998,6 +1013,7 @@
 0.0.0.0 rocursors.com
 0.0.0.0 rolabs.pro
 0.0.0.0 rolabs.top
+0.0.0.0 rollingbeam.com
 0.0.0.0 romulti.app
 0.0.0.0 romulti.me
 0.0.0.0 romulti.net
@@ -1007,6 +1023,7 @@
 0.0.0.0 roshadedownload.icu
 0.0.0.0 roshadedownloader.icu
 0.0.0.0 roshaders.cc
+0.0.0.0 roshaders.net
 0.0.0.0 rr1krqu3s10ip3vn.s3.ap-south-1.amazonaws.com
 0.0.0.0 rscode.dev
 0.0.0.0 run.gerhodd.com
@@ -1046,6 +1063,7 @@
 0.0.0.0 sg2-maimai.com
 0.0.0.0 sh-mylike.com
 0.0.0.0 shadcn-tokens-ui.surge.sh
+0.0.0.0 shaders-download.top
 0.0.0.0 shaderzne.b-cdn.net
 0.0.0.0 shaderzone.org
 0.0.0.0 shbetq.com
@@ -1054,6 +1072,9 @@
 0.0.0.0 shemale.duckdns.org
 0.0.0.0 shidiqi8.top
 0.0.0.0 shift.gerhodd.com
+0.0.0.0 shiko-apk129.pages.dev
+0.0.0.0 shiko-apk176.pages.dev
+0.0.0.0 shiko-apk178.pages.dev
 0.0.0.0 shiny-morning-e2c1.firma2.workers.dev
 0.0.0.0 shorturl-team.space
 0.0.0.0 shut-discretion-findlaw-construct.trycloudflare.com
@@ -1199,6 +1220,7 @@
 0.0.0.0 trueparadiselaser.mypi.co
 0.0.0.0 trx9527.eu.cc
 0.0.0.0 tunnel-enable.sbs
+0.0.0.0 tunnel-exec.sbs
 0.0.0.0 tunnel-gateway.cfd
 0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
@@ -1258,6 +1280,7 @@
 0.0.0.0 vergabe-stelle.de
 0.0.0.0 vergabe-zentral.de
 0.0.0.0 vergabeportal-bund.de
+0.0.0.0 vertex-42.top
 0.0.0.0 vgfgfttfyug76567877655.cfd
 0.0.0.0 vibenova11.com
 0.0.0.0 video-image-generation-audio-pdf-docx-xlsx-pptx-markdown-docs.surge.sh
@@ -1298,6 +1321,7 @@
 0.0.0.0 windows-installer.pro
 0.0.0.0 wllliams.icu
 0.0.0.0 wm3rti-cloud.github.io
+0.0.0.0 workik-widget-assets.s3.amazonaws.com
 0.0.0.0 wowowcow.dns.army
 0.0.0.0 wuntred.com
 0.0.0.0 www-featherwallet.com
