@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-23T23:16:00.515479+00:00
+# Generated: 2026-12-24T06:26:16.859465+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -90,7 +90,6 @@
 0.0.0.0 abgabenportal.de
 0.0.0.0 acelandscapingllc.screenconnect.com
 0.0.0.0 aceovercomers.screenconnect.com
-0.0.0.0 acten.topickks.icu
 0.0.0.0 activation-full.sbs
 0.0.0.0 activation-gate.sbs
 0.0.0.0 activation-suite.xyz
@@ -132,8 +131,6 @@
 0.0.0.0 api.sbsb1125.fit
 0.0.0.0 api.zc3dw.xyz
 0.0.0.0 apk-80cc809e5b07-eda0ddd16c774a2b.tudouzh21.workers.dev
-0.0.0.0 apk.agidin.com
-0.0.0.0 apk.nexgomarket.com.br
 0.0.0.0 apk.penpalapp.me
 0.0.0.0 apka1.mewin.cc
 0.0.0.0 app.dposs.cc
@@ -157,7 +154,6 @@
 0.0.0.0 assets.plesk.com
 0.0.0.0 atomicpanel.duckdns.org
 0.0.0.0 avalonmc.fun
-0.0.0.0 aws-edge-10273753.io
 0.0.0.0 awtlpcok5pfh.s3.ap-south-1.amazonaws.com
 0.0.0.0 ayub.cptz.wtf
 0.0.0.0 azure-kubernetes-docker-cloudflare-workers-railway-ci-cd-linux.surge.sh
@@ -172,13 +168,6 @@
 0.0.0.0 bby0nnfzqzy1.s3.eu-central-1.amazonaws.com
 0.0.0.0 bc3tfhwa92fhdz1g.s3.ap-south-1.amazonaws.com
 0.0.0.0 bd.0fykj.com
-0.0.0.0 bene.hypstok.info
-0.0.0.0 beneon.hypstok.info
-0.0.0.0 beneon1.hypstok.info
-0.0.0.0 beneon2.hypstok.info
-0.0.0.0 beneon3.hypstok.info
-0.0.0.0 beneon4.hypstok.info
-0.0.0.0 beneon5.hypstok.info
 0.0.0.0 berends.shop
 0.0.0.0 berichte8260-carvertical.com
 0.0.0.0 beta80.gerhodd.com
@@ -259,10 +248,6 @@
 0.0.0.0 chi.or.kr
 0.0.0.0 chp.ekkere.icu
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
-0.0.0.0 ckde.hypstok.info
-0.0.0.0 ckdf.hypstok.info
-0.0.0.0 ckdg.hypstok.info
-0.0.0.0 ckdh.hypstok.info
 0.0.0.0 claude-agent-kit.surge.sh
 0.0.0.0 claude-flare-verification.vercel.app
 0.0.0.0 cleardocumentdesk.site
@@ -275,7 +260,6 @@
 0.0.0.0 cloudflare-edge-kit.surge.sh
 0.0.0.0 cloudflare-verify.cloud
 0.0.0.0 cloudgateapp.net
-0.0.0.0 clousesacehardware.screenconnect.com
 0.0.0.0 cm49.cc.cd
 0.0.0.0 cmcfd.cfd
 0.0.0.0 cmd.reinstallyourosplease.st
@@ -297,7 +281,6 @@
 0.0.0.0 crystalpvpclient.com
 0.0.0.0 crytwk.top
 0.0.0.0 cs2-gift.com
-0.0.0.0 csjdasioeqwgpt.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 cursor-rules-hub.surge.sh
 0.0.0.0 cutecraft.shop
@@ -342,7 +325,6 @@
 0.0.0.0 docshare-34623.com
 0.0.0.0 docuf.sfo3.digitaloceanspaces.com
 0.0.0.0 documentary-evidence-69273549.pages.dev
-0.0.0.0 documentazione.siap.cloud
 0.0.0.0 dofpod.com
 0.0.0.0 dogedrop.fun
 0.0.0.0 dokumenten-zustellung.com
@@ -431,7 +413,6 @@
 0.0.0.0 fastapi-pydantic-kit.surge.sh
 0.0.0.0 fastcdn.icu
 0.0.0.0 fastpkg64.cc
-0.0.0.0 fd2.eu
 0.0.0.0 fdghertherthrthertherthert.shop
 0.0.0.0 fern46.com
 0.0.0.0 feroxtechnologies.solutions
@@ -572,7 +553,6 @@
 0.0.0.0 horrornightsmp.com
 0.0.0.0 host.heck.id.vn
 0.0.0.0 hp.duxlip.icu
-0.0.0.0 hp.hyperseqk.icu
 0.0.0.0 hp.kipifs.icu
 0.0.0.0 hp.kiptip.icu
 0.0.0.0 hp.mergeps.icu
@@ -594,10 +574,8 @@
 0.0.0.0 ibs-portable.com
 0.0.0.0 ii-sen.ir
 0.0.0.0 ikqeg35j68sy5lfa.s3.ap-south-1.amazonaws.com
-0.0.0.0 ilangademolition.co.za
 0.0.0.0 ilovesosaiem.pages.dev
 0.0.0.0 immortaldefense.biz
-0.0.0.0 importexportsgenius.com
 0.0.0.0 in.challan.win
 0.0.0.0 in.echallan.fans
 0.0.0.0 infernalwaspforceps.github.io
@@ -646,8 +624,6 @@
 0.0.0.0 kmfmuvccspkiqucbiszb.supabase.co
 0.0.0.0 kommunal-vergabe.de
 0.0.0.0 koreanuniversal.com
-0.0.0.0 kplks.hypstok.info
-0.0.0.0 kplkss.hypstok.info
 0.0.0.0 krolkon.xyz
 0.0.0.0 kryptonclient-cracked.com
 0.0.0.0 kurocat.net
@@ -746,7 +722,6 @@
 0.0.0.0 modernwarpmenu.net
 0.0.0.0 mohajeri.com
 0.0.0.0 morth-mparivahannextgen.pages.dev
-0.0.0.0 moveeros.com
 0.0.0.0 mpariseva-govt.duckdns.org
 0.0.0.0 mparivaahana.duckdns.org
 0.0.0.0 mparivahaanchallan02.duckdns.org
@@ -793,10 +768,8 @@
 0.0.0.0 mychallan-check.pages.dev
 0.0.0.0 mystcore-client.com
 0.0.0.0 n3ws.net
-0.0.0.0 namagil.com
 0.0.0.0 nameless-haze-32f6.karenhryannie.workers.dev
 0.0.0.0 naomiwellness.screenconnect.com
-0.0.0.0 nbdkdajf234.xyz
 0.0.0.0 nd5trgc2rdcy.s3.ap-south-1.amazonaws.com
 0.0.0.0 nebulaclient.co
 0.0.0.0 neon.gerhodd.com
@@ -810,7 +783,6 @@
 0.0.0.0 nextgenmparivahanechallangoveindia.pages.dev
 0.0.0.0 nextgenmpariwahan.pages.dev
 0.0.0.0 nextlevelagency.com
-0.0.0.0 nexuismods.com
 0.0.0.0 nfc-files.pages.dev
 0.0.0.0 nfduewjg.one
 0.0.0.0 nh2mqgz59mvuqhi.s3.ap-south-1.amazonaws.com
@@ -998,7 +970,6 @@
 0.0.0.0 redvex.lol
 0.0.0.0 reefrapids4241.vercel.app
 0.0.0.0 refund-nts-hometax.wuaze.com
-0.0.0.0 relay.rolmasrong.online
 0.0.0.0 release-activation.sbs
 0.0.0.0 release-assets.githubusercontent.com
 0.0.0.0 remote.apcsolutions.tech
@@ -1049,18 +1020,12 @@
 0.0.0.0 sail71.com
 0.0.0.0 sajrtjcd.xyz
 0.0.0.0 sanpaul.ae
-0.0.0.0 sasa3.fixiow.icu
-0.0.0.0 sasa4.fixiow.icu
-0.0.0.0 sasa5.fixiow.icu
-0.0.0.0 sasa6.fixiow.icu
 0.0.0.0 satinmaple4.com
 0.0.0.0 satyavijayi.com
 0.0.0.0 save-roshade.lol
 0.0.0.0 sblock.top
 0.0.0.0 sc.syiml.com
-0.0.0.0 scamshield247.sfo3.cdn.digitaloceanspaces.com
 0.0.0.0 sceemite.com
-0.0.0.0 scope68.com
 0.0.0.0 screenconnect.pro
 0.0.0.0 sdfgkljdfgawtima.pro
 0.0.0.0 sear-baustoffe.de
@@ -1075,7 +1040,6 @@
 0.0.0.0 seo-audit-pro.surge.sh
 0.0.0.0 sert-info.icu
 0.0.0.0 serverlinux24.org
-0.0.0.0 servoxs.com
 0.0.0.0 setorderta.rest
 0.0.0.0 setup31.gerhodd.com
 0.0.0.0 setuptool.cc
@@ -1084,12 +1048,10 @@
 0.0.0.0 shadcn-tokens-ui.surge.sh
 0.0.0.0 shaderzne.b-cdn.net
 0.0.0.0 shaderzone.org
-0.0.0.0 shandysip.com
 0.0.0.0 shbetq.com
 0.0.0.0 shcmd.cfd
 0.0.0.0 shelfmodes.com
 0.0.0.0 shemale.duckdns.org
-0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shidiqi8.top
 0.0.0.0 shift.gerhodd.com
 0.0.0.0 shiny-morning-e2c1.firma2.workers.dev
@@ -1098,7 +1060,6 @@
 0.0.0.0 sierra.gerhodd.com
 0.0.0.0 simplecopseholding.com
 0.0.0.0 simpol.info
-0.0.0.0 sinirbconsultingllc.screenconnect.com
 0.0.0.0 sip-exciting-maximum-assurance.trycloudflare.com
 0.0.0.0 skidrise.dns.army
 0.0.0.0 skroc.pl
@@ -1132,11 +1093,6 @@
 0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 sosaiem21516.pages.dev
 0.0.0.0 sosaiem217.pages.dev
-0.0.0.0 soso.fixiow.icu
-0.0.0.0 sosoa.fixiow.icu
-0.0.0.0 sosoa1.fixiow.icu
-0.0.0.0 sosoa2.fixiow.icu
-0.0.0.0 sosoa3.fixiow.icu
 0.0.0.0 sosqslsxr2zi.s3.ap-south-1.amazonaws.com
 0.0.0.0 soundworkshearing.screenconnect.com
 0.0.0.0 spaceware.to
@@ -1156,7 +1112,6 @@
 0.0.0.0 start.gerhodd.com
 0.0.0.0 start79.gerhodd.com
 0.0.0.0 static.filecr.com
-0.0.0.0 stcb.topickks.icu
 0.0.0.0 steelseries.zendesk.com
 0.0.0.0 stella.grihemiaziarirubiav.com
 0.0.0.0 stellaspicy.com
@@ -1164,7 +1119,6 @@
 0.0.0.0 stitch15.com
 0.0.0.0 storage.googleapis.com
 0.0.0.0 store-eu-par-12.gofile.io
-0.0.0.0 store.agidin.com
 0.0.0.0 straydogsinmyass.duckdns.org
 0.0.0.0 stripe-webhook-pro.surge.sh
 0.0.0.0 strmman.club
@@ -1205,7 +1159,6 @@
 0.0.0.0 tfz3os9fi7lrt.s3.ap-south-1.amazonaws.com
 0.0.0.0 tgvcsw65243.eu.cc
 0.0.0.0 thegeneralipsscanner.co
-0.0.0.0 thegifthive.co.za
 0.0.0.0 themiamicarwash.com
 0.0.0.0 thenewslib.com
 0.0.0.0 theonepropertydevelopment.com
@@ -1297,9 +1250,6 @@
 0.0.0.0 vahanechalan.duckdns.org
 0.0.0.0 valorantix.xyz
 0.0.0.0 vampstlr.xyz
-0.0.0.0 vd1s.hypstok.info
-0.0.0.0 vd2s.hypstok.info
-0.0.0.0 vd3s.hypstok.info
 0.0.0.0 vdyuco.cc
 0.0.0.0 vega.gerhodd.com
 0.0.0.0 veloxgame.su
@@ -1331,7 +1281,6 @@
 0.0.0.0 wallet-reward.net
 0.0.0.0 watchwithme.io
 0.0.0.0 wearsilent.com
-0.0.0.0 web-managerautomationsetup.es
 0.0.0.0 web67.top
 0.0.0.0 webenvysolutions.com
 0.0.0.0 webhook.site
@@ -1350,7 +1299,6 @@
 0.0.0.0 wllliams.icu
 0.0.0.0 wm3rti-cloud.github.io
 0.0.0.0 wowowcow.dns.army
-0.0.0.0 wrightwaysocial.screenconnect.com
 0.0.0.0 wuntred.com
 0.0.0.0 www-featherwallet.com
 0.0.0.0 www.6qz2a.com
@@ -1423,7 +1371,6 @@
 0.0.0.0 z-token.vercel.app
 0.0.0.0 zagpz.icu
 0.0.0.0 zelario-env.vercel.app
-0.0.0.0 zenithsgroupadvisor.com
 0.0.0.0 zensoft.transfernow.net
 0.0.0.0 zidongdazi.pages.dev
 0.0.0.0 zjjtrnam22spaw.s3.ap-south-1.amazonaws.com
