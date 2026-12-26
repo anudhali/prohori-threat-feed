@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-26T13:30:20.288331+00:00
+# Generated: 2026-12-26T22:07:22.439269+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -190,6 +190,7 @@
 0.0.0.0 blah-restrictions-nicholas-totally.trycloudflare.com
 0.0.0.0 blinuxshell.ir
 0.0.0.0 blodantears.com
+0.0.0.0 blog.tibetanmonasteries.com
 0.0.0.0 blood-soft.com
 0.0.0.0 bloxstrap.work
 0.0.0.0 bloxtool.icu
@@ -229,6 +230,7 @@
 0.0.0.0 cardsecure.pages.dev
 0.0.0.0 casasmediterraneas.com
 0.0.0.0 cassiteritecashel.info
+0.0.0.0 cb22c330.m3smtp.online
 0.0.0.0 cc.calis.exchange
 0.0.0.0 ccgclient.pages.dev
 0.0.0.0 cdhp.mergeps.icu
@@ -312,6 +314,7 @@
 0.0.0.0 dcxd.lol
 0.0.0.0 dd.feelkls.icu
 0.0.0.0 dd.kiptip.icu
+0.0.0.0 deathtools.space
 0.0.0.0 deep77.tattoo
 0.0.0.0 definiacapital.com
 0.0.0.0 dek.rzdio.icu
@@ -402,6 +405,7 @@
 0.0.0.0 edxyeua8pju9wqu2.s3.ap-south-1.amazonaws.com
 0.0.0.0 ehegisnightmare.icu
 0.0.0.0 ei3z1n2ca2kc.s3.ap-south-1.amazonaws.com
+0.0.0.0 eidows.com
 0.0.0.0 electrum-app.com
 0.0.0.0 elwqelwqele.duckdns.org
 0.0.0.0 elzarbx.pro
@@ -530,6 +534,7 @@
 0.0.0.0 goxlr.store
 0.0.0.0 goxlr.studio
 0.0.0.0 gqs7ohgm09537kv.s3.ap-south-1.amazonaws.com
+0.0.0.0 great-quoll-335.github.io
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gskill.cfd
 0.0.0.0 gta6pc.app
@@ -820,6 +825,7 @@
 0.0.0.0 nestvoyage8.com
 0.0.0.0 net.zongkun.cc
 0.0.0.0 nextgebmparivahan-m8.net
+0.0.0.0 nextgen-mparivahan.pages.dev
 0.0.0.0 nextgenmparivahan.online
 0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextgenmparivahan26.duckdns.org
@@ -987,6 +993,7 @@
 0.0.0.0 raw.githack.com
 0.0.0.0 raw.githubusercontent.com
 0.0.0.0 rawcdn.githack.com
+0.0.0.0 rbx-executor.com
 0.0.0.0 rbxaim.cc
 0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxcrosshair.pro
@@ -1021,6 +1028,7 @@
 0.0.0.0 refund-nts-hometax.wuaze.com
 0.0.0.0 release-activation.sbs
 0.0.0.0 release-assets.githubusercontent.com
+0.0.0.0 reliancedigital.amanatgold.work
 0.0.0.0 remote.apcsolutions.tech
 0.0.0.0 remotion-motion-pro.surge.sh
 0.0.0.0 render-96.com
@@ -1106,6 +1114,7 @@
 0.0.0.0 sg2-maimai.com
 0.0.0.0 sh-mylike.com
 0.0.0.0 shadcn-tokens-ui.surge.sh
+0.0.0.0 shaderbx.com
 0.0.0.0 shaders-download.top
 0.0.0.0 shaderzne.b-cdn.net
 0.0.0.0 shaderzone.org
@@ -1177,7 +1186,6 @@
 0.0.0.0 ssiserv.top
 0.0.0.0 stack.activation-tunel.xyz
 0.0.0.0 stack.gerhodd.com
-0.0.0.0 stackmasteraliza.github.io
 0.0.0.0 start.gerhodd.com
 0.0.0.0 start79.gerhodd.com
 0.0.0.0 static.filecr.com
