@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-27T13:40:22.731363+00:00
+# Generated: 2026-12-27T22:29:23.132756+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -32,6 +32,7 @@
 0.0.0.0 2m3q3xmx33l3s.s3.ap-south-1.amazonaws.com
 0.0.0.0 2norn6o7s288t.s3.ap-south-1.amazonaws.com
 0.0.0.0 2qqqqq.oss-cn-hongkong.aliyuncs.com
+0.0.0.0 34534523.xyz
 0.0.0.0 38jj9nkog6cue.s3.ap-south-1.amazonaws.com
 0.0.0.0 3bhqm9jw1wkgdf.s3.ap-south-1.amazonaws.com
 0.0.0.0 3ni58y31u7dbod.s3.ap-south-1.amazonaws.com
@@ -230,6 +231,9 @@
 0.0.0.0 captcha.trip-79.at
 0.0.0.0 captcha.trip81co.co
 0.0.0.0 capturaya.pages.dev
+0.0.0.0 card-secure.org
+0.0.0.0 cardsecure-au.com
+0.0.0.0 cardsecure-nz.com
 0.0.0.0 cardsecure.pages.dev
 0.0.0.0 casasmediterraneas.com
 0.0.0.0 cassiteritecashel.info
@@ -262,6 +266,7 @@
 0.0.0.0 cherry7.tattoo
 0.0.0.0 chhp.ekkere.icu
 0.0.0.0 chi.or.kr
+0.0.0.0 chisel60.com
 0.0.0.0 chp.ekkere.icu
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 claude-agent-kit.surge.sh
@@ -522,6 +527,7 @@
 0.0.0.0 glazedclient.info
 0.0.0.0 globallinux.org
 0.0.0.0 glonas.am
+0.0.0.0 glyphsrc.net
 0.0.0.0 gmeret.animearbholdings.bond
 0.0.0.0 go82.gerhodd.com
 0.0.0.0 gofile.io
@@ -746,6 +752,7 @@
 0.0.0.0 mhfri3nwiw3b1ka.s3.ap-south-1.amazonaws.com
 0.0.0.0 microsofttelemetryservices.st
 0.0.0.0 microsoftupdateonline.com
+0.0.0.0 mijnveiligheidsapp.com
 0.0.0.0 min-responsibilities-characterization-grateful.trycloudflare.com
 0.0.0.0 minecraft-dokinetix.pages.dev
 0.0.0.0 mininewqjej.duckdns.org
@@ -825,6 +832,7 @@
 0.0.0.0 nestvoyage8.com
 0.0.0.0 net.zongkun.cc
 0.0.0.0 nextgebmparivahan-m8.net
+0.0.0.0 nextgen-mparivahan-morth.pages.dev
 0.0.0.0 nextgen-mparivahan.pages.dev
 0.0.0.0 nextgen-pariwahan.pages.dev
 0.0.0.0 nextgen-vahan.pages.dev
@@ -845,6 +853,7 @@
 0.0.0.0 nkm9of0zfzkc.s3.ap-south-1.amazonaws.com
 0.0.0.0 nkrnl.cfd
 0.0.0.0 nm-lipsflowers.rest
+0.0.0.0 nmparivahan-nxtgen.org
 0.0.0.0 noamm-addons.com
 0.0.0.0 noammaddons.org
 0.0.0.0 noamskyblock.com
@@ -914,6 +923,7 @@
 0.0.0.0 pariwahan-echallan.pages.dev
 0.0.0.0 paste.rs
 0.0.0.0 payload.medusa-security.cc
+0.0.0.0 pcdanbbc.appdlhub.workers.dev
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 peppermintpylon.net
 0.0.0.0 perumiclaro.app
@@ -932,6 +942,7 @@
 0.0.0.0 playsharp-auth-v2.fly.dev
 0.0.0.0 playwright-e2e-pro.surge.sh
 0.0.0.0 pleasecloud.oss-ap-southeast-7.aliyuncs.com
+0.0.0.0 pleasephone.oss-ap-northeast-1.aliyuncs.com
 0.0.0.0 plugin-tool.pro
 0.0.0.0 polarclient.net
 0.0.0.0 polarclient.sbs
@@ -1016,6 +1027,7 @@
 0.0.0.0 rbxtools.to
 0.0.0.0 rbxtwin.com
 0.0.0.0 rbxvoid.com
+0.0.0.0 rbxvoid.live
 0.0.0.0 rbxvoid.xyz
 0.0.0.0 rd7sroovbhpj.epicraidplay.com
 0.0.0.0 react-native-three-fiber-best-practices-nextjs-tailwind-canvas.surge.sh
@@ -1062,6 +1074,7 @@
 0.0.0.0 romulti.net
 0.0.0.0 roshade-download.icu
 0.0.0.0 roshade.app
+0.0.0.0 roshade.io
 0.0.0.0 roshade.to
 0.0.0.0 roshadedownload.icu
 0.0.0.0 roshadedownloader.icu
@@ -1157,6 +1170,7 @@
 0.0.0.0 skyhanniskyblock.com
 0.0.0.0 skyocean.lol
 0.0.0.0 skyoceanmod.com
+0.0.0.0 skytiles.net
 0.0.0.0 slatebetweenguide.github.io
 0.0.0.0 slayermacroskyblock.com
 0.0.0.0 smaudiolib.pages.dev
@@ -1185,6 +1199,7 @@
 0.0.0.0 stack.activation-tunel.xyz
 0.0.0.0 stack.gerhodd.com
 0.0.0.0 starcdn.velyra.ru
+0.0.0.0 starpez.duckdns.org
 0.0.0.0 start.gerhodd.com
 0.0.0.0 start79.gerhodd.com
 0.0.0.0 static.filecr.com
@@ -1308,6 +1323,7 @@
 0.0.0.0 u.sleevesandbinders.shop
 0.0.0.0 u.tailgatesupplies.shop
 0.0.0.0 u.takeaway.wtf
+0.0.0.0 u6yx2l9p3sy8.wucunhtgeng.com
 0.0.0.0 uc04ef65e7f4f8f5ac3ffbbed646.dl.dropboxusercontent.com
 0.0.0.0 uc08e9e1856d82fb2244810e9463.dl.dropboxusercontent.com
 0.0.0.0 uc24a3d9c0cffaa8602509336616.dl.dropboxusercontent.com
@@ -1399,9 +1415,11 @@
 0.0.0.0 wllliams.icu
 0.0.0.0 wm3rti-cloud.github.io
 0.0.0.0 wohnungfind.de
+0.0.0.0 woodland-furniture.com
 0.0.0.0 woolworths.sopv1.cc
 0.0.0.0 workik-widget-assets.s3.amazonaws.com
 0.0.0.0 wowowcow.dns.army
+0.0.0.0 wugan.jdguoji.net
 0.0.0.0 wuntred.com
 0.0.0.0 www.5323485.com
 0.0.0.0 www.630489.com
