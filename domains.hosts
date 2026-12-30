@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-29T20:12:51.753155+00:00
+# Generated: 2026-12-30T06:55:46.002746+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -92,7 +92,7 @@
 0.0.0.0 aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 aaronsmod.xyz
 0.0.0.0 aasdfvgdafb.duckdns.org
-0.0.0.0 abgabenportal.de
+0.0.0.0 abre.ai
 0.0.0.0 acelandscapingllc.screenconnect.com
 0.0.0.0 activation-full.sbs
 0.0.0.0 activation-gate.sbs
@@ -127,6 +127,7 @@
 0.0.0.0 api-runelite.net
 0.0.0.0 api-v2.muzavpn.top
 0.0.0.0 api.sbsb1125.fit
+0.0.0.0 api.shk-cloud.click
 0.0.0.0 api.zc3dw.xyz
 0.0.0.0 apk-80cc809e5b07-eda0ddd16c774a2b.tudouzh21.workers.dev
 0.0.0.0 apk.amanatgold.work
@@ -210,6 +211,7 @@
 0.0.0.0 breezeclient.org
 0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 bronze58.com
+0.0.0.0 buberkuber.com
 0.0.0.0 bucket-edaj.btwwmv6p.xyz
 0.0.0.0 burmaldax.com
 0.0.0.0 burmaldax.lol
@@ -311,7 +313,6 @@
 0.0.0.0 d2logistics.screenconnect.com
 0.0.0.0 d2v3ds9n0260ed.cloudfront.net
 0.0.0.0 d44k7bub334f4yd9.s3.ap-south-1.amazonaws.com
-0.0.0.0 das.innoviafinance.com
 0.0.0.0 dash.dsn.ovh
 0.0.0.0 dash.mpf-ssd.space
 0.0.0.0 dav.aventura-valet-parking.com
@@ -479,11 +480,9 @@
 0.0.0.0 g6fej22mfwcumraf.s3.ap-south-1.amazonaws.com
 0.0.0.0 ganeer.com
 0.0.0.0 gatekeepercore.pro
-0.0.0.0 gateway.pinata.cloud
 0.0.0.0 gdts.b-cdn.net
 0.0.0.0 geminiastrosite.pages.dev
 0.0.0.0 genddos.st
-0.0.0.0 get.tabishwaheed.com
 0.0.0.0 getsolara.site
 0.0.0.0 gh-proxy.com
 0.0.0.0 ghfast.top
@@ -500,7 +499,6 @@
 0.0.0.0 gitlab.com
 0.0.0.0 gitload-tool.lol
 0.0.0.0 gitscore.cc
-0.0.0.0 gl-inet.top
 0.0.0.0 glasspulse.net
 0.0.0.0 glazedclient.info
 0.0.0.0 globallinux.org
@@ -515,7 +513,6 @@
 0.0.0.0 goxlr.ai
 0.0.0.0 goxlr.live
 0.0.0.0 goxlr.store
-0.0.0.0 goxlr.studio
 0.0.0.0 gqs7ohgm09537kv.s3.ap-south-1.amazonaws.com
 0.0.0.0 great-quoll-335.github.io
 0.0.0.0 growthpoint.co.tz
@@ -542,13 +539,11 @@
 0.0.0.0 headbots.team
 0.0.0.0 hellabooters.serveminecraft.net
 0.0.0.0 heretexem.lat
-0.0.0.0 hermosa-pizza-lyon.com
 0.0.0.0 heybich.duckdns.org
 0.0.0.0 hgftuhfugefrkypkpadj.supabase.co
 0.0.0.0 hhautoinvestment.co.tz
 0.0.0.0 highon.top
 0.0.0.0 hirsiz.receptayyiperdogan.top
-0.0.0.0 hit.themarqueofficial.com
 0.0.0.0 hivedeck-x4163.pages.dev
 0.0.0.0 hn-kipor.com
 0.0.0.0 hoadeptuoi.com
@@ -589,6 +584,7 @@
 0.0.0.0 infernodigitals.net
 0.0.0.0 infrwin.ink
 0.0.0.0 inkember2.com
+0.0.0.0 ins-team-review-tl.team
 0.0.0.0 install.protected.net
 0.0.0.0 installs78.tools
 0.0.0.0 instapaybd.top
@@ -596,7 +592,6 @@
 0.0.0.0 invmove.com
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ios88.my
-0.0.0.0 ipfs.filebase.io
 0.0.0.0 ipoteka.top
 0.0.0.0 irenfko71vbzr.s3.ap-south-1.amazonaws.com
 0.0.0.0 jasperclient.org
@@ -606,7 +601,6 @@
 0.0.0.0 jihze92jltjpd7lo.s3.ap-south-1.amazonaws.com
 0.0.0.0 jimmjatrial.screenconnect.com
 0.0.0.0 jinxclothing.com
-0.0.0.0 jogetniboss.com
 0.0.0.0 joinspaysoutsinfs.com
 0.0.0.0 jp-maimai.com
 0.0.0.0 jp.lsp121.eu.org
@@ -616,7 +610,6 @@
 0.0.0.0 jxhmlfxzkswtxu1o.s3.ap-south-1.amazonaws.com
 0.0.0.0 k0b3mnpm7lpls4m8.s3.ap-south-1.amazonaws.com
 0.0.0.0 kamaikendraapk.com.in
-0.0.0.0 kanzleikotz.de
 0.0.0.0 keepthecut.co.uk
 0.0.0.0 kernelops.pro
 0.0.0.0 key-release.sbs
@@ -664,6 +657,7 @@
 0.0.0.0 linkspace.su
 0.0.0.0 litter.catbox.moe
 0.0.0.0 live.sysinternals.com
+0.0.0.0 liveworth.shop
 0.0.0.0 lkbg61hdsk4xl1zw.s3.ap-south-1.amazonaws.com
 0.0.0.0 lmj3tc24hfsp0egh.s3.ap-northeast-1.amazonaws.com
 0.0.0.0 loadnode.cc
@@ -709,8 +703,6 @@
 0.0.0.0 marlowclient.com
 0.0.0.0 marlowclient.net
 0.0.0.0 maste.mangsud.org
-0.0.0.0 matlabworks.com
-0.0.0.0 mc.heyiwei.net
 0.0.0.0 mcdowellrice-secure.deed.page
 0.0.0.0 mcp-server-pro.surge.sh
 0.0.0.0 meadow-onyx.com
@@ -783,7 +775,6 @@
 0.0.0.0 multiroblx.com
 0.0.0.0 multiroblx.xyz
 0.0.0.0 multirobx.cc
-0.0.0.0 muniebiz.com
 0.0.0.0 my.cliudbet.com
 0.0.0.0 my.robifirex.com
 0.0.0.0 mychallan-check.pages.dev
@@ -820,7 +811,6 @@
 0.0.0.0 nimbusanchor2.com
 0.0.0.0 nisse-sec.pages.dev
 0.0.0.0 nkm9of0zfzkc.s3.ap-south-1.amazonaws.com
-0.0.0.0 nkrnl.cfd
 0.0.0.0 nm-lipsflowers.rest
 0.0.0.0 nmparivahan-nxtgen.org
 0.0.0.0 noamm-addons.com
@@ -879,7 +869,6 @@
 0.0.0.0 otakumediaadvisory.bond
 0.0.0.0 otakumediacorp.bond
 0.0.0.0 otakutrafficcorp.bond
-0.0.0.0 ourbeam.tv
 0.0.0.0 ourpublic.site
 0.0.0.0 ov5u73n2aqehlcb6.s3.ap-south-1.amazonaws.com
 0.0.0.0 p5uspupjlh3l51.s3.ap-south-1.amazonaws.com
@@ -949,12 +938,12 @@
 0.0.0.0 quickqxx64.oss-cn-chengdu.aliyuncs.com
 0.0.0.0 quickrun31.cc
 0.0.0.0 quiclkq.com
-0.0.0.0 quiet-cell-48b7.richget66666.workers.dev
 0.0.0.0 qwe.santa-clara-1.storage.gcore.dev
 0.0.0.0 qwen-code-assets.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 qwer.santa-clara-1.storage.gcore.dev
 0.0.0.0 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws
 0.0.0.0 r.lolololololpopop.com
+0.0.0.0 r1.buberkuber.com
 0.0.0.0 r2.mooopook.biz
 0.0.0.0 radium-client.net
 0.0.0.0 randmgroup.co.za
@@ -1107,7 +1096,6 @@
 0.0.0.0 sigmaclient.st
 0.0.0.0 silent-tunnel.sbs
 0.0.0.0 simplecopseholding.com
-0.0.0.0 simpol.info
 0.0.0.0 sip-exciting-maximum-assurance.trycloudflare.com
 0.0.0.0 skidrise.dns.army
 0.0.0.0 skroc.pl
@@ -1170,7 +1158,6 @@
 0.0.0.0 straydogsinmyass.duckdns.org
 0.0.0.0 stripe-webhook-pro.surge.sh
 0.0.0.0 strmman.club
-0.0.0.0 studiogioeli.it
 0.0.0.0 sulishibank.xyz
 0.0.0.0 sun.ekkere.icu
 0.0.0.0 sunderleague.com
@@ -1247,7 +1234,6 @@
 0.0.0.0 tunnel-exec.sbs
 0.0.0.0 tunnel-gateway.cfd
 0.0.0.0 tunnel-gateway.sbs
-0.0.0.0 tunnel-latest.cc
 0.0.0.0 tunnel-patch.sbs
 0.0.0.0 tunnel-pw.sbs
 0.0.0.0 tunnel-release.lol
@@ -1279,8 +1265,6 @@
 0.0.0.0 u.tailgatesupplies.shop
 0.0.0.0 u.takeaway.wtf
 0.0.0.0 u6yx2l9p3sy8.wucunhtgeng.com
-0.0.0.0 uc08e9e1856d82fb2244810e9463.dl.dropboxusercontent.com
-0.0.0.0 uc24a3d9c0cffaa8602509336616.dl.dropboxusercontent.com
 0.0.0.0 ucab1a5047e325e6d50d0033f157.dl.dropboxusercontent.com
 0.0.0.0 ucb313712c360b353a6e35042f09.dl.dropboxusercontent.com
 0.0.0.0 ue31722etg9n0f0p.s3.ap-northeast-1.amazonaws.com
@@ -1304,7 +1288,6 @@
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 validardispositivos.com
 0.0.0.0 valorantix.xyz
-0.0.0.0 vampstlr.xyz
 0.0.0.0 vdyuco.cc
 0.0.0.0 velaplay.top
 0.0.0.0 vercel-hook-six.vercel.app
@@ -1345,8 +1328,6 @@
 0.0.0.0 webenvysolutions.com
 0.0.0.0 webhook.site
 0.0.0.0 webrezpro.me
-0.0.0.0 wehrbedarf.de
-0.0.0.0 wehrvergabe.de
 0.0.0.0 wgetz.com
 0.0.0.0 wielixclient.com
 0.0.0.0 wielixclient.net
@@ -1387,7 +1368,6 @@
 0.0.0.0 www.hollingsworthkelley.com
 0.0.0.0 www.iioc.eu.cc
 0.0.0.0 www.ipregionchecker.org
-0.0.0.0 www.kanzleikotz.de
 0.0.0.0 www.kommunal-vergabe.de
 0.0.0.0 www.krungsriv1.com
 0.0.0.0 www.lightcord.net
@@ -1401,8 +1381,6 @@
 0.0.0.0 www.sear-stahl.de
 0.0.0.0 www.vergabe-zentral.de
 0.0.0.0 www.viabogados.com
-0.0.0.0 www.wehrbedarf.de
-0.0.0.0 www.wehrvergabe.de
 0.0.0.0 www.xdyx.eu.cc
 0.0.0.0 www.xedlpjs.cn
 0.0.0.0 x2brnw13qpjo4c.s3.ap-south-1.amazonaws.com
