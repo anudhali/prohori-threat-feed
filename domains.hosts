@@ -1,5 +1,5 @@
 # PROHORI URLhaus online malware-host indicators
-# Generated: 2026-12-31T20:03:20.185388+00:00
+# Generated: 2027-01-01T07:21:14.308729+00:00
 0.0.0.0 0.guoguo.one
 0.0.0.0 0089.mywbe3.com
 0.0.0.0 07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com
@@ -271,7 +271,6 @@
 0.0.0.0 chhp.ekkere.icu
 0.0.0.0 chi.or.kr
 0.0.0.0 chisel60.com
-0.0.0.0 chp.ekkere.icu
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 claude-agent-kit.surge.sh
 0.0.0.0 claude-flare-verification.vercel.app
@@ -319,7 +318,6 @@
 0.0.0.0 dav.aventura-valet-parking.com
 0.0.0.0 daveperrymiller.screenconnect.com
 0.0.0.0 dcxd.lol
-0.0.0.0 dd.kiptip.icu
 0.0.0.0 deathtools.space
 0.0.0.0 deep77.tattoo
 0.0.0.0 dek.rzdio.icu
@@ -347,7 +345,6 @@
 0.0.0.0 docs.github.com
 0.0.0.0 docs.google.com
 0.0.0.0 docshare-34623.com
-0.0.0.0 dogedrop.fun
 0.0.0.0 dokumenten-zustellung.com
 0.0.0.0 domain.cryptotallynews.live
 0.0.0.0 donutclient.top
@@ -359,7 +356,6 @@
 0.0.0.0 doualas.club
 0.0.0.0 download-center.cc
 0.0.0.0 download-online.top
-0.0.0.0 download1076.mediafire.com
 0.0.0.0 download1475.mediafire.com
 0.0.0.0 download1514.mediafire.com
 0.0.0.0 download1580.mediafire.com
@@ -423,7 +419,6 @@
 0.0.0.0 ev6bpo4ntaqhxtwt.s3.ap-south-1.amazonaws.com
 0.0.0.0 ew-lipsflowers.rest
 0.0.0.0 expo-flutter-ios-android-swift-dart-animation-figma-macos-gsap.surge.sh
-0.0.0.0 extera-plugins-updater.club
 0.0.0.0 f.devtool.uk
 0.0.0.0 f0d0cjc0.com
 0.0.0.0 fa.wind0ws10.help
@@ -433,7 +428,6 @@
 0.0.0.0 farmhelpersb.com
 0.0.0.0 fastapi-pydantic-kit.surge.sh
 0.0.0.0 fastcdn.icu
-0.0.0.0 fastpkg64.cc
 0.0.0.0 fdghertherthrthertherthert.shop
 0.0.0.0 feishu01.tos-cn-beijing.volces.com
 0.0.0.0 fern46.com
@@ -454,12 +448,10 @@
 0.0.0.0 find-skills-creator-subagents-browser-ai-sdk-mcp-builder-crawl.surge.sh
 0.0.0.0 firebasestorage.googleapis.com
 0.0.0.0 firmamentclient.com
-0.0.0.0 firo.to
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fixedsosaiem.pages.dev
 0.0.0.0 fjweqfgwef.top
 0.0.0.0 flake.live
-0.0.0.0 floating-ark.com
 0.0.0.0 floppaclient.com
 0.0.0.0 flyatlas.aero
 0.0.0.0 fordem.buzz
@@ -527,7 +519,6 @@
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gskill.cfd
 0.0.0.0 gta6pc.app
-0.0.0.0 gta6pcedition.com
 0.0.0.0 gtdsgjewouewshdgywbzbdsje.s3.us-east-2.amazonaws.com
 0.0.0.0 guanwang1688.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz
@@ -540,7 +531,6 @@
 0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 hana.by
-0.0.0.0 hand.genddos.st
 0.0.0.0 harmonygrovesd3.screenconnect.com
 0.0.0.0 hczmbm.tronim.vip
 0.0.0.0 hdfcbankapp.netlify.app
@@ -628,7 +618,6 @@
 0.0.0.0 kizavum.shop
 0.0.0.0 kkdjsqavnren.com
 0.0.0.0 kkzzgdc0uc1o.s3.ap-south-1.amazonaws.com
-0.0.0.0 kmeslo.com
 0.0.0.0 kmfmuvccspkiqucbiszb.supabase.co
 0.0.0.0 kommunal-vergabe.de
 0.0.0.0 krmd.cparityopex.com
@@ -727,7 +716,6 @@
 0.0.0.0 mega.nz
 0.0.0.0 melatibiru.win
 0.0.0.0 mellitness.org
-0.0.0.0 merra.grihemiaziarirubiav.com
 0.0.0.0 mhfri3nwiw3b1ka.s3.ap-south-1.amazonaws.com
 0.0.0.0 microsoftonlinesecurity.com
 0.0.0.0 microsofttelemetryservices.st
@@ -849,6 +837,7 @@
 0.0.0.0 nova.insulariscache.lol
 0.0.0.0 novrixs.info
 0.0.0.0 novrixs.org
+0.0.0.0 nowayhome.shop
 0.0.0.0 noxsoftware.cc
 0.0.0.0 npc2txsxp23zyii.s3.ap-south-1.amazonaws.com
 0.0.0.0 nrastar.com
@@ -872,7 +861,6 @@
 0.0.0.0 omnet.sbs
 0.0.0.0 omnirbx.cc
 0.0.0.0 on8okjjom56cgjzj.s3.ap-south-1.amazonaws.com
-0.0.0.0 onimle.com
 0.0.0.0 onixone.com.co
 0.0.0.0 onlyfiles.com
 0.0.0.0 onlymodels.ams3.digitaloceanspaces.com
@@ -920,7 +908,6 @@
 0.0.0.0 pleasecloud.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 pleasephone.oss-ap-northeast-1.aliyuncs.com
 0.0.0.0 plenty-turtles-feel-zqmp.loca.lt
-0.0.0.0 plugin-tool.pro
 0.0.0.0 polarclient.net
 0.0.0.0 polarclient.sbs
 0.0.0.0 polinexclient.sbs
@@ -1041,8 +1028,6 @@
 0.0.0.0 roblocl.pro
 0.0.0.0 roblox-executor.net
 0.0.0.0 robloxmulti.net
-0.0.0.0 robloxshader.b-cdn.net
-0.0.0.0 robloxshaders.b-cdn.net
 0.0.0.0 robloxsupp.eu
 0.0.0.0 robloxtools.online
 0.0.0.0 roblxhub.pro
@@ -1084,7 +1069,6 @@
 0.0.0.0 s3proxy-alp.cdn-zlib.sk
 0.0.0.0 sadding.pages.dev
 0.0.0.0 sail71.com
-0.0.0.0 sajrtjcd.xyz
 0.0.0.0 satinmaple4.com
 0.0.0.0 satyavijayi.com
 0.0.0.0 save-roshade.lol
@@ -1093,7 +1077,6 @@
 0.0.0.0 sc.syiml.com
 0.0.0.0 scannow.sbs
 0.0.0.0 sdfgkljdfgawtima.pro
-0.0.0.0 sear-metall.de
 0.0.0.0 secure-webrez.com
 0.0.0.0 secure.the-newsplus.com
 0.0.0.0 securefileproof.date
@@ -1114,7 +1097,6 @@
 0.0.0.0 shadowsplay.io
 0.0.0.0 shbetq.com
 0.0.0.0 shcmd.cfd
-0.0.0.0 shelfmodes.com
 0.0.0.0 shemale.duckdns.org
 0.0.0.0 shidiqi8.top
 0.0.0.0 shiny-morning-e2c1.firma2.workers.dev
@@ -1178,7 +1160,6 @@
 0.0.0.0 status.calis.exchange
 0.0.0.0 status.calis.host
 0.0.0.0 steelseries.zendesk.com
-0.0.0.0 stella.grihemiaziarirubiav.com
 0.0.0.0 stellaspicy.com
 0.0.0.0 stibnitebarrow.info
 0.0.0.0 stitch15.com
@@ -1190,8 +1171,6 @@
 0.0.0.0 sun.ekkere.icu
 0.0.0.0 sunderleague.com
 0.0.0.0 supabase-rls-kit.surge.sh
-0.0.0.0 suyson.com
-0.0.0.0 swapshome.com
 0.0.0.0 sync.microsoftupdateonline.com
 0.0.0.0 syncpopcorn.com
 0.0.0.0 syncvaultit.com
@@ -1231,7 +1210,6 @@
 0.0.0.0 tip90.at
 0.0.0.0 tip90.co
 0.0.0.0 tkfiles.com
-0.0.0.0 tlschssl22read.cc
 0.0.0.0 tmjet.org
 0.0.0.0 tmpfiles.org
 0.0.0.0 tmpsend.com
@@ -1251,7 +1229,6 @@
 0.0.0.0 trail-99.com
 0.0.0.0 trainerbit.ly
 0.0.0.0 transformbridge.pro
-0.0.0.0 treasurer-dietary-designed-conversation.trycloudflare.com
 0.0.0.0 trek-pearl.com
 0.0.0.0 tribot.co.uk
 0.0.0.0 trip98.at
@@ -1266,7 +1243,6 @@
 0.0.0.0 tunnel-patch.sbs
 0.0.0.0 tunnel-pw.sbs
 0.0.0.0 tunnel-release.lol
-0.0.0.0 tunnel-release.sbs
 0.0.0.0 tunnel-silent.sbs
 0.0.0.0 tunnelfiles.sbs
 0.0.0.0 twbas0kf4dbuys.s3.ap-south-1.amazonaws.com
@@ -1325,6 +1301,7 @@
 0.0.0.0 vergabe-stelle.de
 0.0.0.0 vergabe-zentral.de
 0.0.0.0 vergabeportal-bund.de
+0.0.0.0 verifcheck.cfd
 0.0.0.0 verificationrequiredinstall.club
 0.0.0.0 verify-security.cc
 0.0.0.0 vertex-42.top
@@ -1339,7 +1316,6 @@
 0.0.0.0 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
 0.0.0.0 voice.calis.exchange
 0.0.0.0 vorza.top
-0.0.0.0 voxuv.com
 0.0.0.0 vpn-online-free-click.pages.dev
 0.0.0.0 vpn-online-free.click
 0.0.0.0 vpn-relax.ru
@@ -1386,7 +1362,6 @@
 0.0.0.0 www.asdfghjkll.shop
 0.0.0.0 www.ataelectric.in
 0.0.0.0 www.bestdog.cfd
-0.0.0.0 www.biyesheji123.com
 0.0.0.0 www.config-set.online
 0.0.0.0 www.config-test.online
 0.0.0.0 www.corzclient.org
@@ -1417,6 +1392,7 @@
 0.0.0.0 www.xdyx.eu.cc
 0.0.0.0 www.xedlpjs.cn
 0.0.0.0 x2brnw13qpjo4c.s3.ap-south-1.amazonaws.com
+0.0.0.0 x3u.eu
 0.0.0.0 xapka.pages.dev
 0.0.0.0 xayekpy2mf5mfxw.s3.ap-south-1.amazonaws.com
 0.0.0.0 xbxfbmb7i9r9n.s3.ap-northeast-1.amazonaws.com
